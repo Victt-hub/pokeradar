@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+	<title>Restock Collector : restocks en direct (Pokémon)</title>
+	<link>https://restock-collector.com/alertes/</link>
+	<atom:link href="https://restock-collector.com/feed/restocks/?jeu=pokemon" rel="self" type="application/rss+xml" />
+	<description>Retours en stock et précommandes Pokémon, One Piece, Lorcana, Riftbound et figurines dans les boutiques françaises, au prix public.</description>
+	<language>fr-FR</language>
+	<ttl>5</ttl>
+		<item>
+		<title>Restock : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez La Cite des Nuages à 499,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
+		<guid isPermaLink="false">rc-event-10193</guid>
+		<pubDate>Mon, 14 Dec 2026 14:37:06 +0000</pubDate>
+		<description>Restock : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez La Cite des Nuages à 499,00 €. Lien direct vers la boutique : https://www.lacitedesnuages.be/fr/73007-pokemon-jcc-30e-anniversaire-collection-ultra-premium-upc-mentali-ex-francais.html</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez La Cite des Nuages à 259,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10192</guid>
+		<pubDate>Mon, 14 Dec 2026 14:37:06 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez La Cite des Nuages à 259,00 €. Lien direct vers la boutique : https://www.lacitedesnuages.be/fr/74035-pokemon-jcc-me-06-regne-delta-display-scelle-de-36-boosters-francais.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez The Magical Store à 27,95 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-10191</guid>
+		<pubDate>Mon, 14 Dec 2026 14:35:23 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez The Magical Store à 27,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-mini-tin-30-ans-2/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez The Magical Store à 89,95 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10188</guid>
+		<pubDate>Mon, 14 Dec 2026 12:53:27 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez The Magical Store à 89,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-etb-regne-delta-2/</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez Displayz à 229,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-10182</guid>
+		<pubDate>Mon, 14 Dec 2026 12:38:19 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez Displayz à 229,90 €. Lien direct vers la boutique : https://displayz.com/287-précodisplay-pokémon-me5-nuit-noire-neuf-scellé-vérifié.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Évolutions Prismatiques chez Ultrajeux à 169,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-10177</guid>
+		<pubDate>Mon, 14 Dec 2026 11:49:25 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Évolutions Prismatiques chez Ultrajeux à 169,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-29343-ev85-ecarlate-et-violet-evolutions-prismatiques-0196214105140.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Ultrajeux à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-10175</guid>
+		<pubDate>Mon, 14 Dec 2026 11:38:23 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Ultrajeux à 149,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-31100-me01-mega-evolution-mega-lucario-0196214114852.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Ultrajeux à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-10174</guid>
+		<pubDate>Mon, 14 Dec 2026 11:38:23 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Ultrajeux à 149,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-31099-me01-mega-evolution-mega-gardevoir-0196214114852.html</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution chez Ultrajeux à 349,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-10173</guid>
+		<pubDate>Mon, 14 Dec 2026 11:38:23 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution chez Ultrajeux à 349,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-31098-display-36-boosters-me01-mega-evolution-0196214115934.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Héros Transcendants chez Ultrajeux à 229,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me2-5-heros-transcendants/</link>
+		<guid isPermaLink="false">rc-event-10167</guid>
+		<pubDate>Mon, 14 Dec 2026 11:27:34 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Héros Transcendants chez Ultrajeux à 229,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-32039-me25-mega-evolution-heros-transcendants-0196214132481.html</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Yukistore à 79,99 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-10163</guid>
+		<pubDate>Mon, 14 Dec 2026 10:00:32 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Yukistore à 79,99 €. Lien direct vers la boutique : https://www.yukistore.fr/produit/pokemon-ev8-5-bundle-de-6-boosters-evolutions-prismatiques-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez Sneyzen Corp à 76,99 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me2-5-heros-transcendants/</link>
+		<guid isPermaLink="false">rc-event-10147</guid>
+		<pubDate>Mon, 14 Dec 2026 02:11:48 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez Sneyzen Corp à 76,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/bundle-me2-5-heros-transcendants</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution chez Sneyzen Corp à 24,99 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-10146</guid>
+		<pubDate>Mon, 14 Dec 2026 02:11:48 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution chez Sneyzen Corp à 24,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/tripack-me01-mega-evolution</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Sneyzen Corp à 84,99 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10145</guid>
+		<pubDate>Mon, 14 Dec 2026 02:11:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Sneyzen Corp à 84,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/etb-me06?variant=60130623979845</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez Sneyzen Corp à 89,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-premium-metamorph/</link>
+		<guid isPermaLink="false">rc-event-10144</guid>
+		<pubDate>Mon, 14 Dec 2026 02:11:48 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez Sneyzen Corp à 89,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/coffret-collection-premium-metamorph-30-ans-pokemon</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez The Magical Store à 218,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ultra-premium-mega-dracaufeu-x-ex/</link>
+		<guid isPermaLink="false">rc-event-10138</guid>
+		<pubDate>Sun, 13 Dec 2026 22:16:14 +0000</pubDate>
+		<description>Restock : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez The Magical Store à 218,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-ultra-premium-mega-dracaufeu-x-2/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Mewtwo-ex de la Team Rocket chez The Magical Store à 44,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/mewtwo-ex-team-rocket/</link>
+		<guid isPermaLink="false">rc-event-10137</guid>
+		<pubDate>Sun, 13 Dec 2026 22:10:14 +0000</pubDate>
+		<description>Restock : Coffret Mewtwo-ex de la Team Rocket chez The Magical Store à 44,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-mewtwo-ex-de-la-team-rocket-rivalites-destinees-2/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Spéciale Accessoires Évolutions Prismatiques chez The Magical Store à 64,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev08-5-collection-speciale-accessoires/</link>
+		<guid isPermaLink="false">rc-event-10136</guid>
+		<pubDate>Sun, 13 Dec 2026 22:10:14 +0000</pubDate>
+		<description>Restock : Coffret Collection Spéciale Accessoires Évolutions Prismatiques chez The Magical Store à 64,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-accessoires-evolutions-prismatiques-2/</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez The Magical Store à 49,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10135</guid>
+		<pubDate>Sun, 13 Dec 2026 22:10:14 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez The Magical Store à 49,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-regne-delta-2/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez TCG Speed à 499,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
+		<guid isPermaLink="false">rc-event-10131</guid>
+		<pubDate>Sun, 13 Dec 2026 18:32:49 +0000</pubDate>
+		<description>Restock : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez TCG Speed à 499,00 €. Lien direct vers la boutique : https://tcgspeed.com/products/coffret-ultra-premium-pokemon-30-ans-noctali-ex-soiree</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 29,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-10127</guid>
+		<pubDate>Sun, 13 Dec 2026 17:15:38 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 29,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flammes-fantasmagoriques/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Marskaiosei à 139,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
+		<guid isPermaLink="false">rc-event-10122</guid>
+		<pubDate>Sun, 13 Dec 2026 16:31:32 +0000</pubDate>
+		<description>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Marskaiosei à 139,90 €. Lien direct vers la boutique : https://marskaiosei.fr/products/okemon-collection-poster-premium-mega-evolution-heros-transcendants-mega-lucario</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez Sneyzen Corp à 49,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-nymphali-ex/</link>
+		<guid isPermaLink="false">rc-event-10120</guid>
+		<pubDate>Sun, 13 Dec 2026 16:01:17 +0000</pubDate>
+		<description>Restock : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez Sneyzen Corp à 49,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/coffret-nymphali-30-ans-pokemon</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokeStation à 109,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-10111</guid>
+		<pubDate>Sun, 13 Dec 2026 14:00:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokeStation à 109,90 €. Lien direct vers la boutique : https://pokestation.fr/products/etb-coffret-dresseur-delite-mega-evolution-me01?variant=52564050837832</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokeStation à 109,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-10110</guid>
+		<pubDate>Sun, 13 Dec 2026 14:00:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokeStation à 109,90 €. Lien direct vers la boutique : https://pokestation.fr/products/etb-coffret-dresseur-delite-mega-evolution-me01?variant=52564050805064</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez PokeStation à 129,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-10109</guid>
+		<pubDate>Sun, 13 Dec 2026 14:00:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez PokeStation à 129,90 €. Lien direct vers la boutique : https://pokestation.fr/products/etb-coffret-dresseur-delite-flammes-fantasmagoriques-me02</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez PokeStation à 74,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-10108</guid>
+		<pubDate>Sun, 13 Dec 2026 14:00:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez PokeStation à 74,90 €. Lien direct vers la boutique : https://pokestation.fr/products/etb-coffret-dresseur-delite-chaos-ascendants-me04</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez PokeStation à 89,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-10107</guid>
+		<pubDate>Sun, 13 Dec 2026 14:00:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez PokeStation à 89,90 €. Lien direct vers la boutique : https://pokestation.fr/products/etb-coffret-dresseur-delite-aventures-ensemble-ev09</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Héros Transcendants chez PokeStation à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me2-5-heros-transcendants/</link>
+		<guid isPermaLink="false">rc-event-10106</guid>
+		<pubDate>Sun, 13 Dec 2026 14:00:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Héros Transcendants chez PokeStation à 149,90 €. Lien direct vers la boutique : https://pokestation.fr/products/etb-coffret-dresseur-d-elite-heros-transcendants-ev2-5</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Nuit Noire chez PokeStation à 89,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-10105</guid>
+		<pubDate>Sun, 13 Dec 2026 14:00:48 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Nuit Noire chez PokeStation à 89,90 €. Lien direct vers la boutique : https://pokestation.fr/products/etb-coffret-dresseur-d-elite-nuit-noire-me5</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez Outpost Brussels à 35,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
+		<guid isPermaLink="false">rc-event-10099</guid>
+		<pubDate>Sun, 13 Dec 2026 11:54:02 +0000</pubDate>
+		<description>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez Outpost Brussels à 35,99 €. Lien direct vers la boutique : https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-poster-fr-s</description>
+	</item>
+		<item>
+		<title>Restock : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez Outpost Brussels à 23,99 €</title>
+		<link>https://restock-collector.com/pokemon/duopack/30e-anniversaire-duopack-evoli/</link>
+		<guid isPermaLink="false">rc-event-10098</guid>
+		<pubDate>Sun, 13 Dec 2026 11:54:02 +0000</pubDate>
+		<description>Restock : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez Outpost Brussels à 23,99 €. Lien direct vers la boutique : https://outpostbrussels.be/products/pokemon-30e-anniversaire-pack-2-boosters-evoli-fr-s</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Outpost Brussels à 59,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mew/</link>
+		<guid isPermaLink="false">rc-event-10097</guid>
+		<pubDate>Sun, 13 Dec 2026 11:54:02 +0000</pubDate>
+		<description>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Outpost Brussels à 59,99 €. Lien direct vers la boutique : https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-figurine-mew-fr-s</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Outpost Brussels à 59,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mewtwo/</link>
+		<guid isPermaLink="false">rc-event-10096</guid>
+		<pubDate>Sun, 13 Dec 2026 11:54:02 +0000</pubDate>
+		<description>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Outpost Brussels à 59,99 €. Lien direct vers la boutique : https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-figurine-mewtwo-fr-s</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Ludiheaven à 67,50 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mewtwo/</link>
+		<guid isPermaLink="false">rc-event-10095</guid>
+		<pubDate>Sun, 13 Dec 2026 11:51:27 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Ludiheaven à 67,50 €. Lien direct vers la boutique : https://ludiheaven.com/3402-coffret-pokemon-collection-avec-figurine-30e-anniversaire-mewtwo-fr-.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Ludiheaven à 67,50 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mew/</link>
+		<guid isPermaLink="false">rc-event-10094</guid>
+		<pubDate>Sun, 13 Dec 2026 11:51:27 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Ludiheaven à 67,50 €. Lien direct vers la boutique : https://ludiheaven.com/3401-coffret-pokemon-collection-avec-figurine-30e-anniversaire-mew-fr-.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Amphinobi-ex 30e Anniversaire (30 ans) chez Ludiheaven à 47,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-amphinobi-ex/</link>
+		<guid isPermaLink="false">rc-event-10093</guid>
+		<pubDate>Sun, 13 Dec 2026 11:51:27 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Amphinobi-ex 30e Anniversaire (30 ans) chez Ludiheaven à 47,90 €. Lien direct vers la boutique : https://ludiheaven.com/3400-coffret-pokemon-30e-anniversaire-amphinobi-ex-fr-.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez Ludiheaven à 47,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-nymphali-ex/</link>
+		<guid isPermaLink="false">rc-event-10092</guid>
+		<pubDate>Sun, 13 Dec 2026 11:51:27 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez Ludiheaven à 47,90 €. Lien direct vers la boutique : https://ludiheaven.com/3399-coffret-pokemon-30e-anniversaire-nymphali-ex-fr-.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Poster 30e Anniversaire (30 ans) chez Ludiheaven à 39,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
+		<guid isPermaLink="false">rc-event-10091</guid>
+		<pubDate>Sun, 13 Dec 2026 11:51:27 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Poster 30e Anniversaire (30 ans) chez Ludiheaven à 39,90 €. Lien direct vers la boutique : https://ludiheaven.com/3398-coffret-pokemon-collection-poster-30e-anniversaire-fr-.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Collection Autocollant Réajustable Lucario ou Noadkoko d&#039;Alola 30e Anniversaire (30 ans) chez Ludiheaven à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-autocollant/</link>
+		<guid isPermaLink="false">rc-event-10090</guid>
+		<pubDate>Sun, 13 Dec 2026 11:51:27 +0000</pubDate>
+		<description>Nouvelle fiche : Collection Autocollant Réajustable Lucario ou Noadkoko d&#039;Alola 30e Anniversaire (30 ans) chez Ludiheaven à 34,90 €. Lien direct vers la boutique : https://ludiheaven.com/3397-pokemon-collection-autocollant-reajustable-30e-anniversaire-fr-.html</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/ev10-5-flamme-blanche/</link>
+		<guid isPermaLink="false">rc-event-10078</guid>
+		<pubDate>Sun, 13 Dec 2026 08:26:26 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flamme-blanche/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez CardNexus à 132,00 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-10065</guid>
+		<pubDate>Sun, 13 Dec 2026 05:00:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez CardNexus à 132,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223609/ETB%20Flammes%20Fantasmagoriques</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez Dracau Games à 549,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
+		<guid isPermaLink="false">rc-event-10060</guid>
+		<pubDate>Sun, 13 Dec 2026 00:30:03 +0000</pubDate>
+		<description>Restock : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez Dracau Games à 549,90 €. Lien direct vers la boutique : https://www.dracaugames.com/products/pokemon-collection-ultra-premium-30%E1%B5%89-anniversaire-me05-5-journee-mentali</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 39,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-10057</guid>
+		<pubDate>Sat, 12 Dec 2026 23:42:48 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 39,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/bundle-pokemon-me04-chaos-ascendant-6-boosters</description>
+	</item>
+		<item>
+		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
+		<guid isPermaLink="false">rc-event-10050</guid>
+		<pubDate>Sat, 12 Dec 2026 22:03:35 +0000</pubDate>
+		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-mentali-30-ans/</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez Games Avenue à 219,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-10036</guid>
+		<pubDate>Sat, 12 Dec 2026 18:15:49 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez Games Avenue à 219,00 €. Lien direct vers la boutique : https://gamesavenue.fr/products/pokemon-display-mega-evolution-me04-chaos-ascendant-francais</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Mon Poke Store à 259,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
+		<guid isPermaLink="false">rc-event-10029</guid>
+		<pubDate>Sat, 12 Dec 2026 17:43:19 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Mon Poke Store à 259,90 €. Lien direct vers la boutique : https://www.monpokestore.fr/products/coffret-151-eaux-florissantes-pokemon-edition-collector-fr</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Ledecompte à 230,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-10027</guid>
+		<pubDate>Sat, 12 Dec 2026 17:30:12 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Ledecompte à 230,00 €. Lien direct vers la boutique : https://ledecompte.fr/pokemon-ev08-display-36-booster-etincelles-deferlantes/</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Ledecompte à 200,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-10026</guid>
+		<pubDate>Sat, 12 Dec 2026 17:30:12 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Ledecompte à 200,00 €. Lien direct vers la boutique : https://ledecompte.fr/pokemon-ev09-aventures-ensemble-display-de-36-boosters/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Games Avenue à 229,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-10024</guid>
+		<pubDate>Sat, 12 Dec 2026 17:22:49 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Games Avenue à 229,00 €. Lien direct vers la boutique : https://gamesavenue.fr/products/pokemon-display-36-boosters-flammes-obsidiennes</description>
+	</item>
+	</channel>
+</rss>
+	
