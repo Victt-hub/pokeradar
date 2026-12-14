@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Kuro Star à 84,95 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10201</guid>
+		<pubDate>Mon, 14 Dec 2026 17:01:02 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Kuro Star à 84,95 €. Lien direct vers la boutique : https://kuro-star.com/products/coffret-dresseur-delite-etb-me6-regne-delta-1</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez La Cite des Nuages à 94,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10197</guid>
+		<pubDate>Mon, 14 Dec 2026 15:35:12 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez La Cite des Nuages à 94,90 €. Lien direct vers la boutique : https://www.lacitedesnuages.be/fr/74031-pokemon-jcc-me-06-regne-delta-etb-coffret-dresseur-d-elite-francais.html</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Règne Delta chez La Cite des Nuages à 18,90 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10196</guid>
+		<pubDate>Mon, 14 Dec 2026 15:35:12 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Règne Delta chez La Cite des Nuages à 18,90 €. Lien direct vers la boutique : https://www.lacitedesnuages.be/fr/74033-pokemon-jcc-me-06-regne-delta-pack-de-3-boosters-1-carte-promo-otaria-francais.html</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez La Cite des Nuages à 499,00 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
 		<guid isPermaLink="false">rc-event-10193</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-10029</guid>
 		<pubDate>Sat, 12 Dec 2026 17:43:19 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Mon Poke Store à 259,90 €. Lien direct vers la boutique : https://www.monpokestore.fr/products/coffret-151-eaux-florissantes-pokemon-edition-collector-fr</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Ledecompte à 230,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-10027</guid>
-		<pubDate>Sat, 12 Dec 2026 17:30:12 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Ledecompte à 230,00 €. Lien direct vers la boutique : https://ledecompte.fr/pokemon-ev08-display-36-booster-etincelles-deferlantes/</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Ledecompte à 200,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10026</guid>
-		<pubDate>Sat, 12 Dec 2026 17:30:12 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Ledecompte à 200,00 €. Lien direct vers la boutique : https://ledecompte.fr/pokemon-ev09-aventures-ensemble-display-de-36-boosters/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Games Avenue à 229,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-10024</guid>
-		<pubDate>Sat, 12 Dec 2026 17:22:49 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Games Avenue à 229,00 €. Lien direct vers la boutique : https://gamesavenue.fr/products/pokemon-display-36-boosters-flammes-obsidiennes</description>
 	</item>
 	</channel>
 </rss>
