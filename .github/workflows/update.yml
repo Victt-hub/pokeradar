@@ -5,9 +5,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: relire-sources
+  cancel-in-progress: false
 jobs:
   fetch:
+    if: github.repository == 'Victt-hub/pokeradar'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -2,6 +2,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 const sources = JSON.parse(await readFile(new URL('./sources.json', import.meta.url)));
 const out = new URL('../data/', import.meta.url);
+const MAX = 2_000_000; // 2 Mo par source au plus
 let ok = 0;
 for (const s of sources) {
   try {
@@ -9,6 +10,7 @@ for (const s of sources) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     const t = await r.text();
     if (!t.trim()) throw new Error('vide');
+    if (t.length > MAX) throw new Error('trop gros (' + t.length + ')'); // évite de gonfler le dépôt
     await writeFile(new URL(s.id + '.txt', out), t);
     ok++; console.log('ok', s.id, t.length);
   } catch (e) { console.log('échec', s.id, e.message); } // on garde l'ancienne copie
