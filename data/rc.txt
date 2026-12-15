@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez Kairyu à 129,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-10259</guid>
+		<pubDate>Tue, 15 Dec 2026 11:55:32 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez Kairyu à 129,90 €. Lien direct vers la boutique : https://kairyu.fr/products/scelle-elite-trainer-box-me02-flammes-fantasmagoriques-fr?variant=56010383589711</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Fairplay à 6,50 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-10252</guid>
+		<pubDate>Tue, 15 Dec 2026 11:24:06 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/-pokemongold-/11447-pokemon-booster-ecarlate-violet-ev08-etincelles-deferlantes-820650559150.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Les Dés Masqués à 112,50 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-10247</guid>
+		<pubDate>Tue, 15 Dec 2026 10:43:49 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Les Dés Masqués à 112,50 €. Lien direct vers la boutique : https://www.lesdesmaskes.fr/boutique-en-ligne-v2/tous-les-produits/cartes-a-collectionner/pokemon/pokemon-me01-coffret-dresseur-delite-etb/</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez Les Dés Masqués à 54,50 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me2-5-heros-transcendants/</link>
+		<guid isPermaLink="false">rc-event-10246</guid>
+		<pubDate>Tue, 15 Dec 2026 10:43:49 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez Les Dés Masqués à 54,50 €. Lien direct vers la boutique : https://www.lesdesmaskes.fr/boutique-en-ligne-v2/tous-les-produits/cartes-a-collectionner/pokemon/pokemon-me02-5-mega-evolution-heros-transcendants-bundle-6-boosters/</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez UPC TCG à 84,90 €</title>
 		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
 		<guid isPermaLink="false">rc-event-10244</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-10090</guid>
 		<pubDate>Sun, 13 Dec 2026 11:51:27 +0000</pubDate>
 		<description>Nouvelle fiche : Collection Autocollant Réajustable Lucario ou Noadkoko d&#039;Alola 30e Anniversaire (30 ans) chez Ludiheaven à 34,90 €. Lien direct vers la boutique : https://ludiheaven.com/3397-pokemon-collection-autocollant-reajustable-30e-anniversaire-fr-.html</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev10-5-flamme-blanche/</link>
-		<guid isPermaLink="false">rc-event-10078</guid>
-		<pubDate>Sun, 13 Dec 2026 08:26:26 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flamme-blanche/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez CardNexus à 132,00 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-10065</guid>
-		<pubDate>Sun, 13 Dec 2026 05:00:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez CardNexus à 132,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223609/ETB%20Flammes%20Fantasmagoriques</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez Dracau Games à 549,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
-		<guid isPermaLink="false">rc-event-10060</guid>
-		<pubDate>Sun, 13 Dec 2026 00:30:03 +0000</pubDate>
-		<description>Restock : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez Dracau Games à 549,90 €. Lien direct vers la boutique : https://www.dracaugames.com/products/pokemon-collection-ultra-premium-30%E1%B5%89-anniversaire-me05-5-journee-mentali</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 39,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me04-chaos-ascendant/</link>
-		<guid isPermaLink="false">rc-event-10057</guid>
-		<pubDate>Sat, 12 Dec 2026 23:42:48 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 39,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/bundle-pokemon-me04-chaos-ascendant-6-boosters</description>
 	</item>
 	</channel>
 </rss>
