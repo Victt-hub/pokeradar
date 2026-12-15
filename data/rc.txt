@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez UPC TCG à 84,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10244</guid>
+		<pubDate>Tue, 15 Dec 2026 09:52:06 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez UPC TCG à 84,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/pokemon-etb-coffret-dresseur-elite-me06-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Next Hobby à 72,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-10242</guid>
+		<pubDate>Tue, 15 Dec 2026 09:28:34 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Next Hobby à 72,90 €. Lien direct vers la boutique : https://nexthobby.fr/produit/precommande-po-kemon-m-e06-reg-ne-d-elta-cof-fret-dr-esseur-delit-e/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Premium avec Figurine Méga-Lucario-ex chez La Cite des Nuages à 26,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-figurine-mega-lucario-ex/</link>
+		<guid isPermaLink="false">rc-event-10234</guid>
+		<pubDate>Tue, 15 Dec 2026 08:38:39 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium avec Figurine Méga-Lucario-ex chez La Cite des Nuages à 26,90 €. Lien direct vers la boutique : https://www.lacitedesnuages.be/fr/73284-pokemon-select-action-figurine-mega-lucario.html</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Kuro Star à 84,95 €</title>
 		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
 		<guid isPermaLink="false">rc-event-10201</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-10057</guid>
 		<pubDate>Sat, 12 Dec 2026 23:42:48 +0000</pubDate>
 		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 39,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/bundle-pokemon-me04-chaos-ascendant-6-boosters</description>
-	</item>
-		<item>
-		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
-		<guid isPermaLink="false">rc-event-10050</guid>
-		<pubDate>Sat, 12 Dec 2026 22:03:35 +0000</pubDate>
-		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-mentali-30-ans/</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez Games Avenue à 219,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/me04-chaos-ascendant/</link>
-		<guid isPermaLink="false">rc-event-10036</guid>
-		<pubDate>Sat, 12 Dec 2026 18:15:49 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez Games Avenue à 219,00 €. Lien direct vers la boutique : https://gamesavenue.fr/products/pokemon-display-mega-evolution-me04-chaos-ascendant-francais</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Mon Poke Store à 259,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
-		<guid isPermaLink="false">rc-event-10029</guid>
-		<pubDate>Sat, 12 Dec 2026 17:43:19 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Mon Poke Store à 259,90 €. Lien direct vers la boutique : https://www.monpokestore.fr/products/coffret-151-eaux-florissantes-pokemon-edition-collector-fr</description>
 	</item>
 	</channel>
 </rss>
