@@ -8,6 +8,286 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 149,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-gardevoir/</link>
+		<guid isPermaLink="false">rc-event-11042</guid>
+		<pubDate>Wed, 16 Dec 2026 17:05:17 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 149,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23361-pokemon-coffret-break-evolution-box-arcanine-english-edition-.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Flammes Obsidiennes chez Les Contrées du Jeu à 6,60 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11041</guid>
+		<pubDate>Wed, 16 Dec 2026 17:00:38 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Flammes Obsidiennes chez Les Contrées du Jeu à 6,60 €. Lien direct vers la boutique : https://lescontreesdujeu.com/produit/pokemon-ev03-flammes-obsidiennes-booster/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez Les Contrées du Jeu à 6,60 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11040</guid>
+		<pubDate>Wed, 16 Dec 2026 17:00:38 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez Les Contrées du Jeu à 6,60 €. Lien direct vers la boutique : https://lescontreesdujeu.com/produit/pokemon-ev08-etincelles-deferlantes-booster/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Aventures Ensemble chez Les Contrées du Jeu à 6,60 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11039</guid>
+		<pubDate>Wed, 16 Dec 2026 17:00:38 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Aventures Ensemble chez Les Contrées du Jeu à 6,60 €. Lien direct vers la boutique : https://lescontreesdujeu.com/produit/pokemon-ev09-aventures-ensemble-booster/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Rivalités Destinées chez Les Contrées du Jeu à 6,60 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11038</guid>
+		<pubDate>Wed, 16 Dec 2026 17:00:38 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Rivalités Destinées chez Les Contrées du Jeu à 6,60 €. Lien direct vers la boutique : https://lescontreesdujeu.com/produit/pokemon-ev10-rivalites-destinees-booster/</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet : 151 chez Snooop à 18,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-5-151/</link>
+		<guid isPermaLink="false">rc-event-11036</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet : 151 chez Snooop à 18,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-pokemon-151-sv2a-1</description>
+	</item>
+		<item>
+		<title>Restock : Booster Mascarade Crépusculaire chez Snooop à 8,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev06-mascarade-crepusculaire/</link>
+		<guid isPermaLink="false">rc-event-11035</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Booster Mascarade Crépusculaire chez Snooop à 8,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-mascarade-crepusculaire-ev06</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Snooop à 89,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev06-5-fable-nebuleuse/</link>
+		<guid isPermaLink="false">rc-event-11034</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Snooop à 89,90 €. Lien direct vers la boutique : https://snooop.gg/products/etb-pokemon-ecarlate-et-violet-fable-nebuleuse-ev6-5</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Snooop à 12,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11033</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Snooop à 12,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-sous-blister-pokemon-ecarlate-et-violet-evolution-a-paldea-ev02-1</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Écarlate et Violet chez Snooop à 10,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev01/</link>
+		<guid isPermaLink="false">rc-event-11032</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Booster sous blister Écarlate et Violet chez Snooop à 10,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-sous-blister-pokemon-ecarlate-et-violet-ev01</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Mascarade Crépusculaire chez Snooop à 72,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev06-mascarade-crepusculaire/</link>
+		<guid isPermaLink="false">rc-event-11027</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Mascarade Crépusculaire chez Snooop à 72,90 €. Lien direct vers la boutique : https://snooop.gg/products/etb-pokemon-ecarlate-et-violet-mascarade-crepusculaire-ev06</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet chez Snooop à 9,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev01-ecarlate-et-violet/</link>
+		<guid isPermaLink="false">rc-event-11026</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet chez Snooop à 9,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-ev01?variant=52753820909891</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Snooop à 269,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev01-ecarlate-et-violet/</link>
+		<guid isPermaLink="false">rc-event-11025</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Snooop à 269,90 €. Lien direct vers la boutique : https://snooop.gg/products/display-pokemon-ecarlate-et-violet-ev01</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Snooop à 9,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11024</guid>
+		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Snooop à 9,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-etincelles-deferlantes-ev08</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez Mega World TCG à 579,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ultra-premium-mega-dracaufeu-x-ex/</link>
+		<guid isPermaLink="false">rc-event-11022</guid>
+		<pubDate>Wed, 16 Dec 2026 16:15:47 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez Mega World TCG à 579,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/epee-et-bouclier-collection-ultra-premium-dracaufeu-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Précommande : Booster sous blister Méga-Évolution : Règne Delta chez LuxTCG à 7,49 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11021</guid>
+		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
+		<description>Précommande : Booster sous blister Méga-Évolution : Règne Delta chez LuxTCG à 7,49 €. Lien direct vers la boutique : https://luxtcg.be/products/blister-regne-delta-me06-fr?variant=57783752393077</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez LuxTCG à 249,95 €</title>
+		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11020</guid>
+		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez LuxTCG à 249,95 €. Lien direct vers la boutique : https://luxtcg.be/products/display-regne-delta-me06-fr</description>
+	</item>
+		<item>
+		<title>Précommande : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez LuxTCG à 99,95 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11019</guid>
+		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
+		<description>Précommande : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez LuxTCG à 99,95 €. Lien direct vers la boutique : https://luxtcg.be/products/etb-regne-delta-me06-fr</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez LuxTCG à 59,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11018</guid>
+		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez LuxTCG à 59,95 €. Lien direct vers la boutique : https://luxtcg.be/products/bundle-regne-delta-me06-fr</description>
+	</item>
+		<item>
+		<title>Restock : Booster Aventures Ensemble chez Lootbox Jeux à 7,00 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11017</guid>
+		<pubDate>Wed, 16 Dec 2026 16:05:47 +0000</pubDate>
+		<description>Restock : Booster Aventures Ensemble chez Lootbox Jeux à 7,00 €. Lien direct vers la boutique : https://lootboxjeux.fr/products/booster-ev09-fr</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Lootbox Jeux à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11016</guid>
+		<pubDate>Wed, 16 Dec 2026 16:05:47 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Lootbox Jeux à 7,90 €. Lien direct vers la boutique : https://lootboxjeux.fr/products/pokemon-booster-ev08-fr</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Premium Ogerpon-ex chez Trading Cards XXX à 54,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-premium-ogerpon-ex/</link>
+		<guid isPermaLink="false">rc-event-11015</guid>
+		<pubDate>Wed, 16 Dec 2026 16:03:02 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Ogerpon-ex chez Trading Cards XXX à 54,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-novembre-2024-ogerpon-ex</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez GoRetroGaming à 60,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-premium-metamorph/</link>
+		<guid isPermaLink="false">rc-event-11011</guid>
+		<pubDate>Wed, 16 Dec 2026 15:52:57 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez GoRetroGaming à 60,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/ditto-premium-collection-30th-celebration-en-pokemon/</description>
+	</item>
+		<item>
+		<title>Restock : Booster Flammes Obsidiennes chez Boutique Loufoque à 6,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11010</guid>
+		<pubDate>Wed, 16 Dec 2026 15:47:47 +0000</pubDate>
+		<description>Restock : Booster Flammes Obsidiennes chez Boutique Loufoque à 6,90 €. Lien direct vers la boutique : https://shop.loufoque.fr/products/pokemon-booster-flammes-obsidiennes</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet : Faille Paradoxe chez Coollectors à 179,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev04-faille-paradoxe/</link>
+		<guid isPermaLink="false">rc-event-11009</guid>
+		<pubDate>Wed, 16 Dec 2026 15:42:17 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet : Faille Paradoxe chez Coollectors à 179,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-dresseur-d-lite-etb-pok-mon-faille-paradoxe-ev4-rugit-lune</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Écarlate et Violet : Étincelles Déferlantes chez Snooop à 12,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11008</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Booster sous blister Écarlate et Violet : Étincelles Déferlantes chez Snooop à 12,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-sous-blister-pokemon-ecarlate-et-violet-etincelles-deferlantes-ev08</description>
+	</item>
+		<item>
+		<title>Restock : Booster Aventures Ensemble chez Snooop à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11007</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Booster Aventures Ensemble chez Snooop à 7,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-aventures-ensemble-ev9</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez Snooop à 249,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11006</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez Snooop à 249,90 €. Lien direct vers la boutique : https://snooop.gg/products/display-36-boosters-pokemon-ecarlate-et-violet-evolutions-a-paldea-ev02</description>
+	</item>
+		<item>
+		<title>Restock : Booster Évolutions à Paldea chez Snooop à 10,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11005</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Booster Évolutions à Paldea chez Snooop à 10,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-evolutions-a-paldea-ev02</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Fable Nébuleuse chez Snooop à 49,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev06-5-fable-nebuleuse/</link>
+		<guid isPermaLink="false">rc-event-11004</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Fable Nébuleuse chez Snooop à 49,90 €. Lien direct vers la boutique : https://snooop.gg/products/bundle-de-6-boosters-pokemon-ecarlate-et-violet-ev6-5-fable-nebuleuse</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Premium Ampibidou-ex de Mashynn chez Snooop à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-premium-ampibidou-ex-de-mashynn/</link>
+		<guid isPermaLink="false">rc-event-11003</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Ampibidou-ex de Mashynn chez Snooop à 59,90 €. Lien direct vers la boutique : https://snooop.gg/products/coffret-pokemon-ecarlate-et-violet-ampibidou-ex-de-mashynn</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez Snooop à 99,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11002</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez Snooop à 99,90 €. Lien direct vers la boutique : https://snooop.gg/products/etb-pokemon-ecarlate-et-violet-aventures-ensemble-ev9</description>
+	</item>
+		<item>
+		<title>Restock : Booster Faille Paradoxe chez Snooop à 9,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev04-faille-paradoxe/</link>
+		<guid isPermaLink="false">rc-event-10998</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Booster Faille Paradoxe chez Snooop à 9,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-faille-paradoxe-ev04</description>
+	</item>
+		<item>
+		<title>Restock : Booster Forces Temporelles chez Snooop à 10,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev05-forces-temporelles/</link>
+		<guid isPermaLink="false">rc-event-10997</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Booster Forces Temporelles chez Snooop à 10,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-forces-temporelles-ev05</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez Snooop à 349,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-10996</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez Snooop à 349,90 €. Lien direct vers la boutique : https://snooop.gg/products/display-36-boosters-pokemon-ecarlate-et-violet-flammes-obsidiennes-ev03</description>
+	</item>
+		<item>
+		<title>Restock : Booster Rivalités Destinées chez Snooop à 9,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-10995</guid>
+		<pubDate>Wed, 16 Dec 2026 15:32:17 +0000</pubDate>
+		<description>Restock : Booster Rivalités Destinées chez Snooop à 9,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-rivalites-destinees-ev10</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez GoRetroGaming à 120,00 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-10982</guid>
+		<pubDate>Wed, 16 Dec 2026 15:24:25 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez GoRetroGaming à 120,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/etb-30-ans-pokemon/</description>
+	</item>
+		<item>
+		<title>Restock : Booster Rivalités Destinées chez GoRetroGaming à 10,00 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-10981</guid>
+		<pubDate>Wed, 16 Dec 2026 15:21:34 +0000</pubDate>
+		<description>Restock : Booster Rivalités Destinées chez GoRetroGaming à 10,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/booster-ev10-rivalites-destinees-pokemon/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez GoRetroGaming à 20,00 €</title>
+		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-10980</guid>
+		<pubDate>Wed, 16 Dec 2026 15:21:34 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez GoRetroGaming à 20,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/mini-ev8-5-evolutions-prismatiques-pokemon/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez Boutique Loufoque à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-10973</guid>
+		<pubDate>Wed, 16 Dec 2026 15:18:17 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez Boutique Loufoque à 7,90 €. Lien direct vers la boutique : https://shop.loufoque.fr/products/pokemon-etincelles-deferlantes</description>
+	</item>
+		<item>
 		<title>Restock : Booster sous blister Écarlate et Violet chez Coollectors à 12,90 €</title>
 		<link>https://restock-collector.com/pokemon/blister/ev01/</link>
 		<guid isPermaLink="false">rc-event-10965</guid>
@@ -76,286 +356,6 @@
 		<guid isPermaLink="false">rc-event-10954</guid>
 		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
 		<description>Restock : Booster sous blister Méga-Évolution chez Coollectors à 12,90 €. Lien direct vers la boutique : https://coollectors.fr/products/precommande-art-set-pokemon-4-illustrations-differentes-de-boosters-me01-mega-evolution</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Coollectors à 149,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-10953</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Coollectors à 149,90 €. Lien direct vers la boutique : https://coollectors.fr/products/precommande-coffret-pokemon-dresseur-d-elite-lucario-me01-mega-evolution-protections-acryliques</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Coollectors à 289,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
-		<guid isPermaLink="false">rc-event-10952</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Coollectors à 289,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-pokemon-collection-super-premium-prismatiques-ev08-5-evolutions-prismatiques-francais</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Coollectors à 360,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
-		<guid isPermaLink="false">rc-event-10951</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Coollectors à 360,00 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-pokemon-collection-eaux-florissantes-ev03-5-151-francais</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Aventures Ensemble chez Boutique Loufoque à 5,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10950</guid>
-		<pubDate>Wed, 16 Dec 2026 14:54:17 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Aventures Ensemble chez Boutique Loufoque à 5,90 €. Lien direct vers la boutique : https://shop.loufoque.fr/products/pokemon-booster-aventure-ensemble</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 149,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
-		<guid isPermaLink="false">rc-event-10949</guid>
-		<pubDate>Wed, 16 Dec 2026 14:41:06 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 149,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23360-pokemon-coffret-break-evolution-box-arcanine-english-edition-.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Sagesse Paradoxe (Vert-de-Fer-ex, Chef-de-Fer-ex et Roc-de-Fer-ex) chez Trading Cards XXX à 64,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-sagesse-paradoxe/</link>
-		<guid isPermaLink="false">rc-event-10948</guid>
-		<pubDate>Wed, 16 Dec 2026 14:34:32 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Sagesse Paradoxe (Vert-de-Fer-ex, Chef-de-Fer-ex et Roc-de-Fer-ex) chez Trading Cards XXX à 64,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-sagesse-paradoxe-vert-de-fer-ex-chef-de-fer-ex-roc-de-fer-ex</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Poke Geek à 229,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
-		<guid isPermaLink="false">rc-event-10944</guid>
-		<pubDate>Wed, 16 Dec 2026 14:33:33 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Poke Geek à 229,90 €. Lien direct vers la boutique : https://www.poke-geek.fr/products/coffret-collection-super-premium-pre-ecarlate-et-violet-08-5-fr</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution chez Coollectors à 349,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-10939</guid>
-		<pubDate>Wed, 16 Dec 2026 14:21:33 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution chez Coollectors à 349,90 €. Lien direct vers la boutique : https://coollectors.fr/products/display-pokemon-mega-evolution-me01-boite-de-36-boosters-francais</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez Dong-Co à 599,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
-		<guid isPermaLink="false">rc-event-10938</guid>
-		<pubDate>Wed, 16 Dec 2026 14:20:09 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez Dong-Co à 599,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23359-pokemon-coffret-break-evolution-box-arcanine-english-edition-.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez GoRetroGaming à 8,00 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-10931</guid>
-		<pubDate>Wed, 16 Dec 2026 14:03:15 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez GoRetroGaming à 8,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/booster-ev08-etincelles-deferlantes-pokemon/</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Trading Cards XXX à 219,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10923</guid>
-		<pubDate>Wed, 16 Dec 2026 13:57:32 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Trading Cards XXX à 219,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-display-boite-de-36-boosters-ev09-aventures-ensemble</description>
-	</item>
-		<item>
-		<title>Restock : Booster Aventures Ensemble chez Trading Cards XXX à 6,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10922</guid>
-		<pubDate>Wed, 16 Dec 2026 13:57:32 +0000</pubDate>
-		<description>Restock : Booster Aventures Ensemble chez Trading Cards XXX à 6,50 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-booster-de-10-cartes-ev09-aventures-ensemble</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Équilibre Parfait chez Poke Geek à 72,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me03-equilibre-parfait/</link>
-		<guid isPermaLink="false">rc-event-10918</guid>
-		<pubDate>Wed, 16 Dec 2026 13:57:17 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Équilibre Parfait chez Poke Geek à 72,90 €. Lien direct vers la boutique : https://www.poke-geek.fr/products/coffret-dresseur-elite-zygarde-equilibre-parfait-me03-francais</description>
-	</item>
-		<item>
-		<title>Restock : Booster Méga-Évolution : Équilibre Parfait chez Poke Geek à 6,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me03-equilibre-parfait/</link>
-		<guid isPermaLink="false">rc-event-10916</guid>
-		<pubDate>Wed, 16 Dec 2026 13:57:17 +0000</pubDate>
-		<description>Restock : Booster Méga-Évolution : Équilibre Parfait chez Poke Geek à 6,90 €. Lien direct vers la boutique : https://www.poke-geek.fr/products/booster-pokemon-equilibre-parfait-me03-fr-non-trie</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Aventures Ensemble chez GoRetroGaming à 8,00 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10914</guid>
-		<pubDate>Wed, 16 Dec 2026 13:57:17 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Aventures Ensemble chez GoRetroGaming à 8,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/booster-ev09-aventures-ensemble-pokemon/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez GoRetroGaming à 90,00 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-10913</guid>
-		<pubDate>Wed, 16 Dec 2026 13:57:17 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez GoRetroGaming à 90,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/etb-me01-mega-evolution-pokemon/</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez Arakemon à 219,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
-		<guid isPermaLink="false">rc-event-10910</guid>
-		<pubDate>Wed, 16 Dec 2026 13:20:40 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez Arakemon à 219,99 €. Lien direct vers la boutique : https://www.arakemon.com/product-page/pokémon-me05-nuit-noire-display-de-36-boosters-fr</description>
-	</item>
-		<item>
-		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Trading Cards XXX à 9,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-10909</guid>
-		<pubDate>Wed, 16 Dec 2026 13:20:32 +0000</pubDate>
-		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Trading Cards XXX à 9,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-booster-de-10-cartes-ev08-etincelles-deferlantes</description>
-	</item>
-		<item>
-		<title>Restock : Booster Flammes Obsidiennes chez Lootbox Jeux à 7,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-10908</guid>
-		<pubDate>Wed, 16 Dec 2026 13:18:17 +0000</pubDate>
-		<description>Restock : Booster Flammes Obsidiennes chez Lootbox Jeux à 7,90 €. Lien direct vers la boutique : https://lootboxjeux.fr/products/pokemon-ev03-booster-flammes-obsidiennes-fr</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Boutique Loufoque à 129,00 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-10907</guid>
-		<pubDate>Wed, 16 Dec 2026 13:08:33 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Boutique Loufoque à 129,00 €. Lien direct vers la boutique : https://shop.loufoque.fr/products/pokemon-30-anniversaire-coffret-dresseur-delite</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Rivalités Destinées chez Boutique Loufoque à 7,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-10906</guid>
-		<pubDate>Wed, 16 Dec 2026 13:08:33 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Rivalités Destinées chez Boutique Loufoque à 7,90 €. Lien direct vers la boutique : https://shop.loufoque.fr/products/pokemon-booster-rivalites-destinees</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez Lootbox Jeux à 279,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-10905</guid>
-		<pubDate>Wed, 16 Dec 2026 13:08:18 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez Lootbox Jeux à 279,90 €. Lien direct vers la boutique : https://lootboxjeux.fr/products/pokemon-ev10-rivalites-destinees-display-36-boosters-fr</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez Arakemon à 124,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-10904</guid>
-		<pubDate>Wed, 16 Dec 2026 12:54:21 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez Arakemon à 124,99 €. Lien direct vers la boutique : https://www.arakemon.com/product-page/display-pokemon-me06-regne-delta-36-boosters-fr</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Pokemon Shop FR à 259,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
-		<guid isPermaLink="false">rc-event-10903</guid>
-		<pubDate>Wed, 16 Dec 2026 12:50:48 +0000</pubDate>
-		<description>Restock : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Pokemon Shop FR à 259,90 €. Lien direct vers la boutique : https://www.pokemonshop.fr/products/pokemon-coffret-super-premium-ev8-5-evolutions-prismatiques</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Équilibre Parfait chez Pokemon Shop FR à 68,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me03-equilibre-parfait/</link>
-		<guid isPermaLink="false">rc-event-10902</guid>
-		<pubDate>Wed, 16 Dec 2026 12:50:48 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Équilibre Parfait chez Pokemon Shop FR à 68,90 €. Lien direct vers la boutique : https://www.pokemonshop.fr/products/pokemon-me03-coffret-etb-equilibre-parfait-fr-neuf-preco</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez Pokemon Shop FR à 74,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me04-chaos-ascendant/</link>
-		<guid isPermaLink="false">rc-event-10901</guid>
-		<pubDate>Wed, 16 Dec 2026 12:50:48 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez Pokemon Shop FR à 74,90 €. Lien direct vers la boutique : https://www.pokemonshop.fr/products/pokemon-me04-coffret-etb-chaos-ascendant-fr-preco</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Snooop à 269,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10860</guid>
-		<pubDate>Wed, 16 Dec 2026 12:46:32 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez Snooop à 269,90 €. Lien direct vers la boutique : https://snooop.gg/products/display-36-boosters-pokemon-ecarlate-et-violet-aventures-ensemble-ev9</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Écarlate et Violet : Évolutions à Paldea chez Snooop à 33,90 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev02-evolutions-a-paldea/</link>
-		<guid isPermaLink="false">rc-event-10857</guid>
-		<pubDate>Wed, 16 Dec 2026 12:46:32 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Écarlate et Violet : Évolutions à Paldea chez Snooop à 33,90 €. Lien direct vers la boutique : https://snooop.gg/products/tripack-pokemon-ecarlate-et-violet-evolutions-a-paldea-ev02</description>
-	</item>
-		<item>
-		<title>Restock : Booster Flammes Obsidiennes chez Snooop à 9,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-10856</guid>
-		<pubDate>Wed, 16 Dec 2026 12:46:32 +0000</pubDate>
-		<description>Restock : Booster Flammes Obsidiennes chez Snooop à 9,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-flammes-obsidiennes-ev03</description>
-	</item>
-		<item>
-		<title>Restock : Collection Premium Méga-Amphinobi-ex chez Coollectors à 49,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
-		<guid isPermaLink="false">rc-event-10852</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Collection Premium Méga-Amphinobi-ex chez Coollectors à 49,90 €. Lien direct vers la boutique : https://coollectors.fr/products/pokemon-collection-premium-mega-amphinobi-ex</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez Coollectors à 249,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ultra-premium-mega-dracaufeu-x-ex/</link>
-		<guid isPermaLink="false">rc-event-10851</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez Coollectors à 249,90 €. Lien direct vers la boutique : https://coollectors.fr/products/pokemon-coffret-ultra-premium-mega-dracaufeu-x-ex</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Poster Évolutions Prismatiques chez Coollectors à 49,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-collection-poster/</link>
-		<guid isPermaLink="false">rc-event-10850</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Coffret Collection Poster Évolutions Prismatiques chez Coollectors à 49,90 €. Lien direct vers la boutique : https://coollectors.fr/products/collection-poster-pokemon-evolutions-prismatiques</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez Coollectors à 59,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
-		<guid isPermaLink="false">rc-event-10849</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez Coollectors à 59,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-collection-poster-30e-anniversaire</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez Coollectors à 249,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/me04-chaos-ascendant/</link>
-		<guid isPermaLink="false">rc-event-10848</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez Coollectors à 249,90 €. Lien direct vers la boutique : https://coollectors.fr/products/display-pokemon-chaos-ascendant-de-36-boosters</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez Coollectors à 99,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-10847</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez Coollectors à 99,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-bundle-de-6-booster-30e-anniversaire-pokemon</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Aventures Ensemble chez Coollectors à 22,90 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10846</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Aventures Ensemble chez Coollectors à 22,90 €. Lien direct vers la boutique : https://coollectors.fr/products/tripack-pokemon-ev09-aventures-ensemble-fr</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Spéciale Accessoires Évolutions Prismatiques chez Coollectors à 69,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-collection-speciale-accessoires/</link>
-		<guid isPermaLink="false">rc-event-10845</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Coffret Collection Spéciale Accessoires Évolutions Prismatiques chez Coollectors à 69,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-special-pokemon-ev8-5-evolutions-prismatiques-pochette-a-accessoires-et-boosters-francais</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Ultra-Premium (UPC) Sulfura-ex de la Team Rocket chez Coollectors à 349,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ultra-premium-sulfura-ex-team-rocket/</link>
-		<guid isPermaLink="false">rc-event-10844</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Coffret Collection Ultra-Premium (UPC) Sulfura-ex de la Team Rocket chez Coollectors à 349,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-pokemon-sulfura-ex-de-la-team-rocket-francais</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez Coollectors à 199,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-10842</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez Coollectors à 199,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-dresseur-delite-etb-pokemon-flammes-fantasmagoriques-francais</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez Coollectors à 329,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-10841</guid>
-		<pubDate>Wed, 16 Dec 2026 12:39:18 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez Coollectors à 329,90 €. Lien direct vers la boutique : https://coollectors.fr/products/display-pokemon-flammes-obsidiennes-36-boosters-francais</description>
 	</item>
 	</channel>
 </rss>
