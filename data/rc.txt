@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez PikaStore à 250,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
+		<guid isPermaLink="false">rc-event-11045</guid>
+		<pubDate>Wed, 16 Dec 2026 18:47:05 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez PikaStore à 250,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-coffret-12-boosters-151-eaux-florissantes.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez PikaStore à 150,00 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11044</guid>
+		<pubDate>Wed, 16 Dec 2026 18:31:24 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez PikaStore à 150,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-coffret-dresseur-d-elite-9-boosters-30eme-anniversaire.html</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 149,99 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-gardevoir/</link>
 		<guid isPermaLink="false">rc-event-11042</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-10956</guid>
 		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
 		<description>Restock : Booster sous blister Écarlate et Violet : Aventures Ensemble chez Coollectors à 11,90 €. Lien direct vers la boutique : https://coollectors.fr/products/booster-blister-pokemon-aventure-ensemble-ev09-fr</description>
-	</item>
-		<item>
-		<title>Restock : Booster sous blister Écarlate et Violet : Étincelles Déferlantes chez Coollectors à 11,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-10955</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Booster sous blister Écarlate et Violet : Étincelles Déferlantes chez Coollectors à 11,90 €. Lien direct vers la boutique : https://coollectors.fr/products/booster-blister-ev08-etincelles-deferlantes-francais</description>
-	</item>
-		<item>
-		<title>Restock : Booster sous blister Méga-Évolution chez Coollectors à 12,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-10954</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Booster sous blister Méga-Évolution chez Coollectors à 12,90 €. Lien direct vers la boutique : https://coollectors.fr/products/precommande-art-set-pokemon-4-illustrations-differentes-de-boosters-me01-mega-evolution</description>
 	</item>
 	</channel>
 </rss>
