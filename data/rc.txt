@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Booster Évolutions à Paldea chez Bien Jouets à 6,99 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11051</guid>
+		<pubDate>Wed, 16 Dec 2026 22:55:52 +0000</pubDate>
+		<description>Restock : Booster Évolutions à Paldea chez Bien Jouets à 6,99 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/1976-booster-ev02-evolutions-a-paldea-modele-aleatoire-pokemon-fr</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Hobby-Max à 150,00 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11050</guid>
+		<pubDate>Wed, 16 Dec 2026 21:25:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Hobby-Max à 150,00 €. Lien direct vers la boutique : https://www.hobby-max.fr/coffret-pokemon/47831-pokemon-elite-trainer-box-30th-anniversary-196214144835.html</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez PikaStore à 250,00 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
 		<guid isPermaLink="false">rc-event-11045</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-10960</guid>
 		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
 		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Flamme Blanche chez Coollectors à 129,90 €. Lien direct vers la boutique : https://coollectors.fr/products/precommande-coffret-dresseur-delite-etb-pokemon-flamme-blanche-ev10-5</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Coollectors à 99,00 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev06-5-fable-nebuleuse/</link>
-		<guid isPermaLink="false">rc-event-10957</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Coollectors à 99,00 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-dresseur-delite-etb-pokemon-fable-nebuleuseev6-5</description>
-	</item>
-		<item>
-		<title>Restock : Booster sous blister Écarlate et Violet : Aventures Ensemble chez Coollectors à 11,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10956</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Booster sous blister Écarlate et Violet : Aventures Ensemble chez Coollectors à 11,90 €. Lien direct vers la boutique : https://coollectors.fr/products/booster-blister-pokemon-aventure-ensemble-ev09-fr</description>
 	</item>
 	</channel>
 </rss>
