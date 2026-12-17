@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Thu, 17 Dec 2026 08:20:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 08:34:00 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Pokémon chez Carrefour, 30 recherches et aucun retrait proposé pour les coffrets à 39,99 € et 249,99 €</title>
+		<link>https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/</link>
+					<comments>https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 08:34:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Le coffret Pokémon Ultra-Premium Mentali au premier plan devant l’enseigne Carrefour, en photomontage" decoding="async" fetchpriority="high"   /></picture></p>Ce jeudi 17 décembre au matin, on a cherché deux coffrets des 30 ans de Pokémon sur Carrefour.fr. À 39,99 [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Tefal doit sa poêle à une canne à pêche et fête ses 70 ans avec un lot à 166,99 €</title>
 		<link>https://touteslesbox.fr/tefal-70-ans-canne-peche-colette-gregoire-ingenio-harmony/</link>
 					<comments>https://touteslesbox.fr/tefal-70-ans-canne-peche-colette-gregoire-ingenio-harmony/#respond</comments>
@@ -30,7 +48,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174012</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Gros plan sur la poêle Ingenio Harmony de Tefal, son intérieur moucheté, son disque rouge et sa poignée vert eucalyptus" decoding="async" fetchpriority="high"   /></picture></p>En 1954, Marc Grégoire cherche à fabriquer une canne à pêche en fibre de verre quand il découvre un matériau [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Gros plan sur la poêle Ingenio Harmony de Tefal, son intérieur moucheté, son disque rouge et sa poignée vert eucalyptus" decoding="async"   /></picture></p>En 1954, Marc Grégoire cherche à fabriquer une canne à pêche en fibre de verre quand il découvre un matériau [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/tefal-70-ans-canne-peche-colette-gregoire-ingenio-harmony/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -66,7 +84,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/roxane-meilleur-patissier-petits-apprentis-recettes-sans-lire/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Roxane Piana sourit devant une tarte aux fruits et un cake dans sa cuisine" decoding="async"   /></picture></p>Comment suivre une recette quand on ne sait pas encore lire ? Roxane Piana, ancienne candidate devenue jurée du Meilleur [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Roxane Piana sourit devant une tarte aux fruits et un cake dans sa cuisine" decoding="async"    /></picture></p>Comment suivre une recette quand on ne sait pas encore lire ? Roxane Piana, ancienne candidate devenue jurée du Meilleur [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/roxane-meilleur-patissier-petits-apprentis-recettes-sans-lire/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -720,24 +738,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>La Poste vend ses baskets à 129 €, le Musée postal propose la version en wax à 99 €</title>
-		<link>https://touteslesbox.fr/la-poste-panafrica-baskets-musee-postal-wax/</link>
-					<comments>https://touteslesbox.fr/la-poste-panafrica-baskets-musee-postal-wax/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 10:59:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173650</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Deux baskets Panafrica blanches, jaune et bleue, avec l’oiseau de La Poste sur le côté" decoding="async"    /></picture></p>Une basket jaune, une bleue, et le même petit oiseau blanc à la place du logo du fabricant. La Poste [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/la-poste-panafrica-baskets-musee-postal-wax/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
