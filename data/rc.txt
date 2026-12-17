@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez LEMPIRE TCG à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11130</guid>
+		<pubDate>Thu, 17 Dec 2026 18:50:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez LEMPIRE TCG à 149,90 €. Lien direct vers la boutique : https://lempire-tcg.fr/produit/etb-30e-anniversaire-me5-5-fr</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez LEMPIRE TCG à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
+		<guid isPermaLink="false">rc-event-11129</guid>
+		<pubDate>Thu, 17 Dec 2026 18:50:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez LEMPIRE TCG à 149,90 €. Lien direct vers la boutique : https://lempire-tcg.fr/produit/collection-poster-premium-mega-lucario-me2-5-fr</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Rivalités Destinées chez LEMPIRE TCG à 9,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11128</guid>
+		<pubDate>Thu, 17 Dec 2026 18:50:04 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Rivalités Destinées chez LEMPIRE TCG à 9,90 €. Lien direct vers la boutique : https://lempire-tcg.fr/produit/blister-rivalites-destinees-ev10-fr</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez PikaStore à 250,00 €</title>
 		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
 		<guid isPermaLink="false">rc-event-11123</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-11021</guid>
 		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
 		<description>Précommande : Booster sous blister Méga-Évolution : Règne Delta chez LuxTCG à 7,49 €. Lien direct vers la boutique : https://luxtcg.be/products/blister-regne-delta-me06-fr?variant=57783752393077</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez LuxTCG à 249,95 €</title>
-		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11020</guid>
-		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez LuxTCG à 249,95 €. Lien direct vers la boutique : https://luxtcg.be/products/display-regne-delta-me06-fr</description>
-	</item>
-		<item>
-		<title>Précommande : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez LuxTCG à 99,95 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11019</guid>
-		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
-		<description>Précommande : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez LuxTCG à 99,95 €. Lien direct vers la boutique : https://luxtcg.be/products/etb-regne-delta-me06-fr</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez LuxTCG à 59,95 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11018</guid>
-		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez LuxTCG à 59,95 €. Lien direct vers la boutique : https://luxtcg.be/products/bundle-regne-delta-me06-fr</description>
 	</item>
 	</channel>
 </rss>
