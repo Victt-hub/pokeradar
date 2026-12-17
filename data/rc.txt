@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Le Repaire du Collectionneur à 199,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
+		<guid isPermaLink="false">rc-event-11054</guid>
+		<pubDate>Thu, 17 Dec 2026 00:39:05 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Le Repaire du Collectionneur à 199,90 €. Lien direct vers la boutique : https://www.lerepaireducollectionneur.fr/products/coffret-collection-super-premium-pokemon-evolutions-prismatiques-ev8-5-francais</description>
+	</item>
+		<item>
 		<title>Restock : Booster Évolutions à Paldea chez Bien Jouets à 6,99 €</title>
 		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
 		<guid isPermaLink="false">rc-event-11051</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-10961</guid>
 		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
 		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Foudre Noire chez Coollectors à 129,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-dresseur-delite-etb-pokemon-faille-paradoxe-ev4-rugit-lune-copie</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Flamme Blanche chez Coollectors à 129,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev10-5-flamme-blanche/</link>
-		<guid isPermaLink="false">rc-event-10960</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Flamme Blanche chez Coollectors à 129,90 €. Lien direct vers la boutique : https://coollectors.fr/products/precommande-coffret-dresseur-delite-etb-pokemon-flamme-blanche-ev10-5</description>
 	</item>
 	</channel>
 </rss>
