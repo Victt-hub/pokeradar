@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Thu, 17 Dec 2026 08:34:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 14:26:31 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,42 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Un parfum qui donne faim, le défi de Thierry Marx aux candidats du concours Le Nez sur TF1+</title>
+		<link>https://touteslesbox.fr/thierry-marx-le-nez-tf1-parfum-gourmandise-vente/</link>
+					<comments>https://touteslesbox.fr/thierry-marx-le-nez-tf1-parfum-gourmandise-vente/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 14:26:31 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/thierry-marx-le-nez-tf1-parfum-gourmandise-vente/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Thierry Marx respire des gousses à côté du flacon Marée Noire présenté dans Le Nez" decoding="async" fetchpriority="high"   /></picture></p>Donner envie de croquer dans un dessert avec quelques gouttes de parfum. C’est l’épreuve qui attend les apprentis parfumeurs en [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/thierry-marx-le-nez-tf1-parfum-gourmandise-vente/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/thierry-marx-flacon-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Blissim février 2027 : design Saint-Valentin, une nouveauté Joséphine Cosmetics en trois nuances et la box dès 16,90 €</title>
+		<link>https://touteslesbox.fr/blissim-fevrier-2027-spoiler-josephine-cosmetics/</link>
+					<comments>https://touteslesbox.fr/blissim-fevrier-2027-spoiler-josephine-cosmetics/#respond</comments>
+		
+		<dc:creator><![CDATA[Laurine Martin]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 12:02:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174045</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Aperçu officiel de la box Blissim février 2027 avec trois nuances de blush Joséphine Cosmetics sur fond à rayures roses et rouges" decoding="async"   /></picture></p>Blissim commence déjà à lever le voile sur sa box de février 2027 (18,90 €/mois) via une page officielle dédiée [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/blissim-fevrier-2027-spoiler-josephine-cosmetics/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/h1-blissim-fevrier-2027-josephine-visuel.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Pokémon chez Carrefour, 30 recherches et aucun retrait proposé pour les coffrets à 39,99 € et 249,99 €</title>
 		<link>https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/</link>
 					<comments>https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/#respond</comments>
@@ -30,7 +66,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Le coffret Pokémon Ultra-Premium Mentali au premier plan devant l’enseigne Carrefour, en photomontage" decoding="async" fetchpriority="high"   /></picture></p>Ce jeudi 17 décembre au matin, on a cherché deux coffrets des 30 ans de Pokémon sur Carrefour.fr. À 39,99 [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/pokemon-carrefour-mentali-retrait-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Le coffret Pokémon Ultra-Premium Mentali au premier plan devant l’enseigne Carrefour, en photomontage" decoding="async"   /></picture></p>Ce jeudi 17 décembre au matin, on a cherché deux coffrets des 30 ans de Pokémon sur Carrefour.fr. À 39,99 [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/pokemon-carrefour-mentali-mew-retrait-15-villes/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -48,7 +84,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174012</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Gros plan sur la poêle Ingenio Harmony de Tefal, son intérieur moucheté, son disque rouge et sa poignée vert eucalyptus" decoding="async"   /></picture></p>En 1954, Marc Grégoire cherche à fabriquer une canne à pêche en fibre de verre quand il découvre un matériau [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Gros plan sur la poêle Ingenio Harmony de Tefal, son intérieur moucheté, son disque rouge et sa poignée vert eucalyptus" decoding="async"    /></picture></p>En 1954, Marc Grégoire cherche à fabriquer une canne à pêche en fibre de verre quand il découvre un matériau [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/tefal-70-ans-canne-peche-colette-gregoire-ingenio-harmony/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -66,7 +102,7 @@
 				<category><![CDATA[Café]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/loutsa/</guid>
 
-					<description><![CDATA[<p><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/logo-loutsa.png" class="attachment-large size-large wp-post-image" alt="Logo Loutsa Torréfacteur" decoding="async" srcset="https://media.touteslesbox.fr/2026/12/logo-loutsa.png 800w, https://media.touteslesbox.fr/2026/12/logo-loutsa-300x300.png 300w, https://media.touteslesbox.fr/2026/12/logo-loutsa-768x768.png 768w, https://media.touteslesbox.fr/2026/12/logo-loutsa-70x70.png 70w, https://media.touteslesbox.fr/2026/12/logo-loutsa-140x140.png 140w, https://media.touteslesbox.fr/2026/12/logo-loutsa-90x90.png 90w, https://media.touteslesbox.fr/2026/12/logo-loutsa-180x180.png 180w, https://media.touteslesbox.fr/2026/12/logo-loutsa-130x130.png 130w, https://media.touteslesbox.fr/2026/12/logo-loutsa-260x260.png 260w, https://media.touteslesbox.fr/2026/12/logo-loutsa-185x185.png 185w, https://media.touteslesbox.fr/2026/12/logo-loutsa-120x120.png 120w, https://media.touteslesbox.fr/2026/12/logo-loutsa-240x240.png 240w" sizes="(max-width: 800px) 100vw, 800px" /></p>Né à Lyon, Loutsa s&#8217;est imposé comme un torréfacteur artisanal français incontournable pour les amateurs de café de spécialité. Avec [&#8230;]]]></description>
+					<description><![CDATA[<p><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/logo-loutsa.png" class="attachment-large size-large wp-post-image" alt="Logo Loutsa Torréfacteur" decoding="async" loading="lazy" srcset="https://media.touteslesbox.fr/2026/12/logo-loutsa.png 800w, https://media.touteslesbox.fr/2026/12/logo-loutsa-300x300.png 300w, https://media.touteslesbox.fr/2026/12/logo-loutsa-768x768.png 768w, https://media.touteslesbox.fr/2026/12/logo-loutsa-70x70.png 70w, https://media.touteslesbox.fr/2026/12/logo-loutsa-140x140.png 140w, https://media.touteslesbox.fr/2026/12/logo-loutsa-90x90.png 90w, https://media.touteslesbox.fr/2026/12/logo-loutsa-180x180.png 180w, https://media.touteslesbox.fr/2026/12/logo-loutsa-130x130.png 130w, https://media.touteslesbox.fr/2026/12/logo-loutsa-260x260.png 260w, https://media.touteslesbox.fr/2026/12/logo-loutsa-185x185.png 185w, https://media.touteslesbox.fr/2026/12/logo-loutsa-120x120.png 120w, https://media.touteslesbox.fr/2026/12/logo-loutsa-240x240.png 240w" sizes="auto, (max-width: 800px) 100vw, 800px" /></p>Né à Lyon, Loutsa s&#8217;est imposé comme un torréfacteur artisanal français incontournable pour les amateurs de café de spécialité. Avec [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/loutsa/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -702,42 +738,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/vincent-mellonia-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Louis Vuitton vend une skieuse en chocolat à 250 €, même ses skis sont fourrés au praliné</title>
-		<link>https://touteslesbox.fr/louis-vuitton-maxime-frederic-skis-praline-vivienne/</link>
-					<comments>https://touteslesbox.fr/louis-vuitton-maxime-frederic-skis-praline-vivienne/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 12:19:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173652</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Maxime Frédéric et sa Vivienne Skieuse en chocolat avec ses skis et son masque" decoding="async"    /></picture></p>Chez Louis Vuitton, Maxime Frédéric a glissé du praliné à la noisette jusque dans les skis de Vivienne. Sa skieuse [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/louis-vuitton-maxime-frederic-skis-praline-vivienne/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/vivienne-chocolat-maxime-frederic-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>La veste Super Mario à 99 € se vend à Paris, la collection arrive en ligne en janvier</title>
-		<link>https://touteslesbox.fr/super-mario-fulllife-galeries-lafayette-vente-en-ligne/</link>
-					<comments>https://touteslesbox.fr/super-mario-fulllife-galeries-lafayette-vente-en-ligne/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 11:39:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173651</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Super Mario et les cadeaux de Noël des Galeries Lafayette Champs-Élysées" decoding="async"    /></picture></p>La veste rouge Super Mario coûte 99 € aux Galeries Lafayette des Champs-Élysées. Pour ceux qui habitent loin de Paris, Fulllife [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/super-mario-fulllife-galeries-lafayette-vente-en-ligne/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/mario-collection-fulllife-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
