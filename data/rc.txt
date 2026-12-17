@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez PikaStore à 250,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11123</guid>
+		<pubDate>Thu, 17 Dec 2026 16:05:05 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez PikaStore à 250,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-display-ev03-flammes-obsidiennes-36-boosters.html</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GoRetroGaming à 230,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11122</guid>
+		<pubDate>Thu, 17 Dec 2026 15:59:58 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GoRetroGaming à 230,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/display-ev03-flammes-obsidiennes-pokemon/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez PikaStore à 280,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11120</guid>
+		<pubDate>Thu, 17 Dec 2026 15:59:06 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez PikaStore à 280,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-display-ev10-rivalites-destinees-36-boosters.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Jeux, Rêves et Jouets à 390,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
+		<guid isPermaLink="false">rc-event-11114</guid>
+		<pubDate>Thu, 17 Dec 2026 15:26:08 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Jeux, Rêves et Jouets à 390,00 €. Lien direct vers la boutique : https://www.jeuxrevesetjouets.com/produit/pokemon-ev8-5-coffret-super-premium-collection-evolutions-prismatiques/</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez Le Cercle du Jeu à 200,00 €</title>
 		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
 		<guid isPermaLink="false">rc-event-11113</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-11018</guid>
 		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
 		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez LuxTCG à 59,95 €. Lien direct vers la boutique : https://luxtcg.be/products/bundle-regne-delta-me06-fr</description>
-	</item>
-		<item>
-		<title>Restock : Booster Aventures Ensemble chez Lootbox Jeux à 7,00 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11017</guid>
-		<pubDate>Wed, 16 Dec 2026 16:05:47 +0000</pubDate>
-		<description>Restock : Booster Aventures Ensemble chez Lootbox Jeux à 7,00 €. Lien direct vers la boutique : https://lootboxjeux.fr/products/booster-ev09-fr</description>
-	</item>
-		<item>
-		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Lootbox Jeux à 7,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-11016</guid>
-		<pubDate>Wed, 16 Dec 2026 16:05:47 +0000</pubDate>
-		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Lootbox Jeux à 7,90 €. Lien direct vers la boutique : https://lootboxjeux.fr/products/pokemon-booster-ev08-fr</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Ogerpon-ex chez Trading Cards XXX à 54,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-ogerpon-ex/</link>
-		<guid isPermaLink="false">rc-event-11015</guid>
-		<pubDate>Wed, 16 Dec 2026 16:03:02 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Ogerpon-ex chez Trading Cards XXX à 54,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-novembre-2024-ogerpon-ex</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez GoRetroGaming à 60,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-premium-metamorph/</link>
-		<guid isPermaLink="false">rc-event-11011</guid>
-		<pubDate>Wed, 16 Dec 2026 15:52:57 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez GoRetroGaming à 60,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/ditto-premium-collection-30th-celebration-en-pokemon/</description>
 	</item>
 	</channel>
 </rss>
