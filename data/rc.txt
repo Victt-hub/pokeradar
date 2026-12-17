@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez PikaStore à 210,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11070</guid>
+		<pubDate>Thu, 17 Dec 2026 10:28:18 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez PikaStore à 210,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-display-ev09-aventures-ensemble-36-boosters.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez PikaStore à 75,00 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11069</guid>
+		<pubDate>Thu, 17 Dec 2026 10:28:18 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez PikaStore à 75,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-coffret-dresseur-d-elite-ev09-aventures-ensemble.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Flammes Obsidiennes chez Janîmes à 6,70 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11066</guid>
+		<pubDate>Thu, 17 Dec 2026 09:31:25 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Flammes Obsidiennes chez Janîmes à 6,70 €. Lien direct vers la boutique : https://janimes.fr/produit/pokemon-booster-flammes-obsidiennes/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Janîmes à 210,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11065</guid>
+		<pubDate>Thu, 17 Dec 2026 09:31:25 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Janîmes à 210,00 €. Lien direct vers la boutique : https://janimes.fr/produit/pokemon-display-flammes-obsidiennes/</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Le Repaire du Collectionneur à 199,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
 		<guid isPermaLink="false">rc-event-11054</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-10965</guid>
 		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
 		<description>Restock : Booster sous blister Écarlate et Violet chez Coollectors à 12,90 €. Lien direct vers la boutique : https://coollectors.fr/products/art-set-pokemon-majeste-des-dragons-serie-copie</description>
-	</item>
-		<item>
-		<title>Restock : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Coollectors à 12,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev02-evolutions-a-paldea/</link>
-		<guid isPermaLink="false">rc-event-10964</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Coollectors à 12,90 €. Lien direct vers la boutique : https://coollectors.fr/products/booster-blister-ev01-ecarlate-et-violet-illustration-aleatoire-copie</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez Coollectors à 119,00 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-10963</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez Coollectors à 119,00 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-dresseur-delite-pokemon-ev08-5-evolutions-prismatiques-francais-copie</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Zacian-ex de Nabil chez Coollectors à 49,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/zacian-ex-de-nabil/</link>
-		<guid isPermaLink="false">rc-event-10962</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Zacian-ex de Nabil chez Coollectors à 49,00 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-dresseur-delite-pokemon-ev09-aventures-ensemble-francais-copie</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Foudre Noire chez Coollectors à 129,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev10-5-foudre-noire/</link>
-		<guid isPermaLink="false">rc-event-10961</guid>
-		<pubDate>Wed, 16 Dec 2026 14:59:48 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Foudre Noire chez Coollectors à 129,90 €. Lien direct vers la boutique : https://coollectors.fr/products/coffret-dresseur-delite-etb-pokemon-faille-paradoxe-ev4-rugit-lune-copie</description>
 	</item>
 	</channel>
 </rss>

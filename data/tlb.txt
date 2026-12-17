@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Wed, 16 Dec 2026 20:21:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 08:20:00 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,60 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Tefal doit sa poêle à une canne à pêche et fête ses 70 ans avec un lot à 166,99 €</title>
+		<link>https://touteslesbox.fr/tefal-70-ans-canne-peche-colette-gregoire-ingenio-harmony/</link>
+					<comments>https://touteslesbox.fr/tefal-70-ans-canne-peche-colette-gregoire-ingenio-harmony/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 08:20:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174012</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Gros plan sur la poêle Ingenio Harmony de Tefal, son intérieur moucheté, son disque rouge et sa poignée vert eucalyptus" decoding="async" fetchpriority="high"   /></picture></p>En 1954, Marc Grégoire cherche à fabriquer une canne à pêche en fibre de verre quand il découvre un matériau [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/tefal-70-ans-canne-peche-colette-gregoire-ingenio-harmony/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/tefal-poele-eucalyptus-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Loutsa</title>
+		<link>https://touteslesbox.fr/loutsa/</link>
+					<comments>https://touteslesbox.fr/loutsa/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 08:13:58 +0000</pubDate>
+				<category><![CDATA[Café]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/loutsa/</guid>
+
+					<description><![CDATA[<p><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/logo-loutsa.png" class="attachment-large size-large wp-post-image" alt="Logo Loutsa Torréfacteur" decoding="async" srcset="https://media.touteslesbox.fr/2026/12/logo-loutsa.png 800w, https://media.touteslesbox.fr/2026/12/logo-loutsa-300x300.png 300w, https://media.touteslesbox.fr/2026/12/logo-loutsa-768x768.png 768w, https://media.touteslesbox.fr/2026/12/logo-loutsa-70x70.png 70w, https://media.touteslesbox.fr/2026/12/logo-loutsa-140x140.png 140w, https://media.touteslesbox.fr/2026/12/logo-loutsa-90x90.png 90w, https://media.touteslesbox.fr/2026/12/logo-loutsa-180x180.png 180w, https://media.touteslesbox.fr/2026/12/logo-loutsa-130x130.png 130w, https://media.touteslesbox.fr/2026/12/logo-loutsa-260x260.png 260w, https://media.touteslesbox.fr/2026/12/logo-loutsa-185x185.png 185w, https://media.touteslesbox.fr/2026/12/logo-loutsa-120x120.png 120w, https://media.touteslesbox.fr/2026/12/logo-loutsa-240x240.png 240w" sizes="(max-width: 800px) 100vw, 800px" /></p>Né à Lyon, Loutsa s&#8217;est imposé comme un torréfacteur artisanal français incontournable pour les amateurs de café de spécialité. Avec [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/loutsa/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/logo-loutsa.png" medium="image" type="image/png" width="800" height="800" />
+	</item>
+		<item>
+		<title>Roxane (Le Meilleur Pâtissier) vend un livre à 7,90 € pour les enfants qui ne savent pas lire</title>
+		<link>https://touteslesbox.fr/roxane-meilleur-patissier-petits-apprentis-recettes-sans-lire/</link>
+					<comments>https://touteslesbox.fr/roxane-meilleur-patissier-petits-apprentis-recettes-sans-lire/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 06:19:57 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/roxane-meilleur-patissier-petits-apprentis-recettes-sans-lire/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Roxane Piana sourit devant une tarte aux fruits et un cake dans sa cuisine" decoding="async"   /></picture></p>Comment suivre une recette quand on ne sait pas encore lire ? Roxane Piana, ancienne candidate devenue jurée du Meilleur [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/roxane-meilleur-patissier-petits-apprentis-recettes-sans-lire/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/roxane-piana-atelier-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Un crayon à 1 € pour sauver Fort Boyard, sa boutique s’invite sur deux marchés de Noël</title>
 		<link>https://touteslesbox.fr/fort-boyard-boutique-crayon-marches-noel-restauration/</link>
 					<comments>https://touteslesbox.fr/fort-boyard-boutique-crayon-marches-noel-restauration/#respond</comments>
@@ -30,7 +84,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173974</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Fort Boyard vu du ciel sur l’Atlantique aux reflets roses, avec sa vigie et sa plateforme" decoding="async" fetchpriority="high"   /></picture></p>Un crayon à papier à 1 € pour aider à sauver Fort Boyard. C’est le plus petit prix de la [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/fort-boyard-atlantique-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Fort Boyard vu du ciel sur l’Atlantique aux reflets roses, avec sa vigie et sa plateforme" decoding="async"    /></picture></p>Un crayon à papier à 1 € pour aider à sauver Fort Boyard. C’est le plus petit prix de la [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/fort-boyard-boutique-crayon-marches-noel-restauration/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -48,7 +102,7 @@
 				<category><![CDATA[Test de Box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=173991</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/blissim-dec26-2-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2.webp 1152w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/12/blissim-dec26-2.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Blissim décembre 2026 : une jolie pochette de Noël et 5 produits beauté à découvrir Le concept de Blissim Pour [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/blissim-dec26-2-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/blissim-dec26-2.webp 1152w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/blissim-dec26-2.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Blissim décembre 2026 : une jolie pochette de Noël et 5 produits beauté à découvrir Le concept de Blissim Pour [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/blissim-decembre-2026-une-jolie-pochette-de-noel-et-5-produits-beaute-a-decouvrir/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -66,7 +120,7 @@
 				<category><![CDATA[Test de Box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=173402</guid>
 
-					<description><![CDATA[<p><img width="1024" height="884" src="https://media.touteslesbox.fr/2026/12/box-feroce3-1-1024x884.png" class="attachment-large size-large wp-post-image" alt="Carton de la box Féroce fermé, avec son ruban adhésif rouge et blanc" decoding="async" srcset="https://media.touteslesbox.fr/2026/12/box-feroce3-1-1024x884.png 1024w, https://media.touteslesbox.fr/2026/12/box-feroce3-1-300x259.png 300w, https://media.touteslesbox.fr/2026/12/box-feroce3-1-768x663.png 768w, https://media.touteslesbox.fr/2026/12/box-feroce3-1.png 1086w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>Mon avis sur Féroce Food après avoir cuisiné sa box à la maison : de belles viandes, une truite et [&#8230;]]]></description>
+					<description><![CDATA[<p><img width="1024" height="884" src="https://media.touteslesbox.fr/2026/12/box-feroce3-1-1024x884.png" class="attachment-large size-large wp-post-image" alt="Carton de la box Féroce fermé, avec son ruban adhésif rouge et blanc" decoding="async" loading="lazy" srcset="https://media.touteslesbox.fr/2026/12/box-feroce3-1-1024x884.png 1024w, https://media.touteslesbox.fr/2026/12/box-feroce3-1-300x259.png 300w, https://media.touteslesbox.fr/2026/12/box-feroce3-1-768x663.png 768w, https://media.touteslesbox.fr/2026/12/box-feroce3-1.png 1086w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></p>Mon avis sur Féroce Food après avoir cuisiné sa box à la maison : de belles viandes, une truite et [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/feroce-food-avis/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -684,61 +738,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/panafrica-baskets-poste-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Quelle table lumineuse à dessin choisir ? Nos choix pour enfants et artistes</title>
-		<link>https://touteslesbox.fr/table-lumineuse-dessin/</link>
-					<comments>https://touteslesbox.fr/table-lumineuse-dessin/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 10:49:08 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<category><![CDATA[Dossiers]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173662</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/deb52f0d4eabf89b4ad79bf143caf33875b82aad4827a7b438dd3aba11e06205-1024x786.webp 1024w, https://media.touteslesbox.fr/2026/12/deb52f0d4eabf89b4ad79bf143caf33875b82aad4827a7b438dd3aba11e06205-300x230.webp 300w, https://media.touteslesbox.fr/2026/12/deb52f0d4eabf89b4ad79bf143caf33875b82aad4827a7b438dd3aba11e06205-768x589.webp 768w, https://media.touteslesbox.fr/2026/12/deb52f0d4eabf89b4ad79bf143caf33875b82aad4827a7b438dd3aba11e06205-1536x1178.webp 1536w, https://media.touteslesbox.fr/2026/12/deb52f0d4eabf89b4ad79bf143caf33875b82aad4827a7b438dd3aba11e06205.webp 1800w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/deb52f0d4eabf89b4ad79bf143caf33875b82aad4827a7b438dd3aba11e06205.jpg" width="1024" height="786"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Une table lumineuse à dessin ne se choisit pas de la même façon pour un enfant de 5 ans et [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/table-lumineuse-dessin/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/deb52f0d4eabf89b4ad79bf143caf33875b82aad4827a7b438dd3aba11e06205.jpg" medium="image" type="image/jpeg" width="1800" height="1381" />
-	</item>
-		<item>
-		<title>Les 10 fèves Toy Story repérées à 17,95 € chez Carrefour se vendent sans la galette</title>
-		<link>https://touteslesbox.fr/carrefour-coffret-dix-feves-toy-story-epiphanie/</link>
-					<comments>https://touteslesbox.fr/carrefour-coffret-dix-feves-toy-story-epiphanie/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 10:19:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173649</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Coffret bleu de dix fèves Toy Story sur le présentoir d’un magasin Carrefour" decoding="async"    /></picture></p>Pas besoin de couper dix galettes pour réunir les dix fèves Toy Story. Chez Carrefour, un coffret bleu vendu seul [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/carrefour-coffret-dix-feves-toy-story-epiphanie/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/carrefour-feves-toy-story-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Air France transforme ses gilets de sauvetage en trousses à 24,30 € en édition limitée</title>
-		<link>https://touteslesbox.fr/air-france-bilum-gilets-sauvetage-trousse-jaune/</link>
-					<comments>https://touteslesbox.fr/air-france-bilum-gilets-sauvetage-trousse-jaune/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 08:25:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173620</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/air-france-bilum-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/air-france-bilum-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/air-france-bilum-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Trousse jaune bilum avec les dessins du gilet de sauvetage devant une cabine Air France" decoding="async"    /></picture></p>Le petit personnage qui enfile son gilet de sauvetage a changé de place. On le retrouve sous la fermeture éclair [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/air-france-bilum-gilets-sauvetage-trousse-jaune/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/air-france-bilum-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
