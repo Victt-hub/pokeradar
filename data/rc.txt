@@ -8,6 +8,41 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Fable Nébuleuse chez Mega World TCG à 84,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev06-5-fable-nebuleuse/</link>
+		<guid isPermaLink="false">rc-event-11218</guid>
+		<pubDate>Fri, 18 Dec 2026 21:40:05 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Fable Nébuleuse chez Mega World TCG à 84,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev65-fable-nebuleuse-bundle-6-boosters-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Destinées de Paldea chez Mega World TCG à 126,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev04-5-destinees-de-paldea/</link>
+		<guid isPermaLink="false">rc-event-11217</guid>
+		<pubDate>Fri, 18 Dec 2026 21:40:05 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Destinées de Paldea chez Mega World TCG à 126,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/bundle-6-boosters-destinees-de-paldea-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez Mega World TCG à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-11215</guid>
+		<pubDate>Fri, 18 Dec 2026 21:20:39 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me04-chaos-ascendant-bundle-6-boosters-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Mega World TCG à 74,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-11214</guid>
+		<pubDate>Fri, 18 Dec 2026 21:20:39 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Mega World TCG à 74,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/bundle-6-boosters-evolutions-prismatiques-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Écarlate et Violet : 151 chez Mega World TCG à 129,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev03-5-151/</link>
+		<guid isPermaLink="false">rc-event-11212</guid>
+		<pubDate>Fri, 18 Dec 2026 21:20:39 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Écarlate et Violet : 151 chez Mega World TCG à 129,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/bundle-6-boosters-pokemon-151-vf-pokemon</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez L&#039;Antre de Po à 179,98 €</title>
 		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
 		<guid isPermaLink="false">rc-event-11207</guid>
@@ -321,41 +356,6 @@
 		<guid isPermaLink="false">rc-event-11095</guid>
 		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
 		<description>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 119,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-collection-poster-premium-me02-5-heros-transcendants-mega-gardevoir</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 119,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
-		<guid isPermaLink="false">rc-event-11094</guid>
-		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
-		<description>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 119,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-collection-poster-premium-me02-5-heros-transcendants-mega-lucario</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 74,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me2-5-heros-transcendants/</link>
-		<guid isPermaLink="false">rc-event-11092</guid>
-		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 74,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-lot-de-6-boosters-me02-5-heros-transcendants</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 54,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-pins-deluxe/</link>
-		<guid isPermaLink="false">rc-event-11090</guid>
-		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 54,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-collection-avec-pins-deluxe-me02-5-heros-transcendants-premiers-partenaires</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez TZP à 89,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-11086</guid>
-		<pubDate>Thu, 17 Dec 2026 12:01:04 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez TZP à 89,99 €. Lien direct vers la boutique : https://www.tzp.fr/precommande/364-etb-mega-evolution-lucario.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez TZP à 89,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-11085</guid>
-		<pubDate>Thu, 17 Dec 2026 12:01:04 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez TZP à 89,99 €. Lien direct vers la boutique : https://www.tzp.fr/precommande/363-etb-mega-evolution-gardevoir.html</description>
 	</item>
 	</channel>
 </rss>
