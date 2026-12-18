@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Fri, 18 Dec 2026 16:24:00 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 18:19:14 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Chantal Goya vend son Chat botté à 38 € en 100 exemplaires, 44 ans après la chanson</title>
+		<link>https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/</link>
+					<comments>https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 18:19:14 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Chantal Goya sourit en saluant le public sur la scène de Charleroi" decoding="async" fetchpriority="high"   /></picture></p>Le 23 octobre 1982, Chantal Goya chantait « Monsieur le Chat botté » dans Champs-Élysées. Quarante-quatre ans plus tard, sa [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Chez Carrefour, 100 € de jouets donnent un bon de 40 € ou trois de 10 € selon le magasin</title>
 		<link>https://touteslesbox.fr/carrefour-jouets-bons-achat-hyper-market-decembre/</link>
 					<comments>https://touteslesbox.fr/carrefour-jouets-bons-achat-hyper-market-decembre/#respond</comments>
@@ -30,7 +48,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174142</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Enseigne lumineuse Carrefour Market au-dessus de l’entrée du supermarché de Vaires-sur-Marne sous la neige" decoding="async" fetchpriority="high"   /></picture></p>Pour 100 € de jouets, Carrefour remet un bon de 40 € en hypermarché ou trois de 10 € chez [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Enseigne lumineuse Carrefour Market au-dessus de l’entrée du supermarché de Vaires-sur-Marne sous la neige" decoding="async"   /></picture></p>Pour 100 € de jouets, Carrefour remet un bon de 40 € en hypermarché ou trois de 10 € chez [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/carrefour-jouets-bons-achat-hyper-market-decembre/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -67,7 +85,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Nikos Aliagas de profil sur le plateau étoilé de la finale de la Star Academy" decoding="async"   /></picture></p>Sur l’enveloppe, deux oliviers. Sur le téléphone, la voix de Nikos Aliagas. L’animateur de la Star Academy a photographié les [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Nikos Aliagas de profil sur le plateau étoilé de la finale de la Star Academy" decoding="async"    /></picture></p>Sur l’enveloppe, deux oliviers. Sur le téléphone, la voix de Nikos Aliagas. L’animateur de la Star Academy a photographié les [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -718,25 +736,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Quelle crème hydratante visage choisir ?</title>
-		<link>https://touteslesbox.fr/creme-hydratante-visage/</link>
-					<comments>https://touteslesbox.fr/creme-hydratante-visage/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 09:53:18 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<category><![CDATA[Dossiers]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/creme-hydratante-visage/</guid>
-
-					<description><![CDATA[<p><img width="1024" height="679" src="https://media.touteslesbox.fr/2023/06/coffret-typology-avis-1024x679.jpg" class="attachment-large size-large wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://media.touteslesbox.fr/2023/06/coffret-typology-avis-1024x679.jpg 1024w, https://media.touteslesbox.fr/2023/06/coffret-typology-avis-300x199.jpg 300w, https://media.touteslesbox.fr/2023/06/coffret-typology-avis-768x509.jpg 768w, https://media.touteslesbox.fr/2023/06/coffret-typology-avis-600x398.jpg 600w, https://media.touteslesbox.fr/2023/06/coffret-typology-avis.jpg 1500w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></p>La meilleure crème hydratante visage n’est ni la plus chère ni celle qui promet 72 heures d’hydratation : c’est celle [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/creme-hydratante-visage/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2023/06/coffret-typology-avis.jpg" medium="image" type="image/jpeg" width="1500" height="994" />
 	</item>
 	</channel>
 </rss>
