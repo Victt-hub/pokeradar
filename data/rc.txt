@@ -8,6 +8,69 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Date A Card à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
+		<guid isPermaLink="false">rc-event-11149</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Date A Card à 59,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-mini-tin-151</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Méga-Évolution : Nuit Noire chez Date A Card à 6,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11147</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Méga-Évolution : Nuit Noire chez Date A Card à 6,90 €. Lien direct vers la boutique : https://dateacard.fr/products/pokemon-booster-de-10-cartes-nuit-noire-me5</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Date A Card à 329,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
+		<guid isPermaLink="false">rc-event-11145</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Date A Card à 329,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-collection-premium-eaux-florissantes-151</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Date A Card à 79,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev06-5-fable-nebuleuse/</link>
+		<guid isPermaLink="false">rc-event-11144</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Date A Card à 79,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-etb-fable-nebuleuse-ev6-5</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Écarlate et Violet : 151 chez Date A Card à 24,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-5-151/</link>
+		<guid isPermaLink="false">rc-event-11143</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Écarlate et Violet : 151 chez Date A Card à 24,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-booster-151-francais</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Méga-Évolution : Équilibre Parfait chez Date A Card à 6,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-11142</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Méga-Évolution : Équilibre Parfait chez Date A Card à 6,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-booster-de-10-cartes-equilibre-parfait-me3</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet : Évolutions à Paldea chez Date A Card à 184,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11141</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet : Évolutions à Paldea chez Date A Card à 184,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-etb-evolutions-a-paldea</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Couronne Stellaire chez Date A Card à 89,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev07-couronne-stellaire/</link>
+		<guid isPermaLink="false">rc-event-11140</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Couronne Stellaire chez Date A Card à 89,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-etb-couronne-stellaire</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Tripack 3 boosters Rivalités Destinées chez Date A Card à 35,90 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11139</guid>
+		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
+		<description>Nouvelle fiche : Tripack 3 boosters Rivalités Destinées chez Date A Card à 35,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-tri-pack-rivalites-destinees-ev10</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez LEMPIRE TCG à 149,90 €</title>
 		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
 		<guid isPermaLink="false">rc-event-11130</guid>
@@ -293,69 +356,6 @@
 		<guid isPermaLink="false">rc-event-11035</guid>
 		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
 		<description>Restock : Booster Mascarade Crépusculaire chez Snooop à 8,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-mascarade-crepusculaire-ev06</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Snooop à 89,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev06-5-fable-nebuleuse/</link>
-		<guid isPermaLink="false">rc-event-11034</guid>
-		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Snooop à 89,90 €. Lien direct vers la boutique : https://snooop.gg/products/etb-pokemon-ecarlate-et-violet-fable-nebuleuse-ev6-5</description>
-	</item>
-		<item>
-		<title>Restock : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Snooop à 12,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev02-evolutions-a-paldea/</link>
-		<guid isPermaLink="false">rc-event-11033</guid>
-		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
-		<description>Restock : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Snooop à 12,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-sous-blister-pokemon-ecarlate-et-violet-evolution-a-paldea-ev02-1</description>
-	</item>
-		<item>
-		<title>Restock : Booster sous blister Écarlate et Violet chez Snooop à 10,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev01/</link>
-		<guid isPermaLink="false">rc-event-11032</guid>
-		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
-		<description>Restock : Booster sous blister Écarlate et Violet chez Snooop à 10,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-sous-blister-pokemon-ecarlate-et-violet-ev01</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Mascarade Crépusculaire chez Snooop à 72,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev06-mascarade-crepusculaire/</link>
-		<guid isPermaLink="false">rc-event-11027</guid>
-		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Mascarade Crépusculaire chez Snooop à 72,90 €. Lien direct vers la boutique : https://snooop.gg/products/etb-pokemon-ecarlate-et-violet-mascarade-crepusculaire-ev06</description>
-	</item>
-		<item>
-		<title>Restock : Booster Écarlate et Violet chez Snooop à 9,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev01-ecarlate-et-violet/</link>
-		<guid isPermaLink="false">rc-event-11026</guid>
-		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
-		<description>Restock : Booster Écarlate et Violet chez Snooop à 9,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-ev01?variant=52753820909891</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Snooop à 269,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev01-ecarlate-et-violet/</link>
-		<guid isPermaLink="false">rc-event-11025</guid>
-		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Snooop à 269,90 €. Lien direct vers la boutique : https://snooop.gg/products/display-pokemon-ecarlate-et-violet-ev01</description>
-	</item>
-		<item>
-		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Snooop à 9,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-11024</guid>
-		<pubDate>Wed, 16 Dec 2026 16:16:47 +0000</pubDate>
-		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Snooop à 9,90 €. Lien direct vers la boutique : https://snooop.gg/products/booster-pokemon-ecarlate-et-violet-etincelles-deferlantes-ev08</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez Mega World TCG à 579,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ultra-premium-mega-dracaufeu-x-ex/</link>
-		<guid isPermaLink="false">rc-event-11022</guid>
-		<pubDate>Wed, 16 Dec 2026 16:15:47 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Méga-Dracaufeu X ex chez Mega World TCG à 579,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/epee-et-bouclier-collection-ultra-premium-dracaufeu-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Précommande : Booster sous blister Méga-Évolution : Règne Delta chez LuxTCG à 7,49 €</title>
-		<link>https://restock-collector.com/pokemon/blister/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11021</guid>
-		<pubDate>Wed, 16 Dec 2026 16:08:02 +0000</pubDate>
-		<description>Précommande : Booster sous blister Méga-Évolution : Règne Delta chez LuxTCG à 7,49 €. Lien direct vers la boutique : https://luxtcg.be/products/blister-regne-delta-me06-fr?variant=57783752393077</description>
 	</item>
 	</channel>
 </rss>
