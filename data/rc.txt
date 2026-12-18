@@ -8,6 +8,48 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-11181</guid>
+		<pubDate>Fri, 18 Dec 2026 12:57:25 +0000</pubDate>
+		<description>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €. Lien direct vers la boutique : https://ludiheaven.com/789-booster-pokemon-mega-evolution-flammes-fantasmagoriques-fr.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Ultra-Premium (UPC) Sulfura-ex de la Team Rocket chez The Magical Store à 264,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ultra-premium-sulfura-ex-team-rocket/</link>
+		<guid isPermaLink="false">rc-event-11176</guid>
+		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
+		<description>Restock : Coffret Collection Ultra-Premium (UPC) Sulfura-ex de la Team Rocket chez The Magical Store à 264,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-ultra-premium-sulfura-ex-de-la-team-rocket/</description>
+	</item>
+		<item>
+		<title>Restock : Collection Illustration Premiers Partenaires Série 2 chez The Magical Store à 29,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-illustration-premiers-partenaires-serie-2/</link>
+		<guid isPermaLink="false">rc-event-11175</guid>
+		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
+		<description>Restock : Collection Illustration Premiers Partenaires Série 2 chez The Magical Store à 29,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-collection-illustration-premiers-partenaires-serie-2-2/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
+		<guid isPermaLink="false">rc-event-11174</guid>
+		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
+		<description>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-poster-30e-anniversaire-sulfura-artikodin-electhor-2/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez The Magical Store à 74,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11173</guid>
+		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez The Magical Store à 74,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-30-ans/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez The Magical Store à 439,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
+		<guid isPermaLink="false">rc-event-11171</guid>
+		<pubDate>Fri, 18 Dec 2026 11:07:19 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez The Magical Store à 439,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-ultra-premium-30-ans-noctali/</description>
+	</item>
+		<item>
 		<title>Restock : Collection Premium Méga-Amphinobi-ex chez Mondes Fantastiques à 49,95 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
 		<guid isPermaLink="false">rc-event-11166</guid>
@@ -314,48 +356,6 @@
 		<guid isPermaLink="false">rc-event-11069</guid>
 		<pubDate>Thu, 17 Dec 2026 10:28:18 +0000</pubDate>
 		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez PikaStore à 75,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-coffret-dresseur-d-elite-ev09-aventures-ensemble.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Flammes Obsidiennes chez Janîmes à 6,70 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-11066</guid>
-		<pubDate>Thu, 17 Dec 2026 09:31:25 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Flammes Obsidiennes chez Janîmes à 6,70 €. Lien direct vers la boutique : https://janimes.fr/produit/pokemon-booster-flammes-obsidiennes/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Janîmes à 210,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-11065</guid>
-		<pubDate>Thu, 17 Dec 2026 09:31:25 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Janîmes à 210,00 €. Lien direct vers la boutique : https://janimes.fr/produit/pokemon-display-flammes-obsidiennes/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Le Repaire du Collectionneur à 199,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
-		<guid isPermaLink="false">rc-event-11054</guid>
-		<pubDate>Thu, 17 Dec 2026 00:39:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Le Repaire du Collectionneur à 199,90 €. Lien direct vers la boutique : https://www.lerepaireducollectionneur.fr/products/coffret-collection-super-premium-pokemon-evolutions-prismatiques-ev8-5-francais</description>
-	</item>
-		<item>
-		<title>Restock : Booster Évolutions à Paldea chez Bien Jouets à 6,99 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
-		<guid isPermaLink="false">rc-event-11051</guid>
-		<pubDate>Wed, 16 Dec 2026 22:55:52 +0000</pubDate>
-		<description>Restock : Booster Évolutions à Paldea chez Bien Jouets à 6,99 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/1976-booster-ev02-evolutions-a-paldea-modele-aleatoire-pokemon-fr</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Hobby-Max à 150,00 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11050</guid>
-		<pubDate>Wed, 16 Dec 2026 21:25:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Hobby-Max à 150,00 €. Lien direct vers la boutique : https://www.hobby-max.fr/coffret-pokemon/47831-pokemon-elite-trainer-box-30th-anniversary-196214144835.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez PikaStore à 250,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
-		<guid isPermaLink="false">rc-event-11045</guid>
-		<pubDate>Wed, 16 Dec 2026 18:47:05 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez PikaStore à 250,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-coffret-12-boosters-151-eaux-florissantes.html</description>
 	</item>
 	</channel>
 </rss>
