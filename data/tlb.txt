@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Fri, 18 Dec 2026 14:23:02 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 16:24:00 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,43 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Chez Carrefour, 100 € de jouets donnent un bon de 40 € ou trois de 10 € selon le magasin</title>
+		<link>https://touteslesbox.fr/carrefour-jouets-bons-achat-hyper-market-decembre/</link>
+					<comments>https://touteslesbox.fr/carrefour-jouets-bons-achat-hyper-market-decembre/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:24:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174142</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Enseigne lumineuse Carrefour Market au-dessus de l’entrée du supermarché de Vaires-sur-Marne sous la neige" decoding="async" fetchpriority="high"   /></picture></p>Pour 100 € de jouets, Carrefour remet un bon de 40 € en hypermarché ou trois de 10 € chez [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/carrefour-jouets-bons-achat-hyper-market-decembre/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Quelle box végétarienne choisir ? Comparatif et nos 10 choix</title>
+		<link>https://touteslesbox.fr/box-vegetarienne/</link>
+					<comments>https://touteslesbox.fr/box-vegetarienne/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:14:39 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<category><![CDATA[Dossiers]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/box-vegetarienne/</guid>
+
+					<description><![CDATA[<p><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/07/20260701_0941501-1024x768.jpg" class="attachment-large size-large wp-post-image" alt="Box Quitoque avec fiches recettes et ingrédients" decoding="async" srcset="https://media.touteslesbox.fr/2026/07/20260701_0941501-1024x768.jpg 1024w, https://media.touteslesbox.fr/2026/07/20260701_0941501-300x225.jpg 300w, https://media.touteslesbox.fr/2026/07/20260701_0941501-768x576.jpg 768w, https://media.touteslesbox.fr/2026/07/20260701_0941501-400x300.jpg 400w, https://media.touteslesbox.fr/2026/07/20260701_0941501-800x600.jpg 800w, https://media.touteslesbox.fr/2026/07/20260701_0941501-600x450.jpg 600w, https://media.touteslesbox.fr/2026/07/20260701_0941501.jpg 1325w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>Une bonne box végétarienne ne se limite pas à retirer la viande d&#8217;une recette ordinaire : elle doit proposer assez [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/box-vegetarienne/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/07/20260701_0941501.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
+	</item>
+		<item>
 		<title>Nikos Aliagas prête sa voix à un timbre à 3,10 € qui ne suffira plus pour 100 g en janvier</title>
 		<link>https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/</link>
 					<comments>https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/#respond</comments>
@@ -30,7 +67,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Nikos Aliagas de profil sur le plateau étoilé de la finale de la Star Academy" decoding="async" fetchpriority="high"   /></picture></p>Sur l’enveloppe, deux oliviers. Sur le téléphone, la voix de Nikos Aliagas. L’animateur de la Star Academy a photographié les [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Nikos Aliagas de profil sur le plateau étoilé de la finale de la Star Academy" decoding="async"   /></picture></p>Sur l’enveloppe, deux oliviers. Sur le téléphone, la voix de Nikos Aliagas. L’animateur de la Star Academy a photographié les [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -48,7 +85,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174101</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Part de galette de la Maison Élysée avec une épaisse couche de frangipane et un motif doré sur la croûte" decoding="async"   /></picture></p>À la table du président, personne ne doit être couronné roi, même le temps du dessert. La galette que l’on [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Part de galette de la Maison Élysée avec une épaisse couche de frangipane et un motif doré sur la croûte" decoding="async"    /></picture></p>À la table du président, personne ne doit être couronné roi, même le temps du dessert. La galette que l’on [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/galette-elysee-feves-president-maison-elysee-2027/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -66,7 +103,7 @@
 				<category><![CDATA[Café]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/forts-de-cafe/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo.webp 800w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Logo Forts de Café" decoding="async"   /></picture></p>Passer du café de supermarché ou des capsules au café de spécialité intimide souvent, tant le vocabulaire des terroirs et [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo.webp 800w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img data-src="https://media.touteslesbox.fr/2026/12/forts-de-cafe-logo.jpg" width="800" height="800"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Logo Forts de Café" decoding="async"    /></picture></p>Passer du café de supermarché ou des capsules au café de spécialité intimide souvent, tant le vocabulaire des terroirs et [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/forts-de-cafe/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -700,42 +737,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2023/06/coffret-typology-avis.jpg" medium="image" type="image/jpeg" width="1500" height="994" />
-	</item>
-		<item>
-		<title>Dalloyau cache cinq fèves dorées dans ses galettes des Rois 2027, vendues dès 16 € à Paris</title>
-		<link>https://touteslesbox.fr/dalloyau-galette-rois-2027-cinq-feves-dorees/</link>
-					<comments>https://touteslesbox.fr/dalloyau-galette-rois-2027-cinq-feves-dorees/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 09:43:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173720</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Galette des Rois Dalloyau 2027 sur un plat à pied, avec trois amandes au centre du feuilletage doré" decoding="async"    /></picture></p>Dalloyau cachera cinq fèves dorées dans ses galettes des Rois, en plus du petit pâtissier en céramique décliné en bleu [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/dalloyau-galette-rois-2027-cinq-feves-dorees/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/dalloyau-galette-epiphanie-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>PAUL transforme Petit Ours Brun en bûche à 42,90 € et offre un livre dans 141 points de vente</title>
-		<link>https://touteslesbox.fr/paul-buche-petit-ours-brun-livre-noel-magasins/</link>
-					<comments>https://touteslesbox.fr/paul-buche-petit-ours-brun-livre-noel-magasins/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 08:26:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173707</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Bûche Petit Ours Brun au glaçage noir et aux moufles rouges sur fond rouge" decoding="async"    /></picture></p>Coiffé de son bonnet de Noël, Petit Ours Brun arrive au rayon des bûches chez PAUL ce mardi 15 décembre. [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/paul-buche-petit-ours-brun-livre-noel-magasins/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>

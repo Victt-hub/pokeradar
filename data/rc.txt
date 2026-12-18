@@ -8,6 +8,41 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez L&#039;Antre de Po à 179,98 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11207</guid>
+		<pubDate>Fri, 18 Dec 2026 17:37:13 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez L&#039;Antre de Po à 179,98 €. Lien direct vers la boutique : https://lantredepo.com/pokemon-coffret-dresseur-delite-etb-30%e1%b5%89-anniversaire-fr/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Bien Jouets à 211,41 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11203</guid>
+		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Bien Jouets à 211,41 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/2196-display-flammes-obsidiennes-ev03-fr-36-boosters-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez Bien Jouets à 279,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11202</guid>
+		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez Bien Jouets à 279,90 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/4845-display-etincelles-deferlantes-ev08-pokemon-fr</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez Bien Jouets à 219,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11201</guid>
+		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez Bien Jouets à 219,90 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/5641-display-aventures-ensemble-ev09-fr-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez Bien Jouets à 329,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11200</guid>
+		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez Bien Jouets à 329,90 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/8563-display-ev10-rivalites-destinees-36-boosters-fr-ecarlate-et-violet-pokemon</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Le Repaire du Kraken à 220,00 €</title>
 		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
 		<guid isPermaLink="false">rc-event-11186</guid>
@@ -321,41 +356,6 @@
 		<guid isPermaLink="false">rc-event-11085</guid>
 		<pubDate>Thu, 17 Dec 2026 12:01:04 +0000</pubDate>
 		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez TZP à 89,99 €. Lien direct vers la boutique : https://www.tzp.fr/precommande/363-etb-mega-evolution-gardevoir.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Aventures Ensemble chez All4Play à 7,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11084</guid>
-		<pubDate>Thu, 17 Dec 2026 11:47:06 +0000</pubDate>
-		<description>Restock : Booster Aventures Ensemble chez All4Play à 7,50 €. Lien direct vers la boutique : https://all4play.fr/produit/booster-aventures-ensemble-ev9-pokemon-fr/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium Méga-Florizarre-ex chez La cabane de Ludo à 55,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-mega-florizarre-ex/</link>
-		<guid isPermaLink="false">rc-event-11077</guid>
-		<pubDate>Thu, 17 Dec 2026 11:40:07 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium Méga-Florizarre-ex chez La cabane de Ludo à 55,00 €. Lien direct vers la boutique : https://lacabanedeludo.com/produit/pokemon-coffret-premium-mega-florizarre/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 139,80 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11076</guid>
-		<pubDate>Thu, 17 Dec 2026 11:30:32 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 139,80 €. Lien direct vers la boutique : https://all4play.fr/produit/pack-decouverte-tcg-etb-pokemon-30-ans/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez TZP à 159,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11074</guid>
-		<pubDate>Thu, 17 Dec 2026 11:07:11 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez TZP à 159,99 €. Lien direct vers la boutique : https://www.tzp.fr/precommande/3340-etb-pokemon-30-ans-coffret-amphinobi-ex.html</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez PikaStore à 210,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11070</guid>
-		<pubDate>Thu, 17 Dec 2026 10:28:18 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez PikaStore à 210,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-display-ev09-aventures-ensemble-36-boosters.html</description>
 	</item>
 	</channel>
 </rss>
