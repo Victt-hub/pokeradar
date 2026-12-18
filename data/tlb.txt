@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Fri, 18 Dec 2026 08:11:00 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 14:23:02 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Nikos Aliagas prête sa voix à un timbre à 3,10 € qui ne suffira plus pour 100 g en janvier</title>
+		<link>https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/</link>
+					<comments>https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:23:02 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Nikos Aliagas de profil sur le plateau étoilé de la finale de la Star Academy" decoding="async" fetchpriority="high"   /></picture></p>Sur l’enveloppe, deux oliviers. Sur le téléphone, la voix de Nikos Aliagas. L’animateur de la Star Academy a photographié les [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/nikos-aliagas-timbre-voix-la-poste-janvier/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/nikos-aliagas-star-academy-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>À l’Élysée, pas de fève pour le président mais six modèles à collectionner au café en janvier</title>
 		<link>https://touteslesbox.fr/galette-elysee-feves-president-maison-elysee-2027/</link>
 					<comments>https://touteslesbox.fr/galette-elysee-feves-president-maison-elysee-2027/#respond</comments>
@@ -30,7 +48,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174101</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Part de galette de la Maison Élysée avec une épaisse couche de frangipane et un motif doré sur la croûte" decoding="async" fetchpriority="high"   /></picture></p>À la table du président, personne ne doit être couronné roi, même le temps du dessert. La galette que l’on [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/galette-republicaine-frangipane-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Part de galette de la Maison Élysée avec une épaisse couche de frangipane et un motif doré sur la croûte" decoding="async"   /></picture></p>À la table du président, personne ne doit être couronné roi, même le temps du dessert. La galette que l’on [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/galette-elysee-feves-president-maison-elysee-2027/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -66,7 +84,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174087</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Coffret Mon Beau Sapin Roi de Noël Biotyfull Box et duo Baïja de l’offre Noël 4 routines à 8,90 €" decoding="async"   /></picture></p>À une semaine du réveillon, Biotyfull Box met en ligne sur sa page officielle de Noël une offre choc à [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/h1-biotyfull-noel-4-routines-baija-photo.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Coffret Mon Beau Sapin Roi de Noël Biotyfull Box et duo Baïja de l’offre Noël 4 routines à 8,90 €" decoding="async"    /></picture></p>À une semaine du réveillon, Biotyfull Box met en ligne sur sa page officielle de Noël une offre choc à [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/biotyfull-box-noel-2026-4-routines-12-produits-8-90-euros-sans-engagement/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -718,25 +736,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/paul-petit-ours-noel-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Les Douceurs de Louis</title>
-		<link>https://touteslesbox.fr/les-douceurs-de-louis/</link>
-					<comments>https://touteslesbox.fr/les-douceurs-de-louis/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 08:10:18 +0000</pubDate>
-				<category><![CDATA[Chocolat]]></category>
-		<category><![CDATA[Food]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/les-douceurs-de-louis/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis.webp 800w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img data-src="https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis.jpg" width="800" height="800"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Logo Les Douceurs de Louis" decoding="async"    /></picture></p>Avec La Box de Chocolats de Louis, la maison artisanale Les Douceurs de Louis propose un rendez-vous mensuel entièrement consacré [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/les-douceurs-de-louis/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/logo-les-douceurs-de-louis.jpg" medium="image" type="image/jpeg" width="800" height="800" />
 	</item>
 	</channel>
 </rss>

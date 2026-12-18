@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Le Repaire du Kraken à 220,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11186</guid>
+		<pubDate>Fri, 18 Dec 2026 13:59:05 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Le Repaire du Kraken à 220,00 €. Lien direct vers la boutique : https://lerepairedukraken.com/products/display-ev03-flammes-obsidiennes</description>
+	</item>
+		<item>
 		<title>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €</title>
 		<link>https://restock-collector.com/pokemon/booster/me02-flammes-fantasmagoriques/</link>
 		<guid isPermaLink="false">rc-event-11181</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11070</guid>
 		<pubDate>Thu, 17 Dec 2026 10:28:18 +0000</pubDate>
 		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez PikaStore à 210,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-display-ev09-aventures-ensemble-36-boosters.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez PikaStore à 75,00 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11069</guid>
-		<pubDate>Thu, 17 Dec 2026 10:28:18 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez PikaStore à 75,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-coffret-dresseur-d-elite-ev09-aventures-ensemble.html</description>
 	</item>
 	</channel>
 </rss>
