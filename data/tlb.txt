@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Sat, 19 Dec 2026 06:17:24 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 08:10:00 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,61 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Les 14 cartes de Skyjo à 5,50 € ont fini deux fois n° 1 chez Philibert et ne se jouent pas seules</title>
+		<link>https://touteslesbox.fr/skyjo-extension-14-cartes-etoile-prix/</link>
+					<comments>https://touteslesbox.fr/skyjo-extension-14-cartes-etoile-prix/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 08:10:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174167</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Une main tient les cartes moins quatre, Étoile et treize de l’extension de Skyjo" decoding="async" fetchpriority="high"   /></picture></p>Le petit sachet vert Skyjo Extension à 5,50 € a terminé en tête des ventes de Philibert en octobre puis [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/skyjo-extension-14-cartes-etoile-prix/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Decozia</title>
+		<link>https://touteslesbox.fr/decozia/</link>
+					<comments>https://touteslesbox.fr/decozia/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 08:08:12 +0000</pubDate>
+				<category><![CDATA[Déco]]></category>
+		<category><![CDATA[Lifestyle]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/decozia/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/decozia-logo.webp 800w, https://media.touteslesbox.fr/2026/12/decozia-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/decozia-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/decozia-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/decozia-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/decozia-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/decozia-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/decozia-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/decozia-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/decozia-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/decozia-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/decozia-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/decozia-logo.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Renouveler l&#8217;ambiance de son intérieur sans accumuler d&#8217;objets dépareillés : c&#8217;est la promesse de Decozia, une box déco française imaginée [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/decozia/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/decozia-logo.jpg" medium="image" type="image/jpeg" width="800" height="800" />
+	</item>
+		<item>
+		<title>Blissim Noël 2026 : 1 box achetée = 1 box collector offerte à 18,90 € sans engagement avec HELLO2027 (9,45 € la box)</title>
+		<link>https://touteslesbox.fr/blissim-noel-2026-code-hello2027-box-collector-offerte-18-90-euros/</link>
+					<comments>https://touteslesbox.fr/blissim-noel-2026-code-hello2027-box-collector-offerte-18-90-euros/#respond</comments>
+		
+		<dc:creator><![CDATA[Laurine Martin]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 07:32:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174157</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Offre Blissim HELLO2027 : la trousse en velours de décembre 2026 et les coffrets collector offerts" decoding="async"   /></picture></p>Blissim lance une offre 1 box achetée = 1 box offerte sans engagement à 18,90 € livraison standard incluse avec [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/blissim-noel-2026-code-hello2027-box-collector-offerte-18-90-euros/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Le doudou porté par Cameron (Star Academy) est épuisé chez la marque, on l’a retrouvé à 21,90 €</title>
 		<link>https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/</link>
 					<comments>https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/#respond</comments>
@@ -30,7 +85,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Cameron sourit avec le dinosaure en peluche de Maud sur son bonnet violet au château de la Star Academy" decoding="async" fetchpriority="high"   /></picture></p>Dans la Star Academy, Cameron a installé le doudou de Maud sur son bonnet violet. Pour retrouver Igor avant Noël, [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Cameron sourit avec le dinosaure en peluche de Maud sur son bonnet violet au château de la Star Academy" decoding="async"    /></picture></p>Dans la Star Academy, Cameron a installé le doudou de Maud sur son bonnet violet. Pour retrouver Igor avant Noël, [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -48,7 +103,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174154</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Matthias Marc en veste blanche et tablier devant son restaurant de Malbuisson" decoding="async"   /></picture></p>Dans le menu à 110 € de Matthias Marc, la canette s’accompagne de mûres et le gibier attend le dessert. [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Matthias Marc en veste blanche et tablier devant son restaurant de Malbuisson" decoding="async"    /></picture></p>Dans le menu à 110 € de Matthias Marc, la canette s’accompagne de mûres et le gibier attend le dessert. [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/matthias-marc-top-chef-cerf-seche-dessert-myrtille/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -66,7 +121,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Chantal Goya sourit en saluant le public sur la scène de Charleroi" decoding="async"   /></picture></p>Le 23 octobre 1982, Chantal Goya chantait « Monsieur le Chat botté » dans Champs-Élysées. Quarante-quatre ans plus tard, sa [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Chantal Goya sourit en saluant le public sur la scène de Charleroi" decoding="async"    /></picture></p>Le 23 octobre 1982, Chantal Goya chantait « Monsieur le Chat botté » dans Champs-Élysées. Quarante-quatre ans plus tard, sa [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -683,60 +738,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/20261215_1231401.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
-	</item>
-		<item>
-		<title>Quelle pastille d&#8217;hydratation ou électrolytes choisir ?</title>
-		<link>https://touteslesbox.fr/pastille-hydratation/</link>
-					<comments>https://touteslesbox.fr/pastille-hydratation/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 17:04:15 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<category><![CDATA[Dossiers]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/pastille-hydratation/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/20261215_1229381-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261215_1229381-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261215_1229381-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261215_1229381-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261215_1229381-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261215_1229381.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/20261215_1229381.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Entre les pastilles vendues en pharmacie pour « booster l&#8217;hydratation », les cubes fruités sans sucre pour remplacer les sodas [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/pastille-hydratation/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/20261215_1229381.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
-	</item>
-		<item>
-		<title>Chez Cristina Cordula, le trio de maquillage à 83,70 € revient à 79,05 € si on le compose soi-même</title>
-		<link>https://touteslesbox.fr/cristina-cordula-magnifaik-flash-glam-coffret-sur-mesure-prix/</link>
-					<comments>https://touteslesbox.fr/cristina-cordula-magnifaik-flash-glam-coffret-sur-mesure-prix/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 16:29:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=173759</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Cristina Cordula à côté du blush, du rouge à lèvres et de la base du coffret Flash Glam" decoding="async"    /></picture></p>Sur Magnifaïk, la boutique de maquillage de Cristina Cordula, le coffret Flash Glam coûte 83,70 €. Ce 15 décembre, nous [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/cristina-cordula-magnifaik-flash-glam-coffret-sur-mesure-prix/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/cristina-cordula-magnifaik-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Réveil Lexon Flip : mon avis sur le Flip Classic, le réveil qu’on retourne</title>
-		<link>https://touteslesbox.fr/reveil-lexon-flip/</link>
-					<comments>https://touteslesbox.fr/reveil-lexon-flip/#respond</comments>
-		
-		<dc:creator><![CDATA[Priscillia G]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 15:20:43 +0000</pubDate>
-				<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=173778</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/20261215_1231221-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261215_1231221-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261215_1231221-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261215_1231221-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261215_1231221-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261215_1231221.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/20261215_1231221.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Mon avis sur le réveil Lexon Flip Classic : c’est un petit réveil design qu’on retourne pour activer ou couper [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/reveil-lexon-flip/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/20261215_1231221.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
 	</item>
 	</channel>
 </rss>

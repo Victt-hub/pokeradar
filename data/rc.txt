@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 128,80 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11240</guid>
+		<pubDate>Sat, 19 Dec 2026 10:26:06 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 128,80 €. Lien direct vers la boutique : https://all4play.fr/produit/special-pack-tcg-de-noel-etb-30-ans-pokemon/</description>
+	</item>
+		<item>
 		<title>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €</title>
 		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
 		<guid isPermaLink="false">rc-event-11235</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11109</guid>
 		<pubDate>Thu, 17 Dec 2026 15:00:44 +0000</pubDate>
 		<description>Restock : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez Le Cercle du Jeu à 27,50 €. Lien direct vers la boutique : https://lecercledujeu.fr/pokemon-30e-anniversaire-duopack-pack-2-boosters-promo-evoli-fr/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Rivalités Destinées chez Magic Poke Yugi à 9,00 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-11107</guid>
-		<pubDate>Thu, 17 Dec 2026 14:37:34 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Rivalités Destinées chez Magic Poke Yugi à 9,00 €. Lien direct vers la boutique : https://magicpokeyugi.eu/fr/booster-pokemon/1558-booster-pokemon-ev10-rivalites-destinees-vf.html</description>
 	</item>
 	</channel>
 </rss>
