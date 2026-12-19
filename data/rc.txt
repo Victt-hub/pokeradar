@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez LuxTCG à 229,95 €</title>
+		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11219</guid>
+		<pubDate>Fri, 18 Dec 2026 23:32:32 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez LuxTCG à 229,95 €. Lien direct vers la boutique : https://luxtcg.be/products/display-nuit-noire-me05-fr</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Fable Nébuleuse chez Mega World TCG à 84,90 €</title>
 		<link>https://restock-collector.com/pokemon/bundle/ev06-5-fable-nebuleuse/</link>
 		<guid isPermaLink="false">rc-event-11218</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11096</guid>
 		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
 		<description>Restock : Coffret Premium EV04.5 Destinées de Paldea - Palmaval-ex chez Trading Cards XXX à 99,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-ev04-5-destinees-de-paldea-palmaval-ex</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 119,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-gardevoir/</link>
-		<guid isPermaLink="false">rc-event-11095</guid>
-		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
-		<description>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Trading Cards XXX à 119,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-collection-poster-premium-me02-5-heros-transcendants-mega-gardevoir</description>
 	</item>
 	</channel>
 </rss>
