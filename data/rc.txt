@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Collection Illustration Premiers Partenaires Série 1 chez Mega World TCG à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-illustration-premiers-partenaires-serie-1/</link>
+		<guid isPermaLink="false">rc-event-11260</guid>
+		<pubDate>Sat, 19 Dec 2026 13:50:39 +0000</pubDate>
+		<description>Nouvelle fiche : Collection Illustration Premiers Partenaires Série 1 chez Mega World TCG à 59,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ex-mars-start-1-3-boosters-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Dracaufeu-ex chez Mega World TCG à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-super-premium-dracaufeu-ex/</link>
+		<guid isPermaLink="false">rc-event-11259</guid>
+		<pubDate>Sat, 19 Dec 2026 13:50:39 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Dracaufeu-ex chez Mega World TCG à 149,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-decouverte-dracaufeu-ex-q4-24-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez CollectsToys à 239,99 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11253</guid>
+		<pubDate>Sat, 19 Dec 2026 13:13:16 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez CollectsToys à 239,99 €. Lien direct vers la boutique : https://collectstoys.com/product/display-pokemon-ev08/</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 128,80 €</title>
 		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
 		<guid isPermaLink="false">rc-event-11240</guid>
@@ -299,7 +320,7 @@
 		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
 		<guid isPermaLink="false">rc-event-11123</guid>
 		<pubDate>Thu, 17 Dec 2026 16:05:05 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez PikaStore à 250,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-display-ev03-flammes-obsidiennes-36-boosters.html</description>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez PikaStore à 250,00 €. Lien direct vers la boutique : https://www.pikastore.fr/tcg-pokemon/-fr-pokemon-display-ev03-flammes-obsidiennes-36-boosters.html</description>
 	</item>
 		<item>
 		<title>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GoRetroGaming à 230,00 €</title>
@@ -313,7 +334,7 @@
 		<link>https://restock-collector.com/pokemon/display/ev10-rivalites-destinees/</link>
 		<guid isPermaLink="false">rc-event-11120</guid>
 		<pubDate>Thu, 17 Dec 2026 15:59:06 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez PikaStore à 280,00 €. Lien direct vers la boutique : https://www.pikastore.fr/pokemon/-fr-pokemon-display-ev10-rivalites-destinees-36-boosters.html</description>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez PikaStore à 280,00 €. Lien direct vers la boutique : https://www.pikastore.fr/tcg-pokemon/-fr-pokemon-display-ev10-rivalites-destinees-36-boosters.html</description>
 	</item>
 		<item>
 		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Jeux, Rêves et Jouets à 390,00 €</title>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-11112</guid>
 		<pubDate>Thu, 17 Dec 2026 15:00:44 +0000</pubDate>
 		<description>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez Le Cercle du Jeu à 315,00 €. Lien direct vers la boutique : https://lecercledujeu.fr/pokemon-rivalites-destinees-ev10-boite-de-36-boosters-display-fr/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium avec Figurine Méga-Lucario-ex chez Le Cercle du Jeu à 39,50 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-figurine-mega-lucario-ex/</link>
-		<guid isPermaLink="false">rc-event-11111</guid>
-		<pubDate>Thu, 17 Dec 2026 15:00:44 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium avec Figurine Méga-Lucario-ex chez Le Cercle du Jeu à 39,50 €. Lien direct vers la boutique : https://lecercledujeu.fr/pokemon-coffret-premium-figurine-pokemon-nov-25-mega-lucario-ex/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Le Cercle du Jeu à 139,50 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11110</guid>
-		<pubDate>Thu, 17 Dec 2026 15:00:44 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Le Cercle du Jeu à 139,50 €. Lien direct vers la boutique : https://lecercledujeu.fr/pokemon-30e-anniversaire-coffret-dresseur-delite-etb-fr/</description>
-	</item>
-		<item>
-		<title>Restock : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez Le Cercle du Jeu à 27,50 €</title>
-		<link>https://restock-collector.com/pokemon/duopack/30e-anniversaire-duopack-evoli/</link>
-		<guid isPermaLink="false">rc-event-11109</guid>
-		<pubDate>Thu, 17 Dec 2026 15:00:44 +0000</pubDate>
-		<description>Restock : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez Le Cercle du Jeu à 27,50 €. Lien direct vers la boutique : https://lecercledujeu.fr/pokemon-30e-anniversaire-duopack-pack-2-boosters-promo-evoli-fr/</description>
 	</item>
 	</channel>
 </rss>

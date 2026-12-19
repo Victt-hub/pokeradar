@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Sat, 19 Dec 2026 08:10:00 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 09:36:55 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>La carte 37/36 du Loup d’Intermarché s’affiche à 800 € sur Vinted sans le bon pour le cadeau</title>
+		<link>https://touteslesbox.fr/intermarche-carte-37-loup-vinted-attestation/</link>
+					<comments>https://touteslesbox.fr/intermarche-carte-37-loup-vinted-attestation/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 09:36:55 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/intermarche-carte-37-loup-vinted-attestation/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Le Louveteau du Mal-Aimé 2, tête penchée dans la forêt enneigée, comme sur la carte 37/36" decoding="async" fetchpriority="high"   /></picture></p>Il y a 36 places dans l’album du Loup d’Intermarché et pourtant, une carte porte le numéro 37/36. Cette édition [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/intermarche-carte-37-loup-vinted-attestation/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/louveteau-fred-carte-doree-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Les 14 cartes de Skyjo à 5,50 € ont fini deux fois n° 1 chez Philibert et ne se jouent pas seules</title>
 		<link>https://touteslesbox.fr/skyjo-extension-14-cartes-etoile-prix/</link>
 					<comments>https://touteslesbox.fr/skyjo-extension-14-cartes-etoile-prix/#respond</comments>
@@ -30,7 +48,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174167</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Une main tient les cartes moins quatre, Étoile et treize de l’extension de Skyjo" decoding="async" fetchpriority="high"   /></picture></p>Le petit sachet vert Skyjo Extension à 5,50 € a terminé en tête des ventes de Philibert en octobre puis [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/skyjo-trois-cartes-etoile-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Une main tient les cartes moins quatre, Étoile et treize de l’extension de Skyjo" decoding="async"   /></picture></p>Le petit sachet vert Skyjo Extension à 5,50 € a terminé en tête des ventes de Philibert en octobre puis [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/skyjo-extension-14-cartes-etoile-prix/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -67,7 +85,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174157</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Offre Blissim HELLO2027 : la trousse en velours de décembre 2026 et les coffrets collector offerts" decoding="async"   /></picture></p>Blissim lance une offre 1 box achetée = 1 box offerte sans engagement à 18,90 € livraison standard incluse avec [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/h1-blissim-hello2027-box-collector-offerte.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Offre Blissim HELLO2027 : la trousse en velours de décembre 2026 et les coffrets collector offerts" decoding="async"    /></picture></p>Blissim lance une offre 1 box achetée = 1 box offerte sans engagement à 18,90 € livraison standard incluse avec [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/blissim-noel-2026-code-hello2027-box-collector-offerte-18-90-euros/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -719,25 +737,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/margaux-chignac-maison-pain-epices-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Quel réveil matin choisir ? Nos choix pour adultes, ados et enfants</title>
-		<link>https://touteslesbox.fr/reveil-matin/</link>
-					<comments>https://touteslesbox.fr/reveil-matin/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 17:34:29 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<category><![CDATA[Dossiers]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/reveil-matin/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/20261215_1231401-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261215_1231401-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261215_1231401-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261215_1231401-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261215_1231401-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261215_1231401.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/20261215_1231401.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Choisir un réveil matin, c&#8217;est d&#8217;abord choisir comment vous voulez sortir du sommeil, et si vous cherchez enfin à laisser [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/reveil-matin/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/20261215_1231401.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
 	</item>
 	</channel>
 </rss>
