@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Fri, 18 Dec 2026 18:19:14 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 06:17:24 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,42 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Le doudou porté par Cameron (Star Academy) est épuisé chez la marque, on l’a retrouvé à 21,90 €</title>
+		<link>https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/</link>
+					<comments>https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 06:17:24 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Cameron sourit avec le dinosaure en peluche de Maud sur son bonnet violet au château de la Star Academy" decoding="async" fetchpriority="high"   /></picture></p>Dans la Star Academy, Cameron a installé le doudou de Maud sur son bonnet violet. Pour retrouver Igor avant Noël, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/star-academy-doudou-cameron-igor-rupture-prix/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/cameron-igor-bonnet-chateau-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Chez Matthias Marc (Top Chef), le cerf séché arrive au dessert dans le menu à 110 €</title>
+		<link>https://touteslesbox.fr/matthias-marc-top-chef-cerf-seche-dessert-myrtille/</link>
+					<comments>https://touteslesbox.fr/matthias-marc-top-chef-cerf-seche-dessert-myrtille/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 20:14:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174154</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Matthias Marc en veste blanche et tablier devant son restaurant de Malbuisson" decoding="async"   /></picture></p>Dans le menu à 110 € de Matthias Marc, la canette s’accompagne de mûres et le gibier attend le dessert. [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://touteslesbox.fr/matthias-marc-top-chef-cerf-seche-dessert-myrtille/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/matthias-marc-malbuisson-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Chantal Goya vend son Chat botté à 38 € en 100 exemplaires, 44 ans après la chanson</title>
 		<link>https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/</link>
 					<comments>https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/#respond</comments>
@@ -30,7 +66,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Chantal Goya sourit en saluant le public sur la scène de Charleroi" decoding="async" fetchpriority="high"   /></picture></p>Le 23 octobre 1982, Chantal Goya chantait « Monsieur le Chat botté » dans Champs-Élysées. Quarante-quatre ans plus tard, sa [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/chantal-goya-charleroi-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Chantal Goya sourit en saluant le public sur la scène de Charleroi" decoding="async"   /></picture></p>Le 23 octobre 1982, Chantal Goya chantait « Monsieur le Chat botté » dans Champs-Élysées. Quarante-quatre ans plus tard, sa [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/chantal-goya-chat-botte-poupee-100-exemplaires/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -48,7 +84,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174142</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Enseigne lumineuse Carrefour Market au-dessus de l’entrée du supermarché de Vaires-sur-Marne sous la neige" decoding="async"   /></picture></p>Pour 100 € de jouets, Carrefour remet un bon de 40 € en hypermarché ou trois de 10 € chez [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/carrefour-market-noel-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Enseigne lumineuse Carrefour Market au-dessus de l’entrée du supermarché de Vaires-sur-Marne sous la neige" decoding="async"    /></picture></p>Pour 100 € de jouets, Carrefour remet un bon de 40 € en hypermarché ou trois de 10 € chez [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/carrefour-jouets-bons-achat-hyper-market-decembre/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -67,7 +103,7 @@
 		<category><![CDATA[Dossiers]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/box-vegetarienne/</guid>
 
-					<description><![CDATA[<p><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/07/20260701_0941501-1024x768.jpg" class="attachment-large size-large wp-post-image" alt="Box Quitoque avec fiches recettes et ingrédients" decoding="async" srcset="https://media.touteslesbox.fr/2026/07/20260701_0941501-1024x768.jpg 1024w, https://media.touteslesbox.fr/2026/07/20260701_0941501-300x225.jpg 300w, https://media.touteslesbox.fr/2026/07/20260701_0941501-768x576.jpg 768w, https://media.touteslesbox.fr/2026/07/20260701_0941501-400x300.jpg 400w, https://media.touteslesbox.fr/2026/07/20260701_0941501-800x600.jpg 800w, https://media.touteslesbox.fr/2026/07/20260701_0941501-600x450.jpg 600w, https://media.touteslesbox.fr/2026/07/20260701_0941501.jpg 1325w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>Une bonne box végétarienne ne se limite pas à retirer la viande d&#8217;une recette ordinaire : elle doit proposer assez [&#8230;]]]></description>
+					<description><![CDATA[<p><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/07/20260701_0941501-1024x768.jpg" class="attachment-large size-large wp-post-image" alt="Box Quitoque avec fiches recettes et ingrédients" decoding="async" loading="lazy" srcset="https://media.touteslesbox.fr/2026/07/20260701_0941501-1024x768.jpg 1024w, https://media.touteslesbox.fr/2026/07/20260701_0941501-300x225.jpg 300w, https://media.touteslesbox.fr/2026/07/20260701_0941501-768x576.jpg 768w, https://media.touteslesbox.fr/2026/07/20260701_0941501-400x300.jpg 400w, https://media.touteslesbox.fr/2026/07/20260701_0941501-800x600.jpg 800w, https://media.touteslesbox.fr/2026/07/20260701_0941501-600x450.jpg 600w, https://media.touteslesbox.fr/2026/07/20260701_0941501.jpg 1325w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></p>Une bonne box végétarienne ne se limite pas à retirer la viande d&#8217;une recette ordinaire : elle doit proposer assez [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://touteslesbox.fr/box-vegetarienne/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -701,41 +737,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/20261215_1231221.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
-	</item>
-		<item>
-		<title>Waterdrop avis : mon test des Microdrinks Immunité en boisson chaude</title>
-		<link>https://touteslesbox.fr/waterdrop-avis/</link>
-					<comments>https://touteslesbox.fr/waterdrop-avis/#respond</comments>
-		
-		<dc:creator><![CDATA[Priscillia G]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 15:09:19 +0000</pubDate>
-				<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=173764</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/20261215_1219481-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261215_1219481-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261215_1219481-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261215_1219481-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261215_1219481-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261215_1219481.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/20261215_1219481.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Mon avis sur Waterdrop : les Microdrinks sont des petits cubes sans sucre, très pratiques, qui transforment un verre d’eau [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/waterdrop-avis/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/20261215_1219481.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
-	</item>
-		<item>
-		<title>Florian et Lola (L’amour est dans le pré) vendent leur pop-corn dès 4 €, 7 références sur 10 épuisées</title>
-		<link>https://touteslesbox.fr/florian-lola-amour-est-dans-le-pre-pop-corn-creuse-ruptures/</link>
-					<comments>https://touteslesbox.fr/florian-lola-amour-est-dans-le-pre-pop-corn-creuse-ruptures/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 14:28:50 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/florian-lola-amour-est-dans-le-pre-pop-corn-creuse-ruptures/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Florian et Lola présentent leurs seaux de pop-corn dans la Creuse" decoding="async"    /></picture></p>Florian et Lola, qui se sont rencontrés en 2020 dans « L’amour est dans le pré » sur M6, cultivent [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://touteslesbox.fr/florian-lola-amour-est-dans-le-pre-pop-corn-creuse-ruptures/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/florian-lola-popcreuse-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>

@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11235</guid>
+		<pubDate>Sat, 19 Dec 2026 06:50:37 +0000</pubDate>
+		<description>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=45436225476&amp;a=1067455&amp;m=12665</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez CardNexus à 84,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-premium-metamorph/</link>
 		<guid isPermaLink="false">rc-event-11226</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11107</guid>
 		<pubDate>Thu, 17 Dec 2026 14:37:34 +0000</pubDate>
 		<description>Nouvelle fiche : Booster Rivalités Destinées chez Magic Poke Yugi à 9,00 €. Lien direct vers la boutique : https://magicpokeyugi.eu/fr/booster-pokemon/1558-booster-pokemon-ev10-rivalites-destinees-vf.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Premium EV04.5 Destinées de Paldea - Flâmigator-ex chez Trading Cards XXX à 99,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-ev-4-5-destinees-paldea-3/</link>
-		<guid isPermaLink="false">rc-event-11097</guid>
-		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
-		<description>Restock : Coffret Premium EV04.5 Destinées de Paldea - Flâmigator-ex chez Trading Cards XXX à 99,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-ev04-5-destinees-de-paldea-flamigator-ex</description>
 	</item>
 	</channel>
 </rss>
