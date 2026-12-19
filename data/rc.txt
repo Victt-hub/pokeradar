@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez CardNexus à 84,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-premium-metamorph/</link>
+		<guid isPermaLink="false">rc-event-11226</guid>
+		<pubDate>Sat, 19 Dec 2026 04:00:05 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez CardNexus à 84,90 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/251591/Collection%20Premium%2030e%20Anniversaire%20%3A%20M%C3%A9tamorph</description>
+	</item>
+		<item>
 		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez LuxTCG à 229,95 €</title>
 		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
 		<guid isPermaLink="false">rc-event-11219</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11097</guid>
 		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
 		<description>Restock : Coffret Premium EV04.5 Destinées de Paldea - Flâmigator-ex chez Trading Cards XXX à 99,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-ev04-5-destinees-de-paldea-flamigator-ex</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Premium EV04.5 Destinées de Paldea - Palmaval-ex chez Trading Cards XXX à 99,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-ev-4-5-destinees-paldea-2/</link>
-		<guid isPermaLink="false">rc-event-11096</guid>
-		<pubDate>Thu, 17 Dec 2026 12:19:04 +0000</pubDate>
-		<description>Restock : Coffret Premium EV04.5 Destinées de Paldea - Palmaval-ex chez Trading Cards XXX à 99,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-ev04-5-destinees-de-paldea-palmaval-ex</description>
 	</item>
 	</channel>
 </rss>
