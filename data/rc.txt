@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Alakazam-ex Écarlate et Violet : 151 chez Mega World TCG à 99,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-coffret-alakazam-ex/</link>
+		<guid isPermaLink="false">rc-event-11298</guid>
+		<pubDate>Sat, 19 Dec 2026 21:10:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Alakazam-ex Écarlate et Violet : 151 chez Mega World TCG à 99,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-alakazam-ex-4b-pokemon-151-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Forces Temporelles chez Relic TCG à 10,00 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev05-forces-temporelles/</link>
+		<guid isPermaLink="false">rc-event-11295</guid>
+		<pubDate>Sat, 19 Dec 2026 20:39:20 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Forces Temporelles chez Relic TCG à 10,00 €. Lien direct vers la boutique : https://www.relictcg.com/products/booster-blister-ecarlate-et-violet-forces-temporelles-ev05-fr</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Écarlate et Violet : Couronne Stellaire chez Relic TCG à 10,00 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev07-couronne-stellaire/</link>
+		<guid isPermaLink="false">rc-event-11294</guid>
+		<pubDate>Sat, 19 Dec 2026 20:39:20 +0000</pubDate>
+		<description>Restock : Booster sous blister Écarlate et Violet : Couronne Stellaire chez Relic TCG à 10,00 €. Lien direct vers la boutique : https://www.relictcg.com/products/booster-blister-ecarlate-et-violet-couronne-stellaire-ev07-fr</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Écarlate et Violet chez Relic TCG à 8,00 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev01-ecarlate-et-violet/</link>
+		<guid isPermaLink="false">rc-event-11293</guid>
+		<pubDate>Sat, 19 Dec 2026 20:39:20 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Écarlate et Violet chez Relic TCG à 8,00 €. Lien direct vers la boutique : https://www.relictcg.com/products/booster-ecarlate-et-violet-ev01-fr</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Collection Premium Dracaufeu-ex chez Sinya TCG à 75,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/collection-premium-dracaufeu-ex/</link>
 		<guid isPermaLink="false">rc-event-11280</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-11160</guid>
 		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
 		<description>Restock : Tripack 3 boosters 30e Anniversaire (30 ans) chez UPC TCG à 28,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-tripack-3-boosters-30e-anniversaire-lucario/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters 30e Anniversaire (30 ans) chez UPC TCG à 28,90 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me5-5-30-e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11159</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters 30e Anniversaire (30 ans) chez UPC TCG à 28,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-tripack-3-boosters-30e-anniversaire-noadkoko-dalola/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Date A Card à 59,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-11149</guid>
-		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Date A Card à 59,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-mini-tin-151</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Méga-Évolution : Nuit Noire chez Date A Card à 6,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
-		<guid isPermaLink="false">rc-event-11147</guid>
-		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Méga-Évolution : Nuit Noire chez Date A Card à 6,90 €. Lien direct vers la boutique : https://dateacard.fr/products/pokemon-booster-de-10-cartes-nuit-noire-me5</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Date A Card à 329,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
-		<guid isPermaLink="false">rc-event-11145</guid>
-		<pubDate>Fri, 18 Dec 2026 01:24:02 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Date A Card à 329,90 €. Lien direct vers la boutique : https://dateacard.fr/products/vault-pokemon-collection-premium-eaux-florissantes-151</description>
 	</item>
 	</channel>
 </rss>
