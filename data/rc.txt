@@ -8,6 +8,41 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/ev10-5-flamme-blanche/</link>
+		<guid isPermaLink="false">rc-event-11381</guid>
+		<pubDate>Sun, 20 Dec 2026 19:55:49 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flamme-blanche/</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Écarlate et Violet : Foudre Noire chez The Magical Store à 44,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/ev10-5-foudre-noire/</link>
+		<guid isPermaLink="false">rc-event-11380</guid>
+		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Écarlate et Violet : Foudre Noire chez The Magical Store à 44,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-foudre-noire/</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Rivalités Destinées chez The Magical Store à 34,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11379</guid>
+		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Rivalités Destinées chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-rivalites-destinees/</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Aventures Ensemble chez The Magical Store à 24,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11378</guid>
+		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Aventures Ensemble chez The Magical Store à 24,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-aventures-ensemble/</description>
+	</item>
+		<item>
+		<title>Restock : Mini Tin Évolutions Prismatiques chez The Magical Store à 34,95 €</title>
+		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-11377</guid>
+		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
+		<description>Restock : Mini Tin Évolutions Prismatiques chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-mini-tin-evolutions-prismatiques/</description>
+	</item>
+		<item>
 		<title>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €</title>
 		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
 		<guid isPermaLink="false">rc-event-11348</guid>
@@ -321,41 +356,6 @@
 		<guid isPermaLink="false">rc-event-11240</guid>
 		<pubDate>Sat, 19 Dec 2026 10:26:06 +0000</pubDate>
 		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 128,80 €. Lien direct vers la boutique : https://all4play.fr/produit/special-pack-tcg-de-noel-etb-30-ans-pokemon/</description>
-	</item>
-		<item>
-		<title>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
-		<guid isPermaLink="false">rc-event-11235</guid>
-		<pubDate>Sat, 19 Dec 2026 06:50:37 +0000</pubDate>
-		<description>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=45436225476&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez CardNexus à 84,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-premium-metamorph/</link>
-		<guid isPermaLink="false">rc-event-11226</guid>
-		<pubDate>Sat, 19 Dec 2026 04:00:05 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Métamorph 30e Anniversaire (30 ans) chez CardNexus à 84,90 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/251591/Collection%20Premium%2030e%20Anniversaire%20%3A%20M%C3%A9tamorph</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez LuxTCG à 229,95 €</title>
-		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
-		<guid isPermaLink="false">rc-event-11219</guid>
-		<pubDate>Fri, 18 Dec 2026 23:32:32 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez LuxTCG à 229,95 €. Lien direct vers la boutique : https://luxtcg.be/products/display-nuit-noire-me05-fr</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Fable Nébuleuse chez Mega World TCG à 84,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev06-5-fable-nebuleuse/</link>
-		<guid isPermaLink="false">rc-event-11218</guid>
-		<pubDate>Fri, 18 Dec 2026 21:40:05 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Fable Nébuleuse chez Mega World TCG à 84,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev65-fable-nebuleuse-bundle-6-boosters-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Destinées de Paldea chez Mega World TCG à 126,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev04-5-destinees-de-paldea/</link>
-		<guid isPermaLink="false">rc-event-11217</guid>
-		<pubDate>Fri, 18 Dec 2026 21:40:05 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Destinées de Paldea chez Mega World TCG à 126,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/bundle-6-boosters-destinees-de-paldea-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
