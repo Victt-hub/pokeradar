@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11348</guid>
+		<pubDate>Sun, 20 Dec 2026 14:10:39 +0000</pubDate>
+		<description>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=45436225476&amp;a=1067455&amp;m=12665</description>
+	</item>
+		<item>
 		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez GM Cards and Toys à 35,00 €</title>
 		<link>https://restock-collector.com/pokemon/bundle/me06-regne-delta/</link>
 		<guid isPermaLink="false">rc-event-11345</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11217</guid>
 		<pubDate>Fri, 18 Dec 2026 21:40:05 +0000</pubDate>
 		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Destinées de Paldea chez Mega World TCG à 126,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/bundle-6-boosters-destinees-de-paldea-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez Mega World TCG à 34,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me04-chaos-ascendant/</link>
-		<guid isPermaLink="false">rc-event-11215</guid>
-		<pubDate>Fri, 18 Dec 2026 21:20:39 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me04-chaos-ascendant-bundle-6-boosters-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
