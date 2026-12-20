@@ -8,6 +8,104 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez GM Cards and Toys à 35,00 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11345</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez GM Cards and Toys à 35,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me6-regne-delta-bundle-francais-06-11</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GM Cards and Toys à 209,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11344</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GM Cards and Toys à 209,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me6-regne-delta-display-francais-06-11</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mewtwo/</link>
+		<guid isPermaLink="false">rc-event-11343</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me5-5-30-ans-coffret-figurine-mewtwo-francais-06-11-copie</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mew/</link>
+		<guid isPermaLink="false">rc-event-11342</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me5-5-30-ans-coffret-figurine-mew-francais-06-11-copie</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution chez GM Cards and Toys à 340,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-11341</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution chez GM Cards and Toys à 340,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me1-mega-evolution-display-promo-francais</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez GM Cards and Toys à 175,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11340</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez GM Cards and Toys à 175,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me5-nuit-noire-etb-francais-17-07-26-copie</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GM Cards and Toys à 189,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11339</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GM Cards and Toys à 189,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/ev3-flammes-obsidiennes-display-francais</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez GM Cards and Toys à 155,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-11338</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez GM Cards and Toys à 155,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me2-5-heros-transcendants-coffret-ex-aleatoire-francais-24-04-copie</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 28,00 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-11337</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 28,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me3-equilibre-parfait-bundle-francais-27-03</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 13,50 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-11336</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 13,50 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me3-equilibre-parfait-tripack-caisse-francais-27-03</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 155,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-11335</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 155,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me3-equilibre-parfait-display-francais-27-03</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Forces Temporelles chez GM Cards and Toys à 199,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev05-forces-temporelles/</link>
+		<guid isPermaLink="false">rc-event-11334</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Forces Temporelles chez GM Cards and Toys à 199,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/ev5-forces-temporelles-fracnais-22-03-24</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez GM Cards and Toys à 190,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11333</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez GM Cards and Toys à 190,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/display-ev2-evolution-paldea-francais-09-06-23</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez GM Cards and Toys à 185,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev01-ecarlate-et-violet/</link>
+		<guid isPermaLink="false">rc-event-11332</guid>
+		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez GM Cards and Toys à 185,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/ev-01-display-ecarlate-violet-fr-31-03-24</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Rivalités Destinées chez Trading Cards XXX à 149,90 €</title>
 		<link>https://restock-collector.com/pokemon/etb/ev10-rivalites-destinees/</link>
 		<guid isPermaLink="false">rc-event-11317</guid>
@@ -258,104 +356,6 @@
 		<guid isPermaLink="false">rc-event-11215</guid>
 		<pubDate>Fri, 18 Dec 2026 21:20:39 +0000</pubDate>
 		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me04-chaos-ascendant-bundle-6-boosters-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Mega World TCG à 74,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11214</guid>
-		<pubDate>Fri, 18 Dec 2026 21:20:39 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Mega World TCG à 74,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/bundle-6-boosters-evolutions-prismatiques-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Écarlate et Violet : 151 chez Mega World TCG à 129,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-11212</guid>
-		<pubDate>Fri, 18 Dec 2026 21:20:39 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Écarlate et Violet : 151 chez Mega World TCG à 129,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/bundle-6-boosters-pokemon-151-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez L&#039;Antre de Po à 179,98 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11207</guid>
-		<pubDate>Fri, 18 Dec 2026 17:37:13 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez L&#039;Antre de Po à 179,98 €. Lien direct vers la boutique : https://lantredepo.com/pokemon-coffret-dresseur-delite-etb-30%e1%b5%89-anniversaire-fr/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Bien Jouets à 211,41 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-11203</guid>
-		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Bien Jouets à 211,41 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/2196-display-flammes-obsidiennes-ev03-fr-36-boosters-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez Bien Jouets à 279,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-11202</guid>
-		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez Bien Jouets à 279,90 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/4845-display-etincelles-deferlantes-ev08-pokemon-fr</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez Bien Jouets à 219,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11201</guid>
-		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez Bien Jouets à 219,90 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/5641-display-aventures-ensemble-ev09-fr-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez Bien Jouets à 329,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-11200</guid>
-		<pubDate>Fri, 18 Dec 2026 16:47:07 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Rivalités Destinées chez Bien Jouets à 329,90 €. Lien direct vers la boutique : https://bienjouets.fr/pokemon/8563-display-ev10-rivalites-destinees-36-boosters-fr-ecarlate-et-violet-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Le Repaire du Kraken à 220,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-11186</guid>
-		<pubDate>Fri, 18 Dec 2026 13:59:05 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Flammes Obsidiennes chez Le Repaire du Kraken à 220,00 €. Lien direct vers la boutique : https://lerepairedukraken.com/products/display-ev03-flammes-obsidiennes</description>
-	</item>
-		<item>
-		<title>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-11181</guid>
-		<pubDate>Fri, 18 Dec 2026 12:57:25 +0000</pubDate>
-		<description>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €. Lien direct vers la boutique : https://ludiheaven.com/789-booster-pokemon-mega-evolution-flammes-fantasmagoriques-fr.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Ultra-Premium (UPC) Sulfura-ex de la Team Rocket chez The Magical Store à 264,95 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ultra-premium-sulfura-ex-team-rocket/</link>
-		<guid isPermaLink="false">rc-event-11176</guid>
-		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
-		<description>Restock : Coffret Collection Ultra-Premium (UPC) Sulfura-ex de la Team Rocket chez The Magical Store à 264,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-ultra-premium-sulfura-ex-de-la-team-rocket/</description>
-	</item>
-		<item>
-		<title>Restock : Collection Illustration Premiers Partenaires Série 2 chez The Magical Store à 29,95 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-illustration-premiers-partenaires-serie-2/</link>
-		<guid isPermaLink="false">rc-event-11175</guid>
-		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
-		<description>Restock : Collection Illustration Premiers Partenaires Série 2 chez The Magical Store à 29,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-collection-illustration-premiers-partenaires-serie-2-2/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
-		<guid isPermaLink="false">rc-event-11174</guid>
-		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
-		<description>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-poster-30e-anniversaire-sulfura-artikodin-electhor-2/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez The Magical Store à 74,95 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11173</guid>
-		<pubDate>Fri, 18 Dec 2026 11:22:37 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez The Magical Store à 74,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-30-ans/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez The Magical Store à 439,95 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
-		<guid isPermaLink="false">rc-event-11171</guid>
-		<pubDate>Fri, 18 Dec 2026 11:07:19 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez The Magical Store à 439,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-ultra-premium-30-ans-noctali/</description>
 	</item>
 	</channel>
 </rss>
