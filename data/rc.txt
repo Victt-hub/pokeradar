@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Courrousinge-ex chez Mega World TCG à 37,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/courrousinge-ex/</link>
+		<guid isPermaLink="false">rc-event-11299</guid>
+		<pubDate>Sun, 20 Dec 2026 00:20:32 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Courrousinge-ex chez Mega World TCG à 37,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-courrousinge-ex-juillet-2023-vf-pokemon</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Alakazam-ex Écarlate et Violet : 151 chez Mega World TCG à 99,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-coffret-alakazam-ex/</link>
 		<guid isPermaLink="false">rc-event-11298</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11161</guid>
 		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
 		<description>Restock : Coffret Méga-Roitiflam-ex Méga-Évolution : Héros Transcendants chez UPC TCG à 41,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-mega-evolution-me2-5-heros-transcendants-mega-roitiflam-ex/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters 30e Anniversaire (30 ans) chez UPC TCG à 28,90 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me5-5-30-e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11160</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters 30e Anniversaire (30 ans) chez UPC TCG à 28,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-tripack-3-boosters-30e-anniversaire-lucario/</description>
 	</item>
 	</channel>
 </rss>
