@@ -8,6 +8,48 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Rivalités Destinées chez Trading Cards XXX à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11317</guid>
+		<pubDate>Sun, 20 Dec 2026 05:39:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Rivalités Destinées chez Trading Cards XXX à 149,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev10-rivalites-destinees-mewtwo-ex-de-la-team-rocket</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Trading Cards XXX à 299,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev01-ecarlate-et-violet/</link>
+		<guid isPermaLink="false">rc-event-11315</guid>
+		<pubDate>Sun, 20 Dec 2026 05:39:04 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Trading Cards XXX à 299,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-display-de-36-boosters-ev01-ecarlate-et-violet</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet chez Trading Cards XXX à 179,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev01/</link>
+		<guid isPermaLink="false">rc-event-11314</guid>
+		<pubDate>Sun, 20 Dec 2026 05:39:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet chez Trading Cards XXX à 179,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev01-ecarlate-et-violet-miraidon</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Le Repaire du Kraken à 220,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11310</guid>
+		<pubDate>Sun, 20 Dec 2026 04:53:04 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Le Repaire du Kraken à 220,00 €. Lien direct vers la boutique : https://lerepairedukraken.com/products/display-ev8</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez CardNexus à 100,00 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-11308</guid>
+		<pubDate>Sun, 20 Dec 2026 03:40:03 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez CardNexus à 100,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223695/Bundle%20%C3%89volutions%20Prismatiques</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez CardNexus à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11307</guid>
+		<pubDate>Sun, 20 Dec 2026 03:30:04 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez CardNexus à 149,90 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/224189/Display%20Aventures%20Ensemble%20%2818%20boosters%29</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Courrousinge-ex chez Mega World TCG à 37,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/courrousinge-ex/</link>
 		<guid isPermaLink="false">rc-event-11299</guid>
@@ -314,48 +356,6 @@
 		<guid isPermaLink="false">rc-event-11171</guid>
 		<pubDate>Fri, 18 Dec 2026 11:07:19 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez The Magical Store à 439,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-ultra-premium-30-ans-noctali/</description>
-	</item>
-		<item>
-		<title>Restock : Collection Premium Méga-Amphinobi-ex chez Mondes Fantastiques à 49,95 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
-		<guid isPermaLink="false">rc-event-11166</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:46 +0000</pubDate>
-		<description>Restock : Collection Premium Méga-Amphinobi-ex chez Mondes Fantastiques à 49,95 €. Lien direct vers la boutique : https://www.mondes-fantastiques.com/cartes-pokemon/22049-pokemon-coffret-premium-6-boosters-juillet-26-196214141964.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Amphinobi-ex 30e Anniversaire (30 ans) chez UPC TCG à 39,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-amphinobi-ex/</link>
-		<guid isPermaLink="false">rc-event-11165</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
-		<description>Restock : Coffret Amphinobi-ex 30e Anniversaire (30 ans) chez UPC TCG à 39,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-30e-anniversaire-amphinobi-ex/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez UPC TCG à 39,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-nymphali-ex/</link>
-		<guid isPermaLink="false">rc-event-11164</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
-		<description>Restock : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez UPC TCG à 39,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-nymphali-ex-30-ans/</description>
-	</item>
-		<item>
-		<title>Restock : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez UPC TCG à 20,90 €</title>
-		<link>https://restock-collector.com/pokemon/duopack/30e-anniversaire-duopack-evoli/</link>
-		<guid isPermaLink="false">rc-event-11163</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
-		<description>Restock : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez UPC TCG à 20,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/pokemon-anniversaire-30-ans-pack-2-boosters-evoli/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Méga-Aligatueur-ex Méga-Évolution : Héros Transcendants chez UPC TCG à 41,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-aligatueur-ex/</link>
-		<guid isPermaLink="false">rc-event-11162</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
-		<description>Restock : Coffret Méga-Aligatueur-ex Méga-Évolution : Héros Transcendants chez UPC TCG à 41,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-mega-evolution-me2-5-heros-transcendants-mega-aligatueur-ex/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Méga-Roitiflam-ex Méga-Évolution : Héros Transcendants chez UPC TCG à 41,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-roitiflam-ex/</link>
-		<guid isPermaLink="false">rc-event-11161</guid>
-		<pubDate>Fri, 18 Dec 2026 09:00:37 +0000</pubDate>
-		<description>Restock : Coffret Méga-Roitiflam-ex Méga-Évolution : Héros Transcendants chez UPC TCG à 41,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/coffret-pokemon-mega-evolution-me2-5-heros-transcendants-mega-roitiflam-ex/</description>
 	</item>
 	</channel>
 </rss>
