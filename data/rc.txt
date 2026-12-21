@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez VintiCards à 89,99 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11391</guid>
+		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez VintiCards à 89,99 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-mega-evolution-me06-regne-delta-coffret-dresseur-delite/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Tripack 3 boosters Méga-Évolution : Règne Delta chez VintiCards à 26,00 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11389</guid>
+		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
+		<description>Nouvelle fiche : Tripack 3 boosters Méga-Évolution : Règne Delta chez VintiCards à 26,00 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-mega-evolution-me06-regne-delta-tripack-otaria/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
+		<guid isPermaLink="false">rc-event-11388</guid>
+		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-30e-anniversaire-collection-ultra-premium-jour-mentali/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
+		<guid isPermaLink="false">rc-event-11387</guid>
+		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-30e-anniversaire-collection-ultra-premium-nuit-noctali/</description>
+	</item>
+		<item>
 		<title>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €</title>
 		<link>https://restock-collector.com/pokemon/tripack/ev10-5-flamme-blanche/</link>
 		<guid isPermaLink="false">rc-event-11381</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-11261</guid>
 		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
 		<description>Nouvelle fiche : Collection Premium Méga-Zygarde-ex chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-mai-2026-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Collection Illustration Premiers Partenaires Série 1 chez Mega World TCG à 59,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-illustration-premiers-partenaires-serie-1/</link>
-		<guid isPermaLink="false">rc-event-11260</guid>
-		<pubDate>Sat, 19 Dec 2026 13:50:39 +0000</pubDate>
-		<description>Nouvelle fiche : Collection Illustration Premiers Partenaires Série 1 chez Mega World TCG à 59,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ex-mars-start-1-3-boosters-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Dracaufeu-ex chez Mega World TCG à 149,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-super-premium-dracaufeu-ex/</link>
-		<guid isPermaLink="false">rc-event-11259</guid>
-		<pubDate>Sat, 19 Dec 2026 13:50:39 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Dracaufeu-ex chez Mega World TCG à 149,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-decouverte-dracaufeu-ex-q4-24-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez CollectsToys à 239,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-11253</guid>
-		<pubDate>Sat, 19 Dec 2026 13:13:16 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Étincelles Déferlantes chez CollectsToys à 239,99 €. Lien direct vers la boutique : https://collectstoys.com/product/display-pokemon-ev08/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 128,80 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11240</guid>
-		<pubDate>Sat, 19 Dec 2026 10:26:06 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 128,80 €. Lien direct vers la boutique : https://all4play.fr/produit/special-pack-tcg-de-noel-etb-30-ans-pokemon/</description>
 	</item>
 	</channel>
 </rss>
