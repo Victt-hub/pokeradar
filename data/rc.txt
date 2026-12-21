@@ -8,6 +8,55 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokéZenith à 114,99 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-11445</guid>
+		<pubDate>Mon, 21 Dec 2026 17:01:19 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokéZenith à 114,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me01-mega-evolution/183-pokemon-coffret-dresseur-d-elite-etb-me01-mega-evolution-196214114852.html</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 29,99 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-11444</guid>
+		<pubDate>Mon, 21 Dec 2026 17:01:19 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 29,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me02-flammes-fantasmagoriques/249-pokemon-tripack-me02-flammes-fantasmagoriques-dimoret-farfuret-196214125261.html</description>
+	</item>
+		<item>
+		<title>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 9,99 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-11443</guid>
+		<pubDate>Mon, 21 Dec 2026 17:01:19 +0000</pubDate>
+		<description>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 9,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me02-flammes-fantasmagoriques/250-pokemon-booster-me02-flammes-fantasmagoriques-196214126510.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez PokéZenith à 54,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-pins-deluxe/</link>
+		<guid isPermaLink="false">rc-event-11441</guid>
+		<pubDate>Mon, 21 Dec 2026 16:55:27 +0000</pubDate>
+		<description>Restock : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez PokéZenith à 54,99 €. Lien direct vers la boutique : https://www.pokezenith.com/coffrets-boites-speciales/313-pokemon-coffret-collection-avec-pins-deluxe-premiers-partenaires-mega-evolution-me025-heros-transcendants-0196214130975.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 146,80 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11435</guid>
+		<pubDate>Mon, 21 Dec 2026 15:42:37 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 146,80 €. Lien direct vers la boutique : https://all4play.fr/produit/pack-decouverte-mutli-tcg-etb-30-ans-pokemon/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 126,80 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11434</guid>
+		<pubDate>Mon, 21 Dec 2026 15:42:37 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 126,80 €. Lien direct vers la boutique : https://all4play.fr/produit/duo-pack-special-fetes-de-fin-dannee-etb-30-ans-pokemon/</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez Dong-Co à 19,99 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11433</guid>
+		<pubDate>Mon, 21 Dec 2026 15:37:10 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez Dong-Co à 19,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23312-pokemon-tripack-3-boosters-epee-et-bouclier-06-regne-de-glace-ronflex-version-francaise-.html</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 114,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-gardevoir/</link>
 		<guid isPermaLink="false">rc-event-11427</guid>
@@ -307,55 +356,6 @@
 		<guid isPermaLink="false">rc-event-11278</guid>
 		<pubDate>Sat, 19 Dec 2026 14:52:05 +0000</pubDate>
 		<description>Nouvelle fiche : Tripack 3 boosters Écarlate et Violet : Évolutions Prismatiques chez Sinya TCG à 39,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/tripack-pokemon-evolutions-prismatiques-ev8-5-fr</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez CollectsToys à 99,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11275</guid>
-		<pubDate>Sat, 19 Dec 2026 14:39:19 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez CollectsToys à 99,99 €. Lien direct vers la boutique : https://collectstoys.com/product/pokemon-30a-coffret-dresseur-delite/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Premium EV04.5 Destinées de Paldea - Palmaval-ex chez Mega World TCG à 189,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-ev-4-5-destinees-paldea-2/</link>
-		<guid isPermaLink="false">rc-event-11271</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Premium EV04.5 Destinées de Paldea - Palmaval-ex chez Mega World TCG à 189,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev4-5-destinees-de-paldea-coffret-collection-premium-palmaval-ex-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Premium EV04.5 Destinées de Paldea - Flâmigator-ex chez Mega World TCG à 189,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-ev-4-5-destinees-paldea-3/</link>
-		<guid isPermaLink="false">rc-event-11270</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Premium EV04.5 Destinées de Paldea - Flâmigator-ex chez Mega World TCG à 189,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev4-5-destinees-de-paldea-coffret-collection-premium-flamigator-ex-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Collection Premium Méga-Amphinobi-ex chez Mega World TCG à 49,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
-		<guid isPermaLink="false">rc-event-11269</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Collection Premium Méga-Amphinobi-ex chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-collection-premium-mega-amphinobi-ex-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Mega World TCG à 349,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
-		<guid isPermaLink="false">rc-event-11268</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez Mega World TCG à 349,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-eaux-florissantes-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Premium EV04.5 Destinées de Paldea - Miascarade-ex chez Mega World TCG à 189,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/premium-ev-4-5-destinees-paldea/</link>
-		<guid isPermaLink="false">rc-event-11267</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Premium EV04.5 Destinées de Paldea - Miascarade-ex chez Mega World TCG à 189,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-ex-3-visuels-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium avec Figurine Méga-Lucario-ex chez Mega World TCG à 44,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-figurine-mega-lucario-ex/</link>
-		<guid isPermaLink="false">rc-event-11266</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium avec Figurine Méga-Lucario-ex chez Mega World TCG à 44,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-figurine-pokemon-nov-25-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
