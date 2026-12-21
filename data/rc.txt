@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 114,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-gardevoir/</link>
+		<guid isPermaLink="false">rc-event-11427</guid>
+		<pubDate>Mon, 21 Dec 2026 13:00:03 +0000</pubDate>
+		<description>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 114,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-poster-premium-10b-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 29,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-11424</guid>
+		<pubDate>Mon, 21 Dec 2026 12:12:18 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 29,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flammes-fantasmagoriques/</description>
+	</item>
+		<item>
 		<title>Restock : Tripack 3 boosters Rivalités Destinées chez PokéZenith à 34,99 €</title>
 		<link>https://restock-collector.com/pokemon/tripack/ev10-rivalites-destinees/</link>
 		<guid isPermaLink="false">rc-event-11419</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-11266</guid>
 		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Collection Premium avec Figurine Méga-Lucario-ex chez Mega World TCG à 44,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-figurine-pokemon-nov-25-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium Ampibidou-ex de Mashynn chez Mega World TCG à 49,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-ampibidou-ex-de-mashynn/</link>
-		<guid isPermaLink="false">rc-event-11265</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium Ampibidou-ex de Mashynn chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-ampibidou-ex-de-mashynn-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium Méga-Florizarre-ex chez Mega World TCG à 54,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-mega-florizarre-ex/</link>
-		<guid isPermaLink="false">rc-event-11264</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium Méga-Florizarre-ex chez Mega World TCG à 54,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-novembre-2025-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
