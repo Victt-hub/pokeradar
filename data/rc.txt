@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Tripack 3 boosters Rivalités Destinées chez PokéZenith à 34,99 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-11419</guid>
+		<pubDate>Mon, 21 Dec 2026 09:43:29 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Rivalités Destinées chez PokéZenith à 34,99 €. Lien direct vers la boutique : https://www.pokezenith.com/ev10-rivalites-destinees/72-pokemon-tripack-ev10-zeblitz-kangourex-0196214111035.html</description>
+	</item>
+		<item>
+		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
+		<guid isPermaLink="false">rc-event-11417</guid>
+		<pubDate>Mon, 21 Dec 2026 08:01:23 +0000</pubDate>
+		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-noctali-30-ans/</description>
+	</item>
+		<item>
+		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
+		<guid isPermaLink="false">rc-event-11416</guid>
+		<pubDate>Mon, 21 Dec 2026 08:01:23 +0000</pubDate>
+		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-mentali-30-ans/</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez VintiCards à 89,99 €</title>
 		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
 		<guid isPermaLink="false">rc-event-11391</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-11264</guid>
 		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Collection Premium Méga-Florizarre-ex chez Mega World TCG à 54,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-novembre-2025-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Mega World TCG à 249,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-coffret-super-premium/</link>
-		<guid isPermaLink="false">rc-event-11263</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Super-Premium (SPC) Évolutions Prismatiques chez Mega World TCG à 249,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-super-premium-collection-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Mew Écarlate et Violet : 151 chez Mega World TCG à 749,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/mew-ultra-premium-ev-3-5/</link>
-		<guid isPermaLink="false">rc-event-11262</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Mew Écarlate et Violet : 151 chez Mega World TCG à 749,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ultra-prem-mew-ex-oct-23-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Collection Premium Méga-Zygarde-ex chez Mega World TCG à 49,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-mega-zygarde-ex/</link>
-		<guid isPermaLink="false">rc-event-11261</guid>
-		<pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
-		<description>Nouvelle fiche : Collection Premium Méga-Zygarde-ex chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-mai-2026-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
