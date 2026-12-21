@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
+		<guid isPermaLink="false">rc-event-11469</guid>
+		<pubDate>Mon, 21 Dec 2026 20:20:20 +0000</pubDate>
+		<description>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-poster-30e-anniversaire-sulfura-artikodin-electhor-2/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez The Magical Store à 89,95 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11468</guid>
+		<pubDate>Mon, 21 Dec 2026 20:20:20 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez The Magical Store à 89,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-etb-regne-delta-2/</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Héros Transcendants chez PokéZenith à 39,99 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me2-5-heros-transcendants/</link>
+		<guid isPermaLink="false">rc-event-11466</guid>
+		<pubDate>Mon, 21 Dec 2026 20:08:28 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Héros Transcendants chez PokéZenith à 39,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me025-heros-transcendants/283-pokemon-tripack-me025-heros-transcendants-salameche-fantominus-0196214132306.html</description>
+	</item>
+		<item>
 		<title>Restock : Tripack 3 boosters Écarlate et Violet : Foudre Noire chez PokéZenith à 34,99 €</title>
 		<link>https://restock-collector.com/pokemon/tripack/ev10-5-foudre-noire/</link>
 		<guid isPermaLink="false">rc-event-11450</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-11299</guid>
 		<pubDate>Sun, 20 Dec 2026 00:20:32 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Courrousinge-ex chez Mega World TCG à 37,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-courrousinge-ex-juillet-2023-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Alakazam-ex Écarlate et Violet : 151 chez Mega World TCG à 99,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-coffret-alakazam-ex/</link>
-		<guid isPermaLink="false">rc-event-11298</guid>
-		<pubDate>Sat, 19 Dec 2026 21:10:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Alakazam-ex Écarlate et Violet : 151 chez Mega World TCG à 99,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-alakazam-ex-4b-pokemon-151-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Forces Temporelles chez Relic TCG à 10,00 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev05-forces-temporelles/</link>
-		<guid isPermaLink="false">rc-event-11295</guid>
-		<pubDate>Sat, 19 Dec 2026 20:39:20 +0000</pubDate>
-		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Forces Temporelles chez Relic TCG à 10,00 €. Lien direct vers la boutique : https://www.relictcg.com/products/booster-blister-ecarlate-et-violet-forces-temporelles-ev05-fr</description>
-	</item>
-		<item>
-		<title>Restock : Booster sous blister Écarlate et Violet : Couronne Stellaire chez Relic TCG à 10,00 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev07-couronne-stellaire/</link>
-		<guid isPermaLink="false">rc-event-11294</guid>
-		<pubDate>Sat, 19 Dec 2026 20:39:20 +0000</pubDate>
-		<description>Restock : Booster sous blister Écarlate et Violet : Couronne Stellaire chez Relic TCG à 10,00 €. Lien direct vers la boutique : https://www.relictcg.com/products/booster-blister-ecarlate-et-violet-couronne-stellaire-ev07-fr</description>
 	</item>
 	</channel>
 </rss>
