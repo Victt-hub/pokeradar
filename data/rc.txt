@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-meganium-ex/</link>
+		<guid isPermaLink="false">rc-event-11477</guid>
+		<pubDate>Tue, 22 Dec 2026 04:40:06 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223602/Coffret%20H%C3%A9ros%20Transcendants%20%3A%20M%C3%A9ga-M%C3%A9ganium-ex</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Méga-Roitiflam-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-roitiflam-ex/</link>
+		<guid isPermaLink="false">rc-event-11476</guid>
+		<pubDate>Tue, 22 Dec 2026 04:40:06 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Méga-Roitiflam-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223592/Coffret%20H%C3%A9ros%20Transcendants%20%3A%20M%C3%A9ga-Roitiflam-ex</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Méga-Aligatueur-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-aligatueur-ex/</link>
+		<guid isPermaLink="false">rc-event-11474</guid>
+		<pubDate>Tue, 22 Dec 2026 04:40:06 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Méga-Aligatueur-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223578/Coffret%20H%C3%A9ros%20Transcendants%20%3A%20M%C3%A9ga-Aligatueur-ex</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
 		<guid isPermaLink="false">rc-event-11469</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-11310</guid>
 		<pubDate>Sun, 20 Dec 2026 04:53:04 +0000</pubDate>
 		<description>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Le Repaire du Kraken à 220,00 €. Lien direct vers la boutique : https://lerepairedukraken.com/products/display-ev8</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez CardNexus à 100,00 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11308</guid>
-		<pubDate>Sun, 20 Dec 2026 03:40:03 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez CardNexus à 100,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223695/Bundle%20%C3%89volutions%20Prismatiques</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez CardNexus à 149,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11307</guid>
-		<pubDate>Sun, 20 Dec 2026 03:30:04 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez CardNexus à 149,90 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/224189/Display%20Aventures%20Ensemble%20%2818%20boosters%29</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Courrousinge-ex chez Mega World TCG à 37,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/courrousinge-ex/</link>
-		<guid isPermaLink="false">rc-event-11299</guid>
-		<pubDate>Sun, 20 Dec 2026 00:20:32 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Courrousinge-ex chez Mega World TCG à 37,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-courrousinge-ex-juillet-2023-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
