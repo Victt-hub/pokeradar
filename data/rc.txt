@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez TCG Sphère à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11503</guid>
+		<pubDate>Tue, 22 Dec 2026 15:22:21 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez TCG Sphère à 59,90 €. Lien direct vers la boutique : https://tcgsphere.fr/produit/pokemon-30%e1%b5%89-anniversaire-bundle/</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
 		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
 		<guid isPermaLink="false">rc-event-11499</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11339</guid>
 		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
 		<description>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GM Cards and Toys à 189,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/ev3-flammes-obsidiennes-display-francais</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez GM Cards and Toys à 155,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/me04-chaos-ascendant/</link>
-		<guid isPermaLink="false">rc-event-11338</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez GM Cards and Toys à 155,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me2-5-heros-transcendants-coffret-ex-aleatoire-francais-24-04-copie</description>
 	</item>
 	</channel>
 </rss>
