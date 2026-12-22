@@ -8,6 +8,76 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11499</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-amphinobi-version-nuit-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11498</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-electhor-version-nuit-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11497</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-mewtwo-version-nuit-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11496</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-noctali-version-nuit-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11495</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-pikachu-version-nuit-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11494</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-sulfura-version-jour-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11493</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-lokhlass-version-jour-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11492</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-mew-version-jour-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11491</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-mentali-version-jour-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-11490</guid>
+		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-pikachu-version-jour-vf-pokemon</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-meganium-ex/</link>
 		<guid isPermaLink="false">rc-event-11477</guid>
@@ -286,76 +356,6 @@
 		<guid isPermaLink="false">rc-event-11338</guid>
 		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
 		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez GM Cards and Toys à 155,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me2-5-heros-transcendants-coffret-ex-aleatoire-francais-24-04-copie</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 28,00 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me03-equilibre-parfait/</link>
-		<guid isPermaLink="false">rc-event-11337</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 28,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me3-equilibre-parfait-bundle-francais-27-03</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 13,50 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me03-equilibre-parfait/</link>
-		<guid isPermaLink="false">rc-event-11336</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 13,50 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me3-equilibre-parfait-tripack-caisse-francais-27-03</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 155,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/me03-equilibre-parfait/</link>
-		<guid isPermaLink="false">rc-event-11335</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Équilibre Parfait chez GM Cards and Toys à 155,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me3-equilibre-parfait-display-francais-27-03</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Forces Temporelles chez GM Cards and Toys à 199,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev05-forces-temporelles/</link>
-		<guid isPermaLink="false">rc-event-11334</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Forces Temporelles chez GM Cards and Toys à 199,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/ev5-forces-temporelles-fracnais-22-03-24</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez GM Cards and Toys à 190,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev02-evolutions-a-paldea/</link>
-		<guid isPermaLink="false">rc-event-11333</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez GM Cards and Toys à 190,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/display-ev2-evolution-paldea-francais-09-06-23</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez GM Cards and Toys à 185,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev01-ecarlate-et-violet/</link>
-		<guid isPermaLink="false">rc-event-11332</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez GM Cards and Toys à 185,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/ev-01-display-ecarlate-violet-fr-31-03-24</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Rivalités Destinées chez Trading Cards XXX à 149,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-11317</guid>
-		<pubDate>Sun, 20 Dec 2026 05:39:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Rivalités Destinées chez Trading Cards XXX à 149,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev10-rivalites-destinees-mewtwo-ex-de-la-team-rocket</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Trading Cards XXX à 299,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev01-ecarlate-et-violet/</link>
-		<guid isPermaLink="false">rc-event-11315</guid>
-		<pubDate>Sun, 20 Dec 2026 05:39:04 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Écarlate et Violet chez Trading Cards XXX à 299,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-display-de-36-boosters-ev01-ecarlate-et-violet</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet chez Trading Cards XXX à 179,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/ev01/</link>
-		<guid isPermaLink="false">rc-event-11314</guid>
-		<pubDate>Sun, 20 Dec 2026 05:39:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet chez Trading Cards XXX à 179,90 €. Lien direct vers la boutique : https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev01-ecarlate-et-violet-miraidon</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Le Repaire du Kraken à 220,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-11310</guid>
-		<pubDate>Sun, 20 Dec 2026 04:53:04 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Étincelles Déferlantes chez Le Repaire du Kraken à 220,00 €. Lien direct vers la boutique : https://lerepairedukraken.com/products/display-ev8</description>
 	</item>
 	</channel>
 </rss>
