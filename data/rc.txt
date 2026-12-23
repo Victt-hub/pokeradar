@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Pokébox Nymphali-ex 30e Anniversaire (30 ans) chez SHCards à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/30e-anniversaire-pokebox-nymphali-ex/</link>
+		<guid isPermaLink="false">rc-event-11594</guid>
+		<pubDate>Wed, 23 Dec 2026 18:20:06 +0000</pubDate>
+		<description>Restock : Pokébox Nymphali-ex 30e Anniversaire (30 ans) chez SHCards à 59,90 €. Lien direct vers la boutique : https://shcards.com/produit/pokebox-pokemon-nymphali-ex-30e-anniversaire-fr</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret FR 3.5 Pokémon 151 Collection Poster chez Mega World TCG à 74,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/3-5-151-collection-poster/</link>
+		<guid isPermaLink="false">rc-event-11585</guid>
+		<pubDate>Wed, 23 Dec 2026 15:10:06 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret FR 3.5 Pokémon 151 Collection Poster chez Mega World TCG à 74,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-collection-poster-ev35-pokemon-151-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Poster Évolutions Prismatiques chez Mega World TCG à 44,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev08-5-collection-poster/</link>
+		<guid isPermaLink="false">rc-event-11584</guid>
+		<pubDate>Wed, 23 Dec 2026 15:10:06 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Poster Évolutions Prismatiques chez Mega World TCG à 44,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-poster-vf-pokemon</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Yukistore à 99,99 €</title>
 		<link>https://restock-collector.com/pokemon/etb/ev06-5-fable-nebuleuse/</link>
 		<guid isPermaLink="false">rc-event-11551</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-11381</guid>
 		<pubDate>Sun, 20 Dec 2026 19:55:49 +0000</pubDate>
 		<description>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flamme-blanche/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Écarlate et Violet : Foudre Noire chez The Magical Store à 44,95 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev10-5-foudre-noire/</link>
-		<guid isPermaLink="false">rc-event-11380</guid>
-		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Écarlate et Violet : Foudre Noire chez The Magical Store à 44,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-foudre-noire/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Rivalités Destinées chez The Magical Store à 34,95 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-11379</guid>
-		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Rivalités Destinées chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-rivalites-destinees/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Aventures Ensemble chez The Magical Store à 24,95 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11378</guid>
-		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Aventures Ensemble chez The Magical Store à 24,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-aventures-ensemble/</description>
 	</item>
 	</channel>
 </rss>
