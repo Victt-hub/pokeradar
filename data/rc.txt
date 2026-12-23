@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Yukistore à 99,99 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev06-5-fable-nebuleuse/</link>
+		<guid isPermaLink="false">rc-event-11551</guid>
+		<pubDate>Wed, 23 Dec 2026 12:23:21 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Fable Nébuleuse chez Yukistore à 99,99 €. Lien direct vers la boutique : https://www.yukistore.fr/produit/pokemon-coffret-dresseur-delite-fable-nebuleuse-etb-ev6-5-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Collection Premium Méga-Amphinobi-ex chez Yukistore à 54,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
+		<guid isPermaLink="false">rc-event-11550</guid>
+		<pubDate>Wed, 23 Dec 2026 12:23:21 +0000</pubDate>
+		<description>Restock : Collection Premium Méga-Amphinobi-ex chez Yukistore à 54,99 €. Lien direct vers la boutique : https://www.yukistore.fr/produit/pokemon-coffret-mega-amphinobi-ex-premium-collection-fr/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Spéciale Dracaufeu-ex chez Mega World TCG à 49,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-speciale-dracaufeu-ex/</link>
+		<guid isPermaLink="false">rc-event-11545</guid>
+		<pubDate>Wed, 23 Dec 2026 11:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Spéciale Dracaufeu-ex chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-collection-spe-dracaufeu-ex5b-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez L&#039;Odyssée des Coccinelles à 6,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11544</guid>
+		<pubDate>Wed, 23 Dec 2026 11:25:46 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez L&#039;Odyssée des Coccinelles à 6,90 €. Lien direct vers la boutique : https://lodysseedescoccinelles.com/jeux/pokemon-ev08-etincelles-deferlantes-booster/</description>
+	</item>
+		<item>
 		<title>Restock : Booster Méga-Évolution : Équilibre Parfait chez Fairplay à 6,50 €</title>
 		<link>https://restock-collector.com/pokemon/booster/me03-equilibre-parfait/</link>
 		<guid isPermaLink="false">rc-event-11519</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-11378</guid>
 		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
 		<description>Restock : Tripack 3 boosters Aventures Ensemble chez The Magical Store à 24,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-aventures-ensemble/</description>
-	</item>
-		<item>
-		<title>Restock : Mini Tin Évolutions Prismatiques chez The Magical Store à 34,95 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11377</guid>
-		<pubDate>Sun, 20 Dec 2026 19:02:10 +0000</pubDate>
-		<description>Restock : Mini Tin Évolutions Prismatiques chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-mini-tin-evolutions-prismatiques/</description>
-	</item>
-		<item>
-		<title>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me05-nuit-noire/</link>
-		<guid isPermaLink="false">rc-event-11348</guid>
-		<pubDate>Sun, 20 Dec 2026 14:10:39 +0000</pubDate>
-		<description>Restock : Booster Méga-Évolution : Nuit Noire chez Fnac à 6,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=45436225476&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez GM Cards and Toys à 35,00 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11345</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez GM Cards and Toys à 35,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me6-regne-delta-bundle-francais-06-11</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GM Cards and Toys à 209,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11344</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GM Cards and Toys à 209,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me6-regne-delta-display-francais-06-11</description>
 	</item>
 	</channel>
 </rss>
