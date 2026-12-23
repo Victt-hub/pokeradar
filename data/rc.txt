@@ -8,6 +8,41 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Booster Méga-Évolution : Équilibre Parfait chez Fairplay à 6,50 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-11519</guid>
+		<pubDate>Tue, 22 Dec 2026 21:00:18 +0000</pubDate>
+		<description>Restock : Booster Méga-Évolution : Équilibre Parfait chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/13777-pokemon-me03-equilibre-parfait-booster-196214137134.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Premium Méga-Florizarre-ex chez Fairplay à 49,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-premium-mega-florizarre-ex/</link>
+		<guid isPermaLink="false">rc-event-11517</guid>
+		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Méga-Florizarre-ex chez Fairplay à 49,99 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/13144-pokemon-coffret-collection-premium-mega-florizarre-ex-0196214118843.html</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Fairplay à 6,50 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-11516</guid>
+		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/11447-pokemon-booster-ecarlate-violet-ev08-etincelles-deferlantes-820650559150.html</description>
+	</item>
+		<item>
+		<title>Restock : Booster Flammes Obsidiennes chez Fairplay à 6,50 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-11515</guid>
+		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
+		<description>Restock : Booster Flammes Obsidiennes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/9632-pokemon-booster-ecarlate-violet-flammes-obsidiennes-ev03-820650556708.html</description>
+	</item>
+		<item>
+		<title>Restock : Booster Aventures Ensemble chez Fairplay à 6,50 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11514</guid>
+		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
+		<description>Restock : Booster Aventures Ensemble chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/12040-pokemon-booster-ecarlate-violet-ev09-aventures-ensemble-196214107984.html</description>
+	</item>
+		<item>
 		<title>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez TCG Sphère à 59,90 €</title>
 		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
 		<guid isPermaLink="false">rc-event-11503</guid>
@@ -321,41 +356,6 @@
 		<guid isPermaLink="false">rc-event-11344</guid>
 		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
 		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GM Cards and Toys à 209,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me6-regne-delta-display-francais-06-11</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mewtwo/</link>
-		<guid isPermaLink="false">rc-event-11343</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me5-5-30-ans-coffret-figurine-mewtwo-francais-06-11-copie</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mew/</link>
-		<guid isPermaLink="false">rc-event-11342</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez GM Cards and Toys à 55,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me5-5-30-ans-coffret-figurine-mew-francais-06-11-copie</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution chez GM Cards and Toys à 340,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-11341</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution chez GM Cards and Toys à 340,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me1-mega-evolution-display-promo-francais</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez GM Cards and Toys à 175,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
-		<guid isPermaLink="false">rc-event-11340</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez GM Cards and Toys à 175,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/me5-nuit-noire-etb-francais-17-07-26-copie</description>
-	</item>
-		<item>
-		<title>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GM Cards and Toys à 189,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-11339</guid>
-		<pubDate>Sun, 20 Dec 2026 10:41:48 +0000</pubDate>
-		<description>Restock : Présentoir 36 boosters (display) Flammes Obsidiennes chez GM Cards and Toys à 189,00 €. Lien direct vers la boutique : https://gmcardsandtoys.com/products/ev3-flammes-obsidiennes-display-francais</description>
 	</item>
 	</channel>
 </rss>
