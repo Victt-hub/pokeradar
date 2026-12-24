@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Amphinobi-ex 30e Anniversaire (30 ans) chez Ultrajeux à 49,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-amphinobi-ex/</link>
+		<guid isPermaLink="false">rc-event-11630</guid>
+		<pubDate>Thu, 24 Dec 2026 10:34:18 +0000</pubDate>
+		<description>Restock : Coffret Amphinobi-ex 30e Anniversaire (30 ans) chez Ultrajeux à 49,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-32964-30e-anniversaire-amphinobi-ex-0196214147164.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez Ultrajeux à 49,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-nymphali-ex/</link>
+		<guid isPermaLink="false">rc-event-11629</guid>
+		<pubDate>Thu, 24 Dec 2026 10:34:18 +0000</pubDate>
+		<description>Restock : Coffret Nymphali-ex 30e Anniversaire (30 ans) chez Ultrajeux à 49,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-32963-30e-anniversaire-nymphali-ex-0196214147102.html</description>
+	</item>
+		<item>
 		<title>Restock : Booster Méga-Évolution chez Arakemon à 7,99 €</title>
 		<link>https://restock-collector.com/pokemon/booster/me01-mega-evolution/</link>
 		<guid isPermaLink="false">rc-event-11611</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-11441</guid>
 		<pubDate>Mon, 21 Dec 2026 16:55:27 +0000</pubDate>
 		<description>Restock : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez PokéZenith à 54,99 €. Lien direct vers la boutique : https://www.pokezenith.com/coffrets-boites-speciales/313-pokemon-coffret-collection-avec-pins-deluxe-premiers-partenaires-mega-evolution-me025-heros-transcendants-0196214130975.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 146,80 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11435</guid>
-		<pubDate>Mon, 21 Dec 2026 15:42:37 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 146,80 €. Lien direct vers la boutique : https://all4play.fr/produit/pack-decouverte-mutli-tcg-etb-30-ans-pokemon/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 126,80 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11434</guid>
-		<pubDate>Mon, 21 Dec 2026 15:42:37 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 126,80 €. Lien direct vers la boutique : https://all4play.fr/produit/duo-pack-special-fetes-de-fin-dannee-etb-30-ans-pokemon/</description>
 	</item>
 	</channel>
 </rss>
