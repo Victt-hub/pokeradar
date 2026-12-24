@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Booster Méga-Évolution chez Arakemon à 7,99 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-11611</guid>
+		<pubDate>Thu, 24 Dec 2026 02:37:05 +0000</pubDate>
+		<description>Restock : Booster Méga-Évolution chez Arakemon à 7,99 €. Lien direct vers la boutique : https://www.arakemon.com/product-page/booster-pokémon-méga-évolution-me01</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Arakemon à 79,99 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-11610</guid>
+		<pubDate>Thu, 24 Dec 2026 02:34:19 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Évolutions Prismatiques chez Arakemon à 79,99 €. Lien direct vers la boutique : https://www.arakemon.com/product-page/bundle-pokémon-évolutions-prismatiques-ev85</description>
+	</item>
+		<item>
+		<title>Restock : Booster Écarlate et Violet : Évolutions Prismatiques chez Arakemon à 12,99 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-11609</guid>
+		<pubDate>Thu, 24 Dec 2026 01:55:27 +0000</pubDate>
+		<description>Restock : Booster Écarlate et Violet : Évolutions Prismatiques chez Arakemon à 12,99 €. Lien direct vers la boutique : https://www.arakemon.com/product-page/booster-pokémon-evolutions-prismatiques-ev8-5</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Collection Tournoi Premium Mashynn chez Mega World TCG à 54,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/collection-tournoi-premium-mashynn/</link>
 		<guid isPermaLink="false">rc-event-11608</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-11434</guid>
 		<pubDate>Mon, 21 Dec 2026 15:42:37 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez All4Play à 126,80 €. Lien direct vers la boutique : https://all4play.fr/produit/duo-pack-special-fetes-de-fin-dannee-etb-30-ans-pokemon/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez Dong-Co à 19,99 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me05-nuit-noire/</link>
-		<guid isPermaLink="false">rc-event-11433</guid>
-		<pubDate>Mon, 21 Dec 2026 15:37:10 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez Dong-Co à 19,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23312-pokemon-tripack-3-boosters-epee-et-bouclier-06-regne-de-glace-ronflex-version-francaise-.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 114,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-gardevoir/</link>
-		<guid isPermaLink="false">rc-event-11427</guid>
-		<pubDate>Mon, 21 Dec 2026 13:00:03 +0000</pubDate>
-		<description>Restock : Coffret Premium Poster Méga-Gardevoir-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 114,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-poster-premium-10b-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 29,95 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-11424</guid>
-		<pubDate>Mon, 21 Dec 2026 12:12:18 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 29,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flammes-fantasmagoriques/</description>
 	</item>
 	</channel>
 </rss>
