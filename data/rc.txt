@@ -8,6 +8,62 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Collection Tournoi Premium Mashynn chez Mega World TCG à 54,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-tournoi-premium-mashynn/</link>
+		<guid isPermaLink="false">rc-event-11608</guid>
+		<pubDate>Wed, 23 Dec 2026 23:00:06 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Tournoi Premium Mashynn chez Mega World TCG à 54,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-tournois-avril-2024-mashynn-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 139,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
+		<guid isPermaLink="false">rc-event-11606</guid>
+		<pubDate>Wed, 23 Dec 2026 22:50:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 139,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me2-5-heros-transcendants-coffret-collection-poster-premium-mega-lucario-ex-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Électhor-ex Écarlate et Violet : 151 chez Mega World TCG à 99,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-coffret-electhor-ex/</link>
+		<guid isPermaLink="false">rc-event-11605</guid>
+		<pubDate>Wed, 23 Dec 2026 22:10:35 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Électhor-ex Écarlate et Violet : 151 chez Mega World TCG à 99,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-electhor-ex-pokemon-151-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Poster Foudre Noire et Flamme Blanche chez Mega World TCG à 49,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev10-5-collection-poster/</link>
+		<guid isPermaLink="false">rc-event-11604</guid>
+		<pubDate>Wed, 23 Dec 2026 22:10:35 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Poster Foudre Noire et Flamme Blanche chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-poster-foudre-noireflamme-blanch-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Collection Illustration Victini Foudre Noire et Flamme Blanche chez Mega World TCG à 44,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev10-5-collection-illustration-victini/</link>
+		<guid isPermaLink="false">rc-event-11603</guid>
+		<pubDate>Wed, 23 Dec 2026 22:10:35 +0000</pubDate>
+		<description>Nouvelle fiche : Collection Illustration Victini Foudre Noire et Flamme Blanche chez Mega World TCG à 44,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ir-4b-foudre-noireflamme-blanche-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Premium Dracaufeu-ex chez Mega World TCG à 69,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-premium-dracaufeu-ex/</link>
+		<guid isPermaLink="false">rc-event-11600</guid>
+		<pubDate>Wed, 23 Dec 2026 22:00:05 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Premium Dracaufeu-ex chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-premium-ex-nov-2023-dracaufeu-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Tournoi Premium Lilie chez Mega World TCG à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-tournoi-premium-lilie/</link>
+		<guid isPermaLink="false">rc-event-11598</guid>
+		<pubDate>Wed, 23 Dec 2026 21:40:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Tournoi Premium Lilie chez Mega World TCG à 59,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-collection-tournoi-premium-lilie-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet : Destinées de Paldea chez Mega World TCG à 219,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev04-5-destinees-de-paldea/</link>
+		<guid isPermaLink="false">rc-event-11597</guid>
+		<pubDate>Wed, 23 Dec 2026 21:20:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Écarlate et Violet : Destinées de Paldea chez Mega World TCG à 219,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev45-destinees-de-paldea-coffret-dresseur-delite-mimiqui-vf-pokemon</description>
+	</item>
+		<item>
 		<title>Restock : Pokébox Nymphali-ex 30e Anniversaire (30 ans) chez SHCards à 59,90 €</title>
 		<link>https://restock-collector.com/pokemon/pokebox/30e-anniversaire-pokebox-nymphali-ex/</link>
 		<guid isPermaLink="false">rc-event-11594</guid>
@@ -300,62 +356,6 @@
 		<guid isPermaLink="false">rc-event-11424</guid>
 		<pubDate>Mon, 21 Dec 2026 12:12:18 +0000</pubDate>
 		<description>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 29,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flammes-fantasmagoriques/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Rivalités Destinées chez PokéZenith à 34,99 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-11419</guid>
-		<pubDate>Mon, 21 Dec 2026 09:43:29 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Rivalités Destinées chez PokéZenith à 34,99 €. Lien direct vers la boutique : https://www.pokezenith.com/ev10-rivalites-destinees/72-pokemon-tripack-ev10-zeblitz-kangourex-0196214111035.html</description>
-	</item>
-		<item>
-		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
-		<guid isPermaLink="false">rc-event-11417</guid>
-		<pubDate>Mon, 21 Dec 2026 08:01:23 +0000</pubDate>
-		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-noctali-30-ans/</description>
-	</item>
-		<item>
-		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
-		<guid isPermaLink="false">rc-event-11416</guid>
-		<pubDate>Mon, 21 Dec 2026 08:01:23 +0000</pubDate>
-		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-mentali-30-ans/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez VintiCards à 89,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11391</guid>
-		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez VintiCards à 89,99 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-mega-evolution-me06-regne-delta-coffret-dresseur-delite/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Tripack 3 boosters Méga-Évolution : Règne Delta chez VintiCards à 26,00 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11389</guid>
-		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
-		<description>Nouvelle fiche : Tripack 3 boosters Méga-Évolution : Règne Delta chez VintiCards à 26,00 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-mega-evolution-me06-regne-delta-tripack-otaria/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
-		<guid isPermaLink="false">rc-event-11388</guid>
-		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-30e-anniversaire-collection-ultra-premium-jour-mentali/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
-		<guid isPermaLink="false">rc-event-11387</guid>
-		<pubDate>Mon, 21 Dec 2026 00:13:17 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez VintiCards à 480,00 €. Lien direct vers la boutique : https://vinticards.fr/produit/pokemon-jcc-30e-anniversaire-collection-ultra-premium-nuit-noctali/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev10-5-flamme-blanche/</link>
-		<guid isPermaLink="false">rc-event-11381</guid>
-		<pubDate>Sun, 20 Dec 2026 19:55:49 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-flamme-blanche/</description>
 	</item>
 	</channel>
 </rss>
