@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez GoRetroGaming à 230,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11651</guid>
+		<pubDate>Thu, 24 Dec 2026 14:35:07 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez GoRetroGaming à 230,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/display-ev02-evolution-a-paldea-pokemon/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Nuit Noire chez DG Cardgame à 79,99 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11631</guid>
+		<pubDate>Thu, 24 Dec 2026 10:38:42 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Nuit Noire chez DG Cardgame à 79,99 €. Lien direct vers la boutique : https://dgcardgame.com/boutique/etb-mega-evolution-nuit-noire/</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Amphinobi-ex 30e Anniversaire (30 ans) chez Ultrajeux à 49,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-amphinobi-ex/</link>
 		<guid isPermaLink="false">rc-event-11630</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-11444</guid>
 		<pubDate>Mon, 21 Dec 2026 17:01:19 +0000</pubDate>
 		<description>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 29,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me02-flammes-fantasmagoriques/249-pokemon-tripack-me02-flammes-fantasmagoriques-dimoret-farfuret-196214125261.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 9,99 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-11443</guid>
-		<pubDate>Mon, 21 Dec 2026 17:01:19 +0000</pubDate>
-		<description>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 9,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me02-flammes-fantasmagoriques/250-pokemon-booster-me02-flammes-fantasmagoriques-196214126510.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez PokéZenith à 54,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-pins-deluxe/</link>
-		<guid isPermaLink="false">rc-event-11441</guid>
-		<pubDate>Mon, 21 Dec 2026 16:55:27 +0000</pubDate>
-		<description>Restock : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez PokéZenith à 54,99 €. Lien direct vers la boutique : https://www.pokezenith.com/coffrets-boites-speciales/313-pokemon-coffret-collection-avec-pins-deluxe-premiers-partenaires-mega-evolution-me025-heros-transcendants-0196214130975.html</description>
 	</item>
 	</channel>
 </rss>
