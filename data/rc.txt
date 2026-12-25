@@ -8,6 +8,69 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Deck des Championnats du Monde 2025 Riley McKay chez YOKAÏ FUSION à 25,99 €</title>
+		<link>https://restock-collector.com/pokemon/deck/championnats-du-monde-2025-riley-mckay/</link>
+		<guid isPermaLink="false">rc-event-11709</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Deck des Championnats du Monde 2025 Riley McKay chez YOKAÏ FUSION à 25,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-deck-championnats-du-monde-2025-riley-mckay-bleu-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Deck des Championnats du Monde 2025 Yuya Okita chez YOKAÏ FUSION à 25,99 €</title>
+		<link>https://restock-collector.com/pokemon/deck/championnats-du-monde-2025-yuya-okita/</link>
+		<guid isPermaLink="false">rc-event-11708</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Deck des Championnats du Monde 2025 Yuya Okita chez YOKAÏ FUSION à 25,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-deck-championnats-du-monde-2025-yuya-okita-orange-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Deck des Championnats du Monde 2025 Liao Fu Guan chez YOKAÏ FUSION à 25,99 €</title>
+		<link>https://restock-collector.com/pokemon/deck/championnats-du-monde-2025-liao-fu-guan/</link>
+		<guid isPermaLink="false">rc-event-11707</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Deck des Championnats du Monde 2025 Liao Fu Guan chez YOKAÏ FUSION à 25,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-deck-championnats-du-monde-2025-liao-fu-guan-vert-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Deck des Championnats du Monde 2025 Jose Cruz Galindo-Resendiz chez YOKAÏ FUSION à 25,99 €</title>
+		<link>https://restock-collector.com/pokemon/deck/championnats-du-monde-2025-jose-cruz/</link>
+		<guid isPermaLink="false">rc-event-11706</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Deck des Championnats du Monde 2025 Jose Cruz Galindo-Resendiz chez YOKAÏ FUSION à 25,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-deck-championnats-du-monde-2025-jose-cruz-galindo-resendiz-violet-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Deck Combat Deluxe : Koraidon ex chez YOKAÏ FUSION à 24,90 €</title>
+		<link>https://restock-collector.com/pokemon/deck/combat-deluxe-koraidon-ex/</link>
+		<guid isPermaLink="false">rc-event-11705</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Deck Combat Deluxe : Koraidon ex chez YOKAÏ FUSION à 24,90 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-deck-combat-deluxe-koraidon-ex-francais/</description>
+	</item>
+		<item>
+		<title>Restock : Collection Premium Méga-Amphinobi-ex chez YOKAÏ FUSION à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
+		<guid isPermaLink="false">rc-event-11704</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Collection Premium Méga-Amphinobi-ex chez YOKAÏ FUSION à 59,90 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/restock-pokemon-coffret-premium-mega-amphinobi-ex-8-boosters-francais/</description>
+	</item>
+		<item>
+		<title>Restock : Pokébox Méga-Zeraora-ex (Méga Puissances) chez YOKAÏ FUSION à 35,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/mega-zeraora-ex/</link>
+		<guid isPermaLink="false">rc-event-11703</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Pokébox Méga-Zeraora-ex (Méga Puissances) chez YOKAÏ FUSION à 35,90 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-pokebox-mega-puissances-mega-zeraora-ex-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Pokébox Méga-Darkrai-ex (Méga Puissances) chez YOKAÏ FUSION à 35,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/mega-darkrai-ex/</link>
+		<guid isPermaLink="false">rc-event-11702</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Pokébox Méga-Darkrai-ex (Méga Puissances) chez YOKAÏ FUSION à 35,90 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-pokebox-mega-puissances-mega-darkrai-ex-fr/</description>
+	</item>
+		<item>
+		<title>Restock : Pokébox Méga-Mélodelfe-ex chez YOKAÏ FUSION à 35,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/mega-melodelfe-ex/</link>
+		<guid isPermaLink="false">rc-event-11701</guid>
+		<pubDate>Fri, 25 Dec 2026 10:33:31 +0000</pubDate>
+		<description>Restock : Pokébox Méga-Mélodelfe-ex chez YOKAÏ FUSION à 35,90 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-pokebox-mega-clair-de-lune-mega-melodelfe-ex-fr/</description>
+	</item>
+		<item>
 		<title>Restock : Présentoir 36 boosters (display) Évolutions à Paldea chez GoRetroGaming à 230,00 €</title>
 		<link>https://restock-collector.com/pokemon/display/ev02-evolutions-a-paldea/</link>
 		<guid isPermaLink="false">rc-event-11651</guid>
@@ -293,69 +356,6 @@
 		<guid isPermaLink="false">rc-event-11474</guid>
 		<pubDate>Tue, 22 Dec 2026 04:40:06 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Méga-Aligatueur-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223578/Coffret%20H%C3%A9ros%20Transcendants%20%3A%20M%C3%A9ga-Aligatueur-ex</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-collection-poster/</link>
-		<guid isPermaLink="false">rc-event-11469</guid>
-		<pubDate>Mon, 21 Dec 2026 20:20:20 +0000</pubDate>
-		<description>Restock : Coffret Collection Poster 30e Anniversaire (30 ans) chez The Magical Store à 34,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-coffret-poster-30e-anniversaire-sulfura-artikodin-electhor-2/</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez The Magical Store à 89,95 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
-		<guid isPermaLink="false">rc-event-11468</guid>
-		<pubDate>Mon, 21 Dec 2026 20:20:20 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez The Magical Store à 89,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-etb-regne-delta-2/</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Méga-Évolution : Héros Transcendants chez PokéZenith à 39,99 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me2-5-heros-transcendants/</link>
-		<guid isPermaLink="false">rc-event-11466</guid>
-		<pubDate>Mon, 21 Dec 2026 20:08:28 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Méga-Évolution : Héros Transcendants chez PokéZenith à 39,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me025-heros-transcendants/283-pokemon-tripack-me025-heros-transcendants-salameche-fantominus-0196214132306.html</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Écarlate et Violet : Foudre Noire chez PokéZenith à 34,99 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev10-5-foudre-noire/</link>
-		<guid isPermaLink="false">rc-event-11450</guid>
-		<pubDate>Mon, 21 Dec 2026 17:13:29 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Écarlate et Violet : Foudre Noire chez PokéZenith à 34,99 €. Lien direct vers la boutique : https://www.pokezenith.com/ev105-foudre-noire-et-flamme-blanche/60-pokemon-tripack-ev105-foudre-noire-symbios-0196214119116.html</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez PokéZenith à 34,99 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/ev10-5-flamme-blanche/</link>
-		<guid isPermaLink="false">rc-event-11449</guid>
-		<pubDate>Mon, 21 Dec 2026 17:13:29 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Écarlate et Violet : Flamme Blanche chez PokéZenith à 34,99 €. Lien direct vers la boutique : https://www.pokezenith.com/ev105-foudre-noire-et-flamme-blanche/61-pokemon-tripack-ev105-flamme-blanche-siderella-0196214118645.html</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Foudre Noire chez PokéZenith à 69,99 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev10-5-foudre-noire/</link>
-		<guid isPermaLink="false">rc-event-11448</guid>
-		<pubDate>Mon, 21 Dec 2026 17:10:50 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Foudre Noire chez PokéZenith à 69,99 €. Lien direct vers la boutique : https://www.pokezenith.com/ev105-foudre-noire-et-flamme-blanche/65-pokemon-bundle-de-6-boosters-ev105-foudre-noire-196214113404.html</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Flamme Blanche chez PokéZenith à 69,99 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev10-5-flamme-blanche/</link>
-		<guid isPermaLink="false">rc-event-11447</guid>
-		<pubDate>Mon, 21 Dec 2026 17:10:50 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Flamme Blanche chez PokéZenith à 69,99 €. Lien direct vers la boutique : https://www.pokezenith.com/ev105-foudre-noire-et-flamme-blanche/66-pokemon-bundle-de-6-boosters-ev105-flamme-blanche-196214118416.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokéZenith à 114,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-11445</guid>
-		<pubDate>Mon, 21 Dec 2026 17:01:19 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez PokéZenith à 114,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me01-mega-evolution/183-pokemon-coffret-dresseur-d-elite-etb-me01-mega-evolution-196214114852.html</description>
-	</item>
-		<item>
-		<title>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 29,99 €</title>
-		<link>https://restock-collector.com/pokemon/tripack/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-11444</guid>
-		<pubDate>Mon, 21 Dec 2026 17:01:19 +0000</pubDate>
-		<description>Restock : Tripack 3 boosters Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 29,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me02-flammes-fantasmagoriques/249-pokemon-tripack-me02-flammes-fantasmagoriques-dimoret-farfuret-196214125261.html</description>
 	</item>
 	</channel>
 </rss>
