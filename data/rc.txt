@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Collection Premium Dracaufeu-ex chez Dong-Co à 89,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-premium-dracaufeu-ex/</link>
+		<guid isPermaLink="false">rc-event-11746</guid>
+		<pubDate>Fri, 25 Dec 2026 17:03:19 +0000</pubDate>
+		<description>Restock : Coffret Collection Premium Dracaufeu-ex chez Dong-Co à 89,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/13406-pokemon-coffret-sablaireau-d-alola-gx-version-booster-xy12-evolutions-version-francais-.html</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Dong-Co à 79,99 €</title>
 		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
 		<guid isPermaLink="false">rc-event-11727</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11477</guid>
 		<pubDate>Tue, 22 Dec 2026 04:40:06 +0000</pubDate>
 		<description>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223602/Coffret%20H%C3%A9ros%20Transcendants%20%3A%20M%C3%A9ga-M%C3%A9ganium-ex</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Méga-Roitiflam-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-roitiflam-ex/</link>
-		<guid isPermaLink="false">rc-event-11476</guid>
-		<pubDate>Tue, 22 Dec 2026 04:40:06 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Méga-Roitiflam-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223592/Coffret%20H%C3%A9ros%20Transcendants%20%3A%20M%C3%A9ga-Roitiflam-ex</description>
 	</item>
 	</channel>
 </rss>
