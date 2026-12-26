@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 59,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-11798</guid>
+		<pubDate>Sat, 26 Dec 2026 18:28:19 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 59,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-flammes-fantasmagoriques/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez GoRetroGaming à 230,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-11793</guid>
+		<pubDate>Sat, 26 Dec 2026 16:47:07 +0000</pubDate>
+		<description>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez GoRetroGaming à 230,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/display-ev09-aventures-ensemble-pokemon/</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez Dong-Co à 69,99 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-pins-deluxe/</link>
 		<guid isPermaLink="false">rc-event-11789</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-11496</guid>
 		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
 		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-noctali-version-nuit-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11495</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-pikachu-version-nuit-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11494</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-sulfura-version-jour-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
