@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Foudre Noire chez The Magical Store à 64,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev10-5-foudre-noire/</link>
+		<guid isPermaLink="false">rc-event-11757</guid>
+		<pubDate>Sat, 26 Dec 2026 01:53:13 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Foudre Noire chez The Magical Store à 64,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-foudre-noire/</description>
+	</item>
+		<item>
 		<title>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez The Magical Store à 21,95 €</title>
 		<link>https://restock-collector.com/pokemon/tripack/me05-nuit-noire/</link>
 		<guid isPermaLink="false">rc-event-11754</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11491</guid>
 		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
 		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-mentali-version-jour-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11490</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-pikachu-version-jour-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
