@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 199,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
+		<guid isPermaLink="false">rc-event-11786</guid>
+		<pubDate>Sat, 26 Dec 2026 14:26:10 +0000</pubDate>
+		<description>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 199,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23360-pokemon-coffret-break-evolution-box-arcanine-english-edition-.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez Mega World TCG à 489,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
+		<guid isPermaLink="false">rc-event-11779</guid>
+		<pubDate>Sat, 26 Dec 2026 12:30:09 +0000</pubDate>
+		<description>Restock : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez Mega World TCG à 489,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/collection-ultra-premium-soiree-noctali-30e-anniversaire-vf-pokemon</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Foudre Noire chez The Magical Store à 64,95 €</title>
 		<link>https://restock-collector.com/pokemon/bundle/ev10-5-foudre-noire/</link>
 		<guid isPermaLink="false">rc-event-11757</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-11493</guid>
 		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
 		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-lokhlass-version-jour-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11492</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-mew-version-jour-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11491</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-mentali-version-jour-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
