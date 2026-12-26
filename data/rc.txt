@@ -8,6 +8,48 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Mega World TCG à 8,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-11809</guid>
+		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Mega World TCG à 8,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev02-evolutions-a-paldea-booster-sous-blister-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Premium Sagesse Paradoxe (Vert-de-Fer-ex, Chef-de-Fer-ex et Roc-de-Fer-ex) chez Mega World TCG à 79,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-premium-sagesse-paradoxe/</link>
+		<guid isPermaLink="false">rc-event-11808</guid>
+		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Premium Sagesse Paradoxe (Vert-de-Fer-ex, Chef-de-Fer-ex et Roc-de-Fer-ex) chez Mega World TCG à 79,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-collection-premium-sagesse-paradoxe-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Pokébox Nymphali-ex 30e Anniversaire (30 ans) chez Mega World TCG à 84,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/30e-anniversaire-pokebox-nymphali-ex/</link>
+		<guid isPermaLink="false">rc-event-11807</guid>
+		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
+		<description>Nouvelle fiche : Pokébox Nymphali-ex 30e Anniversaire (30 ans) chez Mega World TCG à 84,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/pokebox-heros-v-nymphali-v-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Méga-Kangourex-ex chez Mega World TCG à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/mega-kangourex-ex/</link>
+		<guid isPermaLink="false">rc-event-11806</guid>
+		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Méga-Kangourex-ex chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-novembre-ex-4b-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Méga-Latias-ex chez Mega World TCG à 39,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/mega-latias-ex/</link>
+		<guid isPermaLink="false">rc-event-11805</guid>
+		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Méga-Latias-ex chez Mega World TCG à 39,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-octobre-ex-4b-vf-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Zacian-ex de Nabil chez Mega World TCG à 39,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/zacian-ex-de-nabil/</link>
+		<guid isPermaLink="false">rc-event-11804</guid>
+		<pubDate>Sat, 26 Dec 2026 22:30:08 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Zacian-ex de Nabil chez Mega World TCG à 39,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ex-mars-zacian-ex-de-nabil-vf-pokemon</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 59,95 €</title>
 		<link>https://restock-collector.com/pokemon/bundle/me02-flammes-fantasmagoriques/</link>
 		<guid isPermaLink="false">rc-event-11798</guid>
@@ -314,48 +356,6 @@
 		<guid isPermaLink="false">rc-event-11515</guid>
 		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
 		<description>Restock : Booster Flammes Obsidiennes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/9632-pokemon-booster-ecarlate-violet-flammes-obsidiennes-ev03-820650556708.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Aventures Ensemble chez Fairplay à 6,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11514</guid>
-		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
-		<description>Restock : Booster Aventures Ensemble chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/12040-pokemon-booster-ecarlate-violet-ev09-aventures-ensemble-196214107984.html</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez TCG Sphère à 59,90 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11503</guid>
-		<pubDate>Tue, 22 Dec 2026 15:22:21 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez TCG Sphère à 59,90 €. Lien direct vers la boutique : https://tcgsphere.fr/produit/pokemon-30%e1%b5%89-anniversaire-bundle/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11499</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-amphinobi-version-nuit-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11498</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-electhor-version-nuit-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11497</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-mewtwo-version-nuit-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11496</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-noctali-version-nuit-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
