@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez Dong-Co à 69,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-pins-deluxe/</link>
+		<guid isPermaLink="false">rc-event-11789</guid>
+		<pubDate>Sat, 26 Dec 2026 15:02:33 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez Dong-Co à 69,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23430-pokemon-collection-avec-pin-s-deluxe-me025-heros-transcendants-.html</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 199,99 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
 		<guid isPermaLink="false">rc-event-11786</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11494</guid>
 		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
 		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-sulfura-version-jour-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11493</guid>
-		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-lokhlass-version-jour-vf-pokemon</description>
 	</item>
 	</channel>
 </rss>
