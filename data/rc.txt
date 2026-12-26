@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez The Magical Store à 21,95 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-11754</guid>
+		<pubDate>Fri, 25 Dec 2026 21:52:32 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez The Magical Store à 21,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-tripack-nuit-noire/</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Collection Premium Dracaufeu-ex chez Dong-Co à 89,99 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/collection-premium-dracaufeu-ex/</link>
 		<guid isPermaLink="false">rc-event-11746</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11490</guid>
 		<pubDate>Tue, 22 Dec 2026 13:50:06 +0000</pubDate>
 		<description>Nouvelle fiche : Mini Tin 30e Anniversaire (30 ans) chez Mega World TCG à 36,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/30e-anniversaire-mini-tin-pikachu-version-jour-vf-pokemon</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-meganium-ex/</link>
-		<guid isPermaLink="false">rc-event-11477</guid>
-		<pubDate>Tue, 22 Dec 2026 04:40:06 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez CardNexus à 75,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223602/Coffret%20H%C3%A9ros%20Transcendants%20%3A%20M%C3%A9ga-M%C3%A9ganium-ex</description>
 	</item>
 	</channel>
 </rss>
