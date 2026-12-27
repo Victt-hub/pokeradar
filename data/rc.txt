@@ -8,6 +8,41 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 79,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/necessaire-du-dresseur-2025/</link>
+		<guid isPermaLink="false">rc-event-11836</guid>
+		<pubDate>Sun, 27 Dec 2026 21:20:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 79,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-necessaire-du-dresseur-2022-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Spéciale Hyporoi-ex Fable Nébuleuse chez Mega World TCG à 99,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/ev06-5-coffret-hyporoi-ex/</link>
+		<guid isPermaLink="false">rc-event-11835</guid>
+		<pubDate>Sun, 27 Dec 2026 20:40:08 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Spéciale Hyporoi-ex Fable Nébuleuse chez Mega World TCG à 99,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev6-5-fable-nebuleuse-coffret-collection-speciale-hyporoi-ex-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Illustration Spéciale EV06.5 Fable Nébuleuse - Amphinobi-ex chez Mega World TCG à 99,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-illustration-speciale-ev-6-5/</link>
+		<guid isPermaLink="false">rc-event-11834</guid>
+		<pubDate>Sun, 27 Dec 2026 20:40:08 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Illustration Spéciale EV06.5 Fable Nébuleuse - Amphinobi-ex chez Mega World TCG à 99,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ex-collection-speciale-5b-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Kamegeek à 70,00 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mewtwo/</link>
+		<guid isPermaLink="false">rc-event-11833</guid>
+		<pubDate>Sun, 27 Dec 2026 20:21:06 +0000</pubDate>
+		<description>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Kamegeek à 70,00 €. Lien direct vers la boutique : https://kamegeek.fr/ma-boutique/3311-coffret-pokemon-30e-anniversaire-collection-avec-figurine-mewtwo-5-boosters-scelle-fr-.html</description>
+	</item>
+		<item>
+		<title>Restock : Deck Combat ex : Lucario ex chez Ultrajeux à 19,90 €</title>
+		<link>https://restock-collector.com/pokemon/deck/combat-ex-lucario/</link>
+		<guid isPermaLink="false">rc-event-11832</guid>
+		<pubDate>Sun, 27 Dec 2026 19:03:30 +0000</pubDate>
+		<description>Restock : Deck Combat ex : Lucario ex chez Ultrajeux à 19,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-23281-deck-de-combat-lucario-ex-0820650555794.html</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez SHCards à 29,00 €</title>
 		<link>https://restock-collector.com/pokemon/duopack/30e-anniversaire-duopack-evoli/</link>
 		<guid isPermaLink="false">rc-event-11813</guid>
@@ -321,41 +356,6 @@
 		<guid isPermaLink="false">rc-event-11544</guid>
 		<pubDate>Wed, 23 Dec 2026 11:25:46 +0000</pubDate>
 		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez L&#039;Odyssée des Coccinelles à 6,90 €. Lien direct vers la boutique : https://lodysseedescoccinelles.com/jeux/pokemon-ev08-etincelles-deferlantes-booster/</description>
-	</item>
-		<item>
-		<title>Restock : Booster Méga-Évolution : Équilibre Parfait chez Fairplay à 6,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me03-equilibre-parfait/</link>
-		<guid isPermaLink="false">rc-event-11519</guid>
-		<pubDate>Tue, 22 Dec 2026 21:00:18 +0000</pubDate>
-		<description>Restock : Booster Méga-Évolution : Équilibre Parfait chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/13777-pokemon-me03-equilibre-parfait-booster-196214137134.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Méga-Florizarre-ex chez Fairplay à 49,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-mega-florizarre-ex/</link>
-		<guid isPermaLink="false">rc-event-11517</guid>
-		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Méga-Florizarre-ex chez Fairplay à 49,99 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/13144-pokemon-coffret-collection-premium-mega-florizarre-ex-0196214118843.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Fairplay à 6,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-11516</guid>
-		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
-		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/11447-pokemon-booster-ecarlate-violet-ev08-etincelles-deferlantes-820650559150.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Flammes Obsidiennes chez Fairplay à 6,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-11515</guid>
-		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
-		<description>Restock : Booster Flammes Obsidiennes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/9632-pokemon-booster-ecarlate-violet-flammes-obsidiennes-ev03-820650556708.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Aventures Ensemble chez Fairplay à 6,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11514</guid>
-		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
-		<description>Restock : Booster Aventures Ensemble chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/12040-pokemon-booster-ecarlate-violet-ev09-aventures-ensemble-196214107984.html</description>
 	</item>
 	</channel>
 </rss>
