@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez SHCards à 29,00 €</title>
+		<link>https://restock-collector.com/pokemon/duopack/30e-anniversaire-duopack-evoli/</link>
+		<guid isPermaLink="false">rc-event-11813</guid>
+		<pubDate>Sun, 27 Dec 2026 04:00:05 +0000</pubDate>
+		<description>Nouvelle fiche : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez SHCards à 29,00 €. Lien direct vers la boutique : https://shcards.com/produit/duo-pack-pokemon-evoli-30e-anniversaire-fr</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Mega World TCG à 8,90 €</title>
 		<link>https://restock-collector.com/pokemon/blister/ev02-evolutions-a-paldea/</link>
 		<guid isPermaLink="false">rc-event-11809</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-11516</guid>
 		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
 		<description>Restock : Booster Écarlate et Violet : Étincelles Déferlantes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/11447-pokemon-booster-ecarlate-violet-ev08-etincelles-deferlantes-820650559150.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Flammes Obsidiennes chez Fairplay à 6,50 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
-		<guid isPermaLink="false">rc-event-11515</guid>
-		<pubDate>Tue, 22 Dec 2026 20:44:21 +0000</pubDate>
-		<description>Restock : Booster Flammes Obsidiennes chez Fairplay à 6,50 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/9632-pokemon-booster-ecarlate-violet-flammes-obsidiennes-ev03-820650556708.html</description>
 	</item>
 	</channel>
 </rss>
