@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Mon, 28 Dec 2026 13:59:50 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 16:20:00 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,58 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Philippe Conticini conseille 80 secondes au four pour sa galette à 79 €, limitée à 500 exemplaires</title>
+		<link>https://touteslesbox.fr/philippe-conticini-galette-prestige-epiphanie-79-euros/</link>
+					<comments>https://touteslesbox.fr/philippe-conticini-galette-prestige-epiphanie-79-euros/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 16:20:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174984</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Philippe Conticini souriant à côté de sa galette Prestige dorée et rayée en spirale" decoding="async" fetchpriority="high"   /></picture></p>Philippe Conticini conseille de passer sa galette des Rois Prestige à 79 € au four pendant 80 secondes à 140 [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Quel simulateur d’aube choisir ? Comparatif et nos 11 choix</title>
+		<link>https://touteslesbox.fr/simulateur-aube/</link>
+					<comments>https://touteslesbox.fr/simulateur-aube/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 14:40:09 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<category><![CDATA[Dossiers]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/simulateur-aube/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1536x1152.webp 1536w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.webp 1800w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.jpeg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Choisir un simulateur d’aube, c’est d’abord décider si vous voulez un simple réveil lumineux autonome sans Wi-Fi, ou un compagnon [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.jpeg" medium="image" type="image/jpeg" width="1800" height="1350" />
+	</item>
+		<item>
+		<title>Dans Un si grand soleil, l’entrée de l’hôpital est celle d’une médiathèque à Montpellier</title>
+		<link>https://touteslesbox.fr/un-si-grand-soleil-carte-lieux-tournage-hopital-montpellier/</link>
+					<comments>https://touteslesbox.fr/un-si-grand-soleil-carte-lieux-tournage-hopital-montpellier/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 14:27:58 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/un-si-grand-soleil-carte-lieux-tournage-hopital-montpellier/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Tonya Kinzinger dans le rôle de Janet et façade nord de la médiathèque Émile Zola à Montpellier" decoding="async"   /></picture></p>À Montpellier, la porte que l’on voit dans les scènes extérieures de l’hôpital d’Un si grand soleil est celle de [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>LEGO sort enfin Mario en minifigurine à 9,99 €, mais il faut 39,98 € pour réunir les deux frères</title>
 		<link>https://touteslesbox.fr/lego-super-mario-minifigurines-luigi-prix-2027/</link>
 					<comments>https://touteslesbox.fr/lego-super-mario-minifigurines-luigi-prix-2027/#respond</comments>
@@ -30,7 +82,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/lego-super-mario-minifigurines-luigi-prix-2027/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Minifigurine LEGO de Mario en casquette rouge et salopette bleue à côté du tuyau vert" decoding="async" fetchpriority="high"   /></picture></p>Le 1er janvier 2027, LEGO et Nintendo lancent en France leurs premières minifigurines Super Mario, sans piles ni écran. À [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/lego-super-mario-minifigurine-tuyau-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Minifigurine LEGO de Mario en casquette rouge et salopette bleue à côté du tuyau vert" decoding="async"    /></picture></p>Le 1er janvier 2027, LEGO et Nintendo lancent en France leurs premières minifigurines Super Mario, sans piles ni écran. À [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -47,7 +99,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174955</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Château de la Belle au Bois Dormant éclairé en rose sous un feu d’artifice à Disneyland Paris" decoding="async"   /></picture></p>Avant de rapporter la tirelire des Pièces Jaunes, pensez à la photo. Du 6 janvier au 6 février 2027, les [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/chateau-disneyland-paris-ciel-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Château de la Belle au Bois Dormant éclairé en rose sous un feu d’artifice à Disneyland Paris" decoding="async"    /></picture></p>Avant de rapporter la tirelire des Pièces Jaunes, pensez à la photo. Du 6 janvier au 6 février 2027, les [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -66,7 +118,7 @@
 		<category><![CDATA[Food]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/l-arbre-a-cafe/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo.webp 800w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Logo L&#039;Arbre à Café" decoding="async"   /></picture></p>Acteur emblématique du café de spécialité en France, L&#8217;Arbre à Café décline son savoir-faire de torréfacteur en deux abonnements pensés [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo.webp 800w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img data-src="https://media.touteslesbox.fr/2026/12/l-arbre-a-cafe-logo.jpg" width="800" height="800"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Logo L&#039;Arbre à Café" decoding="async"    /></picture></p>Acteur emblématique du café de spécialité en France, L&#8217;Arbre à Café décline son savoir-faire de torréfacteur en deux abonnements pensés [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -655,56 +707,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Chez Marie Blachère, une fève peut rapporter quatre baguettes par jour pendant un an</title>
-		<link>https://touteslesbox.fr/marie-blachere-feve-un-an-baguettes-retrait/</link>
-					<comments>https://touteslesbox.fr/marie-blachere-feve-un-an-baguettes-retrait/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 16:13:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174717</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Galette à la frangipane de Marie Blachère avec sa couronne dorée et une part découpée" decoding="async"    /></picture></p>Marie Blachère a glissé 300 000 fèves spéciales dans ses galettes, gâteaux des rois et certaines brioches. En trouver une [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/marie-blachere-frangipane-couronne-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Dans la bastide de La Gloire de mon père, on partagera la galette des rois pour 15 €</title>
-		<link>https://touteslesbox.fr/la-gloire-de-mon-pere-bastide-galette-rois-allauch/</link>
-					<comments>https://touteslesbox.fr/la-gloire-de-mon-pere-bastide-galette-rois-allauch/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 14:25:30 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/la-gloire-de-mon-pere-bastide-galette-rois-allauch/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Marcel et son père Joseph, joués par Julien Ciamaca et Philippe Caubère dans La Gloire de mon père" decoding="async"    /></picture></p>Les 16 et 23 janvier 2027, on pourra partager la galette des rois dans la bastide de La Gloire de [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/la-gloire-de-mon-pere-volets-bleus-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>TTMC (Tu te mets combien ?) : mon avis et les règles du jeu</title>
-		<link>https://touteslesbox.fr/ttmc-avis/</link>
-					<comments>https://touteslesbox.fr/ttmc-avis/#respond</comments>
-		
-		<dc:creator><![CDATA[Priscillia Goreau]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 13:31:48 +0000</pubDate>
-				<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174437</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/20261222_1007451-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261222_1007451-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261222_1007451-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261222_1007451-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261222_1007451-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261222_1007451.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/20261222_1007451.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Mon avis sur TTMC (Tu te mets combien ?) : un jeu de quiz drôle et facile à expliquer, que [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/20261222_1007451.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
 	</item>
 	</channel>
 </rss>
