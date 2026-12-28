@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Mon, 28 Dec 2026 16:20:00 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 20:15:00 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,40 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Star Academy, le cornichon géant de Leeloo a un sosie vendu comme un concombre à 76,99 €</title>
+		<link>https://touteslesbox.fr/star-academy-leeloo-cornichon-deguisement/</link>
+					<comments>https://touteslesbox.fr/star-academy-leeloo-cornichon-deguisement/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 20:15:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175010</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Leeloo porte le costume de cornichon offert par Félix dans le salon rose du château de la Star Academy" decoding="async" fetchpriority="high"   /></picture></p>Pour le Secret Santa de la Star Academy, Félix a offert à Leeloo une peluche cornichon et un déguisement géant [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Marc Lavoine grave son duo avec sa fille sur 100 cartes postales en vinyle à 23,99 €</title>
+		<link>https://touteslesbox.fr/marc-lavoine-carte-postale-vinyle-yasmine/</link>
+					<comments>https://touteslesbox.fr/marc-lavoine-carte-postale-vinyle-yasmine/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 18:23:12 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/marc-lavoine-carte-postale-vinyle-yasmine/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Marc Lavoine à lunettes noires et carte postale vinyle de son duo avec Yasmine posée sur une platine" decoding="async"   /></picture></p>Marc Lavoine et sa fille Yasmine ont enregistré « Dis moi que l’amour ». Leurs deux voix tiennent sur une [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Philippe Conticini conseille 80 secondes au four pour sa galette à 79 €, limitée à 500 exemplaires</title>
 		<link>https://touteslesbox.fr/philippe-conticini-galette-prestige-epiphanie-79-euros/</link>
 					<comments>https://touteslesbox.fr/philippe-conticini-galette-prestige-epiphanie-79-euros/#respond</comments>
@@ -30,7 +64,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174984</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Philippe Conticini souriant à côté de sa galette Prestige dorée et rayée en spirale" decoding="async" fetchpriority="high"   /></picture></p>Philippe Conticini conseille de passer sa galette des Rois Prestige à 79 € au four pendant 80 secondes à 140 [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Philippe Conticini souriant à côté de sa galette Prestige dorée et rayée en spirale" decoding="async"   /></picture></p>Philippe Conticini conseille de passer sa galette des Rois Prestige à 79 € au four pendant 80 secondes à 140 [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -48,7 +82,7 @@
 		<category><![CDATA[Dossiers]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/simulateur-aube/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1536x1152.webp 1536w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.webp 1800w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.jpeg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Choisir un simulateur d’aube, c’est d’abord décider si vous voulez un simple réveil lumineux autonome sans Wi-Fi, ou un compagnon [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1536x1152.webp 1536w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.webp 1800w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.jpeg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Choisir un simulateur d’aube, c’est d’abord décider si vous voulez un simple réveil lumineux autonome sans Wi-Fi, ou un compagnon [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -65,7 +99,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/un-si-grand-soleil-carte-lieux-tournage-hopital-montpellier/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Tonya Kinzinger dans le rôle de Janet et façade nord de la médiathèque Émile Zola à Montpellier" decoding="async"   /></picture></p>À Montpellier, la porte que l’on voit dans les scènes extérieures de l’hôpital d’Un si grand soleil est celle de [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/janet-lewis-montpellier-emile-zola-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Tonya Kinzinger dans le rôle de Janet et façade nord de la médiathèque Émile Zola à Montpellier" decoding="async"    /></picture></p>À Montpellier, la porte que l’on voit dans les scènes extérieures de l’hôpital d’Un si grand soleil est celle de [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -673,40 +707,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>La Poste lance ses timbres tartiflette à 8 € les quatre, dont deux sans une trace de fromage</title>
-		<link>https://touteslesbox.fr/la-poste-timbres-tartiflette-pommes-de-terre/</link>
-					<comments>https://touteslesbox.fr/la-poste-timbres-tartiflette-pommes-de-terre/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 20:22:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174738</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Gros plan sur les pommes de terre gratinées et la cuillère dans le plat de tartiflette" decoding="async"    /></picture></p>À partir du 2 janvier 2027, La Poste vendra 8 € une pochette de quatre timbres consacrée à la tartiflette. [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/la-poste-tartiflette-gratinee-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Assister aux 12 Coups de midi est gratuit dès 6 ans, mais il faut prévoir jusqu’à 7 heures</title>
-		<link>https://touteslesbox.fr/les-12-coups-de-midi-public-gratuit-tournages-2027/</link>
-					<comments>https://touteslesbox.fr/les-12-coups-de-midi-public-gratuit-tournages-2027/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 18:18:42 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/les-12-coups-de-midi-public-gratuit-tournages-2027/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Jean-Luc Reichmann lève un doigt devant le train de Noël sur le plateau des 12 Coups de midi" decoding="async"    /></picture></p>Dès 6 ans, on peut assister gratuitement aux 12 Coups de midi de Jean-Luc Reichmann à La Plaine Saint-Denis. Le [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/jean-luc-reichmann-train-noel-public-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
