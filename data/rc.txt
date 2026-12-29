@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Nuit Noire chez The Magical Store à 44,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-12068</guid>
+		<pubDate>Tue, 29 Dec 2026 13:32:12 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Nuit Noire chez The Magical Store à 44,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-nuit-noire/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Pokébox Team Rocket - Mewtwo EX chez Sinya TCG à 44,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/team-rocket-mewtwo-ex/</link>
+		<guid isPermaLink="false">rc-event-12067</guid>
+		<pubDate>Tue, 29 Dec 2026 13:10:05 +0000</pubDate>
+		<description>Nouvelle fiche : Pokébox Team Rocket - Mewtwo EX chez Sinya TCG à 44,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/pokebox-pokemon-team-rocket-ev10-mewtwo-nidoking-persian-fr?variant=58905609077118</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Pokébox Team Rocket - Mewtwo EX chez Sinya TCG à 44,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/team-rocket-mewtwo-ex/</link>
+		<guid isPermaLink="false">rc-event-12066</guid>
+		<pubDate>Tue, 29 Dec 2026 13:10:05 +0000</pubDate>
+		<description>Nouvelle fiche : Pokébox Team Rocket - Mewtwo EX chez Sinya TCG à 44,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/pokebox-pokemon-team-rocket-ev10-mewtwo-nidoking-persian-fr?variant=58905609044350</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Pokébox Team Rocket - Mewtwo EX chez Sinya TCG à 44,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/team-rocket-mewtwo-ex/</link>
+		<guid isPermaLink="false">rc-event-12065</guid>
+		<pubDate>Tue, 29 Dec 2026 13:10:05 +0000</pubDate>
+		<description>Nouvelle fiche : Pokébox Team Rocket - Mewtwo EX chez Sinya TCG à 44,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/pokebox-pokemon-team-rocket-ev10-mewtwo-nidoking-persian-fr?variant=58905609011582</description>
+	</item>
+		<item>
 		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Flammes Fantasmagoriques chez PokéZenith à 109,99 €</title>
 		<link>https://restock-collector.com/pokemon/etb/me02-flammes-fantasmagoriques/</link>
 		<guid isPermaLink="false">rc-event-12062</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-11885</guid>
 		<pubDate>Mon, 28 Dec 2026 09:57:24 +0000</pubDate>
 		<description>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez Ludiheaven à 8,90 €. Lien direct vers la boutique : https://ludiheaven.com/3716-booster-pokemon-ecarlate-violet-etincelles-deferlantes-fr.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez SHCards à 369,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev03-5-151-collection-premium-eaux-florissantes/</link>
-		<guid isPermaLink="false">rc-event-11866</guid>
-		<pubDate>Mon, 28 Dec 2026 01:20:03 +0000</pubDate>
-		<description>Restock : Coffret Collection Premium Eaux Florissantes Écarlate et Violet : 151 chez SHCards à 369,90 €. Lien direct vers la boutique : https://shcards.com/produit/collection-premium-pokemon-eaux-florissantes-151-ev3-5-fr</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Méga-Évolution chez Mega World TCG à 24,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-11865</guid>
-		<pubDate>Mon, 28 Dec 2026 00:30:03 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Méga-Évolution chez Mega World TCG à 24,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me01-mega-evolution-mini-tin-mega-lucario-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Méga-Évolution chez Mega World TCG à 24,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-11864</guid>
-		<pubDate>Mon, 28 Dec 2026 00:30:03 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Méga-Évolution chez Mega World TCG à 24,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me01-mega-evolution-mini-tin-mega-latias-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Méga-Évolution chez Mega World TCG à 24,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-11863</guid>
-		<pubDate>Mon, 28 Dec 2026 00:30:03 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Méga-Évolution chez Mega World TCG à 24,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me01-mega-evolution-mini-tin-mega-kangourex-vf-pokemon?utm_source=restock-collector</description>
 	</item>
 	</channel>
 </rss>
