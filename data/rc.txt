@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Booster Évolutions à Paldea chez SHCards à 8,50 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-12072</guid>
+		<pubDate>Tue, 29 Dec 2026 15:30:06 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Évolutions à Paldea chez SHCards à 8,50 €. Lien direct vers la boutique : https://shcards.com/produit/booster-pokemon-evolutions-a-paldea-ev02-fr</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez The Magical Store à 99,95 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-12071</guid>
+		<pubDate>Tue, 29 Dec 2026 15:13:12 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Aventures Ensemble chez The Magical Store à 99,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-etb-aventures-ensemble/</description>
+	</item>
+		<item>
 		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Nuit Noire chez The Magical Store à 44,95 €</title>
 		<link>https://restock-collector.com/pokemon/bundle/me05-nuit-noire/</link>
 		<guid isPermaLink="false">rc-event-12068</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-11889</guid>
 		<pubDate>Mon, 28 Dec 2026 11:20:05 +0000</pubDate>
 		<description>Restock : Booster Flammes Obsidiennes chez LEMPIRE TCG à 9,90 €. Lien direct vers la boutique : https://lempire-tcg.fr/produit/booster-flammes-obsidiennes-ev03-fr</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Le Pion à 149,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-11888</guid>
-		<pubDate>Mon, 28 Dec 2026 10:57:04 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez Le Pion à 149,90 €. Lien direct vers la boutique : https://www.lepion.com/jeu/etb-pokemon-30-ans-coffret-dresseur-delite/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez Ludiheaven à 8,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/ev08-etincelles-deferlantes/</link>
-		<guid isPermaLink="false">rc-event-11885</guid>
-		<pubDate>Mon, 28 Dec 2026 09:57:24 +0000</pubDate>
-		<description>Nouvelle fiche : Booster Écarlate et Violet : Étincelles Déferlantes chez Ludiheaven à 8,90 €. Lien direct vers la boutique : https://ludiheaven.com/3716-booster-pokemon-ecarlate-violet-etincelles-deferlantes-fr.html</description>
 	</item>
 	</channel>
 </rss>

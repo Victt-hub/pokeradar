@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Tue, 29 Dec 2026 14:25:03 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 18:21:50 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,40 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Audrey de L’amour est dans le pré avait peur des poules, elle vend du savon aux œufs à 6,50 €</title>
+		<link>https://touteslesbox.fr/audrey-amour-pre-savon-oeufs-beaucaire/</link>
+					<comments>https://touteslesbox.fr/audrey-amour-pre-savon-oeufs-beaucaire/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 18:21:50 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/audrey-amour-pre-savon-oeufs-beaucaire/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Audrey Cimino, candidate de L’amour est dans le pré 2027, tient une poule rousse à Beaucaire" decoding="async" fetchpriority="high"   /></picture></p>Audrey Cimino avait une peur panique des poules. À 47 ans, cette nouvelle candidate de L’amour est dans le pré [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Intermarché cache 5 ours dorés dans ses galettes à 12,99 €, à échanger contre un gorille à 500 €</title>
+		<link>https://touteslesbox.fr/intermarche-galette-orlinski-ours-dore-feve-envoyer/</link>
+					<comments>https://touteslesbox.fr/intermarche-galette-orlinski-ours-dore-feve-envoyer/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 16:33:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175060</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="La fève en forme d’ours doré devant la boîte de galette et le sculpteur Richard Orlinski" decoding="async"   /></picture></p>Chez Intermarché, si votre part de galette renferme un ours doré, retournez-le avant de le ranger avec vos fèves. Les [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Rencontre gratuite avec Clémence Castel (Koh-Lanta) à Muret, 12 € pour Philippe Gougler à Brive</title>
 		<link>https://touteslesbox.fr/clemence-castel-koh-lanta-muret-rencontre-gratuite/</link>
 					<comments>https://touteslesbox.fr/clemence-castel-koh-lanta-muret-rencontre-gratuite/#respond</comments>
@@ -30,7 +64,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/clemence-castel-koh-lanta-muret-rencontre-gratuite/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Philippe Gougler devant des wagons et Clémence Castel, les invités de Brive et de Muret" decoding="async" fetchpriority="high"   /></picture></p>Le samedi 16 janvier 2027, Clémence Castel, double gagnante de Koh-Lanta, viendra à Muret, près de Toulouse, avec ses cartes [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Philippe Gougler devant des wagons et Clémence Castel, les invités de Brive et de Muret" decoding="async"   /></picture></p>Le samedi 16 janvier 2027, Clémence Castel, double gagnante de Koh-Lanta, viendra à Muret, près de Toulouse, avec ses cartes [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -47,7 +81,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/pokemon-amazon-mini-boites-mewtwo-prix-invitations/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Les mini-boîtes Pokémon Noctali, Mewtwo et Pikachu côte à côte dans le coffret Soirée" decoding="async"   /></picture></p>La mini-boîte Pokémon Mewtwo coûte 12,72 € de plus que Mew et Noctali réunies sur Amazon.fr. Ce mardi 29 décembre [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Les mini-boîtes Pokémon Noctali, Mewtwo et Pikachu côte à côte dans le coffret Soirée" decoding="async"    /></picture></p>La mini-boîte Pokémon Mewtwo coûte 12,72 € de plus que Mew et Noctali réunies sur Amazon.fr. Ce mardi 29 décembre [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -65,7 +99,7 @@
 		<category><![CDATA[Dossiers]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/etendoir-a-linge/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/20261223_1322241-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261223_1322241-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261223_1322241-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261223_1322241-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261223_1322241-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261223_1322241.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/12/20261223_1322241.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Choisir le bon étendoir à linge, c’est d’abord arbitrer entre l’espace disponible au sol, la longueur de vos vêtements et [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/20261223_1322241-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261223_1322241-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261223_1322241-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261223_1322241-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261223_1322241-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261223_1322241.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/20261223_1322241.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Choisir le bon étendoir à linge, c’est d’abord arbitrer entre l’espace disponible au sol, la longueur de vos vêtements et [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -676,40 +710,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Justine de L’amour est dans le pré va rencontrer dix lecteurs après son baiser avec François</title>
-		<link>https://touteslesbox.fr/justine-amour-est-dans-le-pre-rencontre-bourg-en-bresse/</link>
-					<comments>https://touteslesbox.fr/justine-amour-est-dans-le-pre-rencontre-bourg-en-bresse/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 14:20:12 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/justine-amour-est-dans-le-pre-rencontre-bourg-en-bresse/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Justine Liénard, candidate de L’amour est dans le pré sur M6, sourit dans la grange de sa ferme" decoding="async"    /></picture></p>Le 19 décembre, Justine et François ont officialisé leur histoire avec un baiser dans les tribunes de la JL Bourg. [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/justine-portrait-grange-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Coffret collants : mon avis sur le coffret Gambettes Box et ses 6 paires à motifs</title>
-		<link>https://touteslesbox.fr/coffret-collants-gambettes-box/</link>
-					<comments>https://touteslesbox.fr/coffret-collants-gambettes-box/#respond</comments>
-		
-		<dc:creator><![CDATA[Alexandra Miglis]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 11:47:31 +0000</pubDate>
-				<category><![CDATA[Test de Box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174759</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-1024x683.webp 1024w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-300x200.webp 300w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-768x512.webp 768w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-1536x1024.webp 1536w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-70x48.webp 70w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-278x185.webp 278w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-180x120.webp 180w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-360x240.webp 360w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285-90x60.webp 90w, https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285.webp 1800w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285.jpg" width="1024" height="683"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Mon avis sur le coffret collants de Gambettes Box : six collants à motifs de très bonne qualité, rangés dans [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/coffretcollants_gambettesbox_4285.jpg" medium="image" type="image/jpeg" width="1800" height="1200" />
 	</item>
 	</channel>
 </rss>
