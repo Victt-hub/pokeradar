@@ -8,6 +8,265 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Règne Delta chez ASH TCG Collections à 24,90 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12046</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Règne Delta chez ASH TCG Collections à 24,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/tripack-pokemon-me06-regne-delta-3-boosters</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez ASH TCG Collections à 259,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12045</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez ASH TCG Collections à 259,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/display-pokemon-me06-regne-delta-36-boosters-scelles</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez ASH TCG Collections à 24,90 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-12039</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Nuit Noire chez ASH TCG Collections à 24,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/tripack-pokemon-me05-nuit-noire-3-boosters</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez ASH TCG Collections à 259,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-12038</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Nuit Noire chez ASH TCG Collections à 259,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/display-pokemon-me05-nuit-noire-36-boosters-scelles</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Méga-Évolution : Nuit Noire chez ASH TCG Collections à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-12037</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Méga-Évolution : Nuit Noire chez ASH TCG Collections à 7,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-me5-nuit-noire-1-booster?variant=54156211847495</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Méga-Évolution : Nuit Noire chez ASH TCG Collections à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-12036</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Méga-Évolution : Nuit Noire chez ASH TCG Collections à 7,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-me5-nuit-noire-1-booster?variant=54156211814727</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Méga-Évolution : Nuit Noire chez ASH TCG Collections à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-12035</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Méga-Évolution : Nuit Noire chez ASH TCG Collections à 7,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-me5-nuit-noire-1-booster?variant=54156211781959</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Écarlate et Violet : Rivalités Destinées chez ASH TCG Collections à 10,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-12032</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Écarlate et Violet : Rivalités Destinées chez ASH TCG Collections à 10,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-ev10-rivalites-destinees-team-rocket-1-booster?variant=54076377596231</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Écarlate et Violet : Rivalités Destinées chez ASH TCG Collections à 10,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-12031</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Écarlate et Violet : Rivalités Destinées chez ASH TCG Collections à 10,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-ev10-rivalites-destinees-team-rocket-1-booster?variant=54076377530695</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Écarlate et Violet : Rivalités Destinées chez ASH TCG Collections à 10,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-12030</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Écarlate et Violet : Rivalités Destinées chez ASH TCG Collections à 10,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-ev10-rivalites-destinees-team-rocket-1-booster?variant=54076377497927</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12029</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-me04-chaos-ascendant-1-booster?variant=54076302393671</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12028</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-me04-chaos-ascendant-1-booster?variant=54076302360903</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12027</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-me04-chaos-ascendant-1-booster?variant=54076302328135</description>
+	</item>
+		<item>
+		<title>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12026</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Booster sous blister Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 7,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/blister-pokemon-me04-chaos-ascendant-1-booster?variant=54076302295367</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 259,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12025</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 259,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/display-pokemon-me04-chaos-ascendant-36-boosters-scelles</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 24,90 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12024</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 24,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/tripack-pokemon-me04-chaos-ascendant-3-boosters</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 39,90 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12023</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Chaos Ascendant chez ASH TCG Collections à 39,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/bundle-pokemon-me04-chaos-ascendant-6-boosters</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Équilibre Parfait chez ASH TCG Collections à 259,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-12019</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Équilibre Parfait chez ASH TCG Collections à 259,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/display-pokemon-me03-equilibre-parfait-36-boosters-scelles</description>
+	</item>
+		<item>
+		<title>Restock : Duopack 2 boosters Mystherbe, Ortide et Rafflesia (mars 2026) chez ASH TCG Collections à 18,90 €</title>
+		<link>https://restock-collector.com/pokemon/duopack/mystherbe-mars-2026/</link>
+		<guid isPermaLink="false">rc-event-12018</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Duopack 2 boosters Mystherbe, Ortide et Rafflesia (mars 2026) chez ASH TCG Collections à 18,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/duopack-pokemon-mystherbe-ortide-rafflesia-mars-2026-2-boosters</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez ASH TCG Collections à 259,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-12017</guid>
+		<pubDate>Tue, 29 Dec 2026 02:20:08 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Aventures Ensemble chez ASH TCG Collections à 259,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/display-pokemon-ev9-aventures-ensembles-36-boosters-scelles</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Deck Combat ex : Lucario ex chez Mega World TCG à 29,90 €</title>
+		<link>https://restock-collector.com/pokemon/deck/combat-ex-lucario/</link>
+		<guid isPermaLink="false">rc-event-12010</guid>
+		<pubDate>Mon, 28 Dec 2026 22:50:04 +0000</pubDate>
+		<description>Nouvelle fiche : Deck Combat ex : Lucario ex chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/deck-de-combat-lucario-ex-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Aventures Ensemble chez Mega World TCG à 7,50 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-12009</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Aventures Ensemble chez Mega World TCG à 7,50 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev09-aventures-ensemble-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Rivalités Destinées chez Mega World TCG à 9,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev10-rivalites-destinees/</link>
+		<guid isPermaLink="false">rc-event-12008</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Rivalités Destinées chez Mega World TCG à 9,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-rivalites-destinees-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster sous blister Méga-Évolution chez Mega World TCG à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me01-mega-evolution/</link>
+		<guid isPermaLink="false">rc-event-12007</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Méga-Évolution chez Mega World TCG à 7,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me01-mega-evolution-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/mini-tin-illumis/</link>
+		<guid isPermaLink="false">rc-event-12006</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/mini-tin-illumis-aligatueur-et-rozbouton-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Pokébox Méga-Zeraora-ex (Méga Puissances) chez Mega World TCG à 29,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/mega-zeraora-ex/</link>
+		<guid isPermaLink="false">rc-event-12005</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Pokébox Méga-Zeraora-ex (Méga Puissances) chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/pokebox-mega-puissances-mega-zeraora-ex-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Pokébox Méga-Dracolosse-ex (Méga Puissances) chez Mega World TCG à 29,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/mega-dracolosse-ex/</link>
+		<guid isPermaLink="false">rc-event-12004</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Pokébox Méga-Dracolosse-ex (Méga Puissances) chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/pokebox-mega-puissances-mega-dracolosse-ex-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/mini-tin-illumis/</link>
+		<guid isPermaLink="false">rc-event-12003</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/mini-tin-illumis-roitiflam-et-sepiatop-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/mini-tin-illumis/</link>
+		<guid isPermaLink="false">rc-event-12002</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/mini-tin-illumis-meganium-et-mistigrix-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/mini-tin-illumis/</link>
+		<guid isPermaLink="false">rc-event-12001</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/mini-tin-illumis-gallame-et-mucuscule-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/mini-tin-illumis/</link>
+		<guid isPermaLink="false">rc-event-12000</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Ville d&#039;Illumis chez Mega World TCG à 19,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/mini-tin-illumis-drattak-et-helionceau-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Pokébox Méga-Darkrai-ex (Méga Puissances) chez Mega World TCG à 29,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/mega-darkrai-ex/</link>
+		<guid isPermaLink="false">rc-event-11999</guid>
+		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
+		<description>Nouvelle fiche : Pokébox Méga-Darkrai-ex (Méga Puissances) chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/pokebox-ete-2026-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez PokéZenith à 229,99 €</title>
+		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11998</guid>
+		<pubDate>Mon, 28 Dec 2026 22:27:39 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez PokéZenith à 229,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me06-regne-delta/499-pokemon-display-de-36-boosters-me06-regne-delta-0196214144620.html</description>
+	</item>
+		<item>
+		<title>Restock : Tripack 3 boosters Méga-Évolution : Règne Delta chez PokéZenith à 20,99 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-11997</guid>
+		<pubDate>Mon, 28 Dec 2026 22:27:39 +0000</pubDate>
+		<description>Restock : Tripack 3 boosters Méga-Évolution : Règne Delta chez PokéZenith à 20,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me06-regne-delta/501-pokemon-tripack-me06-regne-delta-otaria-0196214144071.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Héros Transcendants chez PokéZenith à 139,99 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me2-5-heros-transcendants/</link>
+		<guid isPermaLink="false">rc-event-11994</guid>
+		<pubDate>Mon, 28 Dec 2026 21:33:38 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Héros Transcendants chez PokéZenith à 139,99 €. Lien direct vers la boutique : https://www.pokezenith.com/me025-heros-transcendants/282-pokemon-coffret-dresseur-d-elite-etb-me025-heros-transcendants-0196214132481.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez The Magical Store à 109,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-11993</guid>
+		<pubDate>Mon, 28 Dec 2026 21:27:11 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Évolutions Prismatiques chez The Magical Store à 109,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-evolutions-prismatiques/</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez The Magical Store à 94,95 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me2-5-heros-transcendants/</link>
+		<guid isPermaLink="false">rc-event-11992</guid>
+		<pubDate>Mon, 28 Dec 2026 21:27:11 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Héros Transcendants chez The Magical Store à 94,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-heros-transcendants/</description>
+	</item>
+		<item>
 		<title>Restock : Collection Premium Méga-Amphinobi-ex chez Retrogames25 à 57,99 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
 		<guid isPermaLink="false">rc-event-11918</guid>
@@ -97,265 +356,6 @@
 		<guid isPermaLink="false">rc-event-11859</guid>
 		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
 		<description>Nouvelle fiche : Deck Pokémon Combat Rivalité – Rosemary/Pierre - Aléatoire chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-rivalites-destinees-deck-combat-rivalite-pierre-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11858</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-voltali-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11857</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-pyroli-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11856</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-phyllali-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11855</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-nymphali-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11854</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-noctali-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11853</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-mentali-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11852</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-givrali-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev08-5-evolutions-prismatiques/</link>
-		<guid isPermaLink="false">rc-event-11851</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Évolutions Prismatiques chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-mini-tin-aquali-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11850</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-5-foudre-noire-et-flamme-blanche-mini-tin-shaofouine-et-cliticlic-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11849</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-5-foudre-noire-et-flamme-blanche-mini-tin-pyrax-et-emolga-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11848</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-5-foudre-noire-et-flamme-blanche-mini-tin-ohmassacre-et-mygavolt-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11847</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-5-foudre-noire-et-flamme-blanche-mini-tin-miasmax-et-gaulet-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11846</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-5-foudre-noire-et-flamme-blanche-mini-tin-mamanbo-et-coupenotte-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11845</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-5-foudre-noire-et-flamme-blanche-mini-tin-lugulabre-et-zorua-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11844</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-5-foudre-noire-et-flamme-blanche-mini-tin-fragilady-et-farfaduvet-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 59,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-meganium-ex/</link>
-		<guid isPermaLink="false">rc-event-11843</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Méga-Méganium-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 59,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me2-5-heros-transcendants-coffret-mega-meganium-ex-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Méga-Aligatueur-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 54,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-aligatueur-ex/</link>
-		<guid isPermaLink="false">rc-event-11842</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:06 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Méga-Aligatueur-ex Méga-Évolution : Héros Transcendants chez Mega World TCG à 54,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me2-5-heros-transcendants-coffret-mega-aligatueur-ex-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Collection Autocollant Foudre Noire chez Mega World TCG à 39,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev10-5-collection-autocollant-foudre-noire/</link>
-		<guid isPermaLink="false">rc-event-11841</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:05 +0000</pubDate>
-		<description>Nouvelle fiche : Collection Autocollant Foudre Noire chez Mega World TCG à 39,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/collection-autocollant-reajustable-ev105-foudre-noire-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev10-5/</link>
-		<guid isPermaLink="false">rc-event-11840</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:05 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Foudre Noire et Flamme Blanche chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/mini-tin-ev105-foudre-noire-et-flamme-blanche-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Collection Illustration Scalpereur Fable Nébuleuse chez Mega World TCG à 39,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev06-5-collection-illustration-scalpereur/</link>
-		<guid isPermaLink="false">rc-event-11839</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:05 +0000</pubDate>
-		<description>Nouvelle fiche : Collection Illustration Scalpereur Fable Nébuleuse chez Mega World TCG à 39,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-illustration-scalpereur4b-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Mewtwo-ex de la Team Rocket chez Mega World TCG à 49,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/mewtwo-ex-team-rocket/</link>
-		<guid isPermaLink="false">rc-event-11838</guid>
-		<pubDate>Mon, 28 Dec 2026 00:00:05 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Mewtwo-ex de la Team Rocket chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-mewtwo-ex-team-rocket-juin25-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 79,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/necessaire-du-dresseur-2025/</link>
-		<guid isPermaLink="false">rc-event-11836</guid>
-		<pubDate>Sun, 27 Dec 2026 21:20:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 79,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-necessaire-du-dresseur-2022-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Spéciale Hyporoi-ex Fable Nébuleuse chez Mega World TCG à 99,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev06-5-coffret-hyporoi-ex/</link>
-		<guid isPermaLink="false">rc-event-11835</guid>
-		<pubDate>Sun, 27 Dec 2026 20:40:08 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Spéciale Hyporoi-ex Fable Nébuleuse chez Mega World TCG à 99,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev6-5-fable-nebuleuse-coffret-collection-speciale-hyporoi-ex-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Illustration Spéciale EV06.5 Fable Nébuleuse - Amphinobi-ex chez Mega World TCG à 99,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-illustration-speciale-ev-6-5/</link>
-		<guid isPermaLink="false">rc-event-11834</guid>
-		<pubDate>Sun, 27 Dec 2026 20:40:08 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Illustration Spéciale EV06.5 Fable Nébuleuse - Amphinobi-ex chez Mega World TCG à 99,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ex-collection-speciale-5b-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Kamegeek à 70,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mewtwo/</link>
-		<guid isPermaLink="false">rc-event-11833</guid>
-		<pubDate>Sun, 27 Dec 2026 20:21:06 +0000</pubDate>
-		<description>Restock : Coffret Collection avec figurine Mewtwo 30e Anniversaire (30 ans) chez Kamegeek à 70,00 €. Lien direct vers la boutique : https://kamegeek.fr/ma-boutique/3311-coffret-pokemon-30e-anniversaire-collection-avec-figurine-mewtwo-5-boosters-scelle-fr-.html</description>
-	</item>
-		<item>
-		<title>Restock : Deck Combat ex : Lucario ex chez Ultrajeux à 19,90 €</title>
-		<link>https://restock-collector.com/pokemon/deck/combat-ex-lucario/</link>
-		<guid isPermaLink="false">rc-event-11832</guid>
-		<pubDate>Sun, 27 Dec 2026 19:03:30 +0000</pubDate>
-		<description>Restock : Deck Combat ex : Lucario ex chez Ultrajeux à 19,90 €. Lien direct vers la boutique : https://www.ultrajeux.com/produit-23281-deck-de-combat-lucario-ex-0820650555794.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez SHCards à 29,00 €</title>
-		<link>https://restock-collector.com/pokemon/duopack/30e-anniversaire-duopack-evoli/</link>
-		<guid isPermaLink="false">rc-event-11813</guid>
-		<pubDate>Sun, 27 Dec 2026 04:00:05 +0000</pubDate>
-		<description>Nouvelle fiche : Duopack 2 boosters Évoli 30e Anniversaire (30 ans) chez SHCards à 29,00 €. Lien direct vers la boutique : https://shcards.com/produit/duo-pack-pokemon-evoli-30e-anniversaire-fr</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Mega World TCG à 8,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev02-evolutions-a-paldea/</link>
-		<guid isPermaLink="false">rc-event-11809</guid>
-		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
-		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Évolutions à Paldea chez Mega World TCG à 8,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev02-evolutions-a-paldea-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Premium Sagesse Paradoxe (Vert-de-Fer-ex, Chef-de-Fer-ex et Roc-de-Fer-ex) chez Mega World TCG à 79,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/collection-premium-sagesse-paradoxe/</link>
-		<guid isPermaLink="false">rc-event-11808</guid>
-		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Premium Sagesse Paradoxe (Vert-de-Fer-ex, Chef-de-Fer-ex et Roc-de-Fer-ex) chez Mega World TCG à 79,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-collection-premium-sagesse-paradoxe-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Pokébox Nymphali-ex 30e Anniversaire (30 ans) chez Mega World TCG à 84,90 €</title>
-		<link>https://restock-collector.com/pokemon/pokebox/30e-anniversaire-pokebox-nymphali-ex/</link>
-		<guid isPermaLink="false">rc-event-11807</guid>
-		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
-		<description>Nouvelle fiche : Pokébox Nymphali-ex 30e Anniversaire (30 ans) chez Mega World TCG à 84,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/pokebox-heros-v-nymphali-v-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Méga-Kangourex-ex chez Mega World TCG à 34,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/mega-kangourex-ex/</link>
-		<guid isPermaLink="false">rc-event-11806</guid>
-		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Méga-Kangourex-ex chez Mega World TCG à 34,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-novembre-ex-4b-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Méga-Latias-ex chez Mega World TCG à 39,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/mega-latias-ex/</link>
-		<guid isPermaLink="false">rc-event-11805</guid>
-		<pubDate>Sat, 26 Dec 2026 22:50:03 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Méga-Latias-ex chez Mega World TCG à 39,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-octobre-ex-4b-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Zacian-ex de Nabil chez Mega World TCG à 39,90 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/zacian-ex-de-nabil/</link>
-		<guid isPermaLink="false">rc-event-11804</guid>
-		<pubDate>Sat, 26 Dec 2026 22:30:08 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Zacian-ex de Nabil chez Mega World TCG à 39,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ex-mars-zacian-ex-de-nabil-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 59,95 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-11798</guid>
-		<pubDate>Sat, 26 Dec 2026 18:28:19 +0000</pubDate>
-		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Flammes Fantasmagoriques chez The Magical Store à 59,95 €. Lien direct vers la boutique : https://magicalstore.fr/produit/pokemon-bundle-lot-de-6-boosters-flammes-fantasmagoriques/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez GoRetroGaming à 230,00 €</title>
-		<link>https://restock-collector.com/pokemon/display/ev09-aventures-ensemble/</link>
-		<guid isPermaLink="false">rc-event-11793</guid>
-		<pubDate>Sat, 26 Dec 2026 16:47:07 +0000</pubDate>
-		<description>Nouvelle fiche : Présentoir 36 boosters (display) Aventures Ensemble chez GoRetroGaming à 230,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/display-ev09-aventures-ensemble-pokemon/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez Dong-Co à 69,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-pins-deluxe/</link>
-		<guid isPermaLink="false">rc-event-11789</guid>
-		<pubDate>Sat, 26 Dec 2026 15:02:33 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Collection Pin&#039;s Deluxe Premiers Partenaires Méga-Évolution : Héros Transcendants chez Dong-Co à 69,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23430-pokemon-collection-avec-pin-s-deluxe-me025-heros-transcendants-.html</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 199,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/me2-5-heros-transcendants-coffret-poster-mega-lucario/</link>
-		<guid isPermaLink="false">rc-event-11786</guid>
-		<pubDate>Sat, 26 Dec 2026 14:26:10 +0000</pubDate>
-		<description>Restock : Coffret Premium Poster Méga-Lucario-ex Méga-Évolution : Héros Transcendants chez Dong-Co à 199,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23360-pokemon-coffret-break-evolution-box-arcanine-english-edition-.html</description>
 	</item>
 	</channel>
 </rss>
