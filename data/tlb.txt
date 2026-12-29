@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Mon, 28 Dec 2026 20:15:00 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 09:42:52 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,94 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Pokémon chez Amazon, huit mini-boîtes à 14,99 € sur invitation et Mewtwo dès 42,70 € chez un tiers</title>
+		<link>https://touteslesbox.fr/pokemon-amazon-mini-boites-mewtwo-prix-invitations/</link>
+					<comments>https://touteslesbox.fr/pokemon-amazon-mini-boites-mewtwo-prix-invitations/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 09:42:52 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/pokemon-amazon-mini-boites-mewtwo-prix-invitations/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Les mini-boîtes Pokémon Noctali, Mewtwo et Pikachu côte à côte dans le coffret Soirée" decoding="async" fetchpriority="high"   /></picture></p>La mini-boîte Pokémon Mewtwo coûte 12,72 € de plus que Mew et Noctali réunies sur Amazon.fr. Ce mardi 29 décembre [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/pokemon-mini-boites-noctali-mewtwo-pikachu-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Quel étendoir à linge choisir ? Comparatif et nos 11 choix</title>
+		<link>https://touteslesbox.fr/etendoir-a-linge/</link>
+					<comments>https://touteslesbox.fr/etendoir-a-linge/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 09:37:52 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<category><![CDATA[Dossiers]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/etendoir-a-linge/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/20261223_1322241-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261223_1322241-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261223_1322241-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261223_1322241-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261223_1322241-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261223_1322241.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/12/20261223_1322241.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Choisir le bon étendoir à linge, c’est d’abord arbitrer entre l’espace disponible au sol, la longueur de vos vêtements et [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/20261223_1322241.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
+	</item>
+		<item>
+		<title>The Voice avec Marine, deux liens pour des places gratuites le 20 janvier et une seule inscription</title>
+		<link>https://touteslesbox.fr/the-voice-marine-places-gratuites-tournage-20-janvier/</link>
+					<comments>https://touteslesbox.fr/the-voice-marine-places-gratuites-tournage-20-janvier/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 08:27:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175023</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Marine en chemisier blanc et grand chapeau dans le fauteuil rouge de The Voice, la main près du bouton" decoding="async"   /></picture></p>Deux liens d’inscription, la même date et la même heure. Pour assister gratuitement aux « Performances » de The Voice [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Culinaries</title>
+		<link>https://touteslesbox.fr/culinaries/</link>
+					<comments>https://touteslesbox.fr/culinaries/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 08:06:11 +0000</pubDate>
+				<category><![CDATA[Alcool]]></category>
+		<category><![CDATA[Bio]]></category>
+		<category><![CDATA[Vin]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/culinaries/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/culinaries-logo.webp 800w, https://media.touteslesbox.fr/2026/12/culinaries-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/culinaries-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/culinaries-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/culinaries-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/culinaries-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/culinaries-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/culinaries-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/culinaries-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/culinaries-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/culinaries-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/culinaries-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img data-src="https://media.touteslesbox.fr/2026/12/culinaries-logo.jpg" width="800" height="800"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Logo Culinaries" decoding="async"    /></picture></p>Si vous cherchez une box de vin naturel qui sorte des sentiers battus, Culinaries mérite toute votre attention. Avec sa [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/culinaries-logo.jpg" medium="image" type="image/jpeg" width="800" height="800" />
+	</item>
+		<item>
+		<title>Chez Pierre et Frédérique, on compose son panier de L’amour est dans le pré, du miel au savon</title>
+		<link>https://touteslesbox.fr/pierre-frederique-amour-pre-panier-candidats-mont-de-marsan/</link>
+					<comments>https://touteslesbox.fr/pierre-frederique-amour-pre-panier-candidats-mont-de-marsan/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 06:20:35 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/pierre-frederique-amour-pre-panier-candidats-mont-de-marsan/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Pierre et Frédérique sourient de part et d’autre d’un cabas tressé et d’un chapeau sur un tracteur rouge" decoding="async"    /></picture></p>Après quelques jours d’ouverture avant Noël, Pierre et Frédérique de L’amour est dans le pré accueillent les visiteurs au 1 [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Star Academy, le cornichon géant de Leeloo a un sosie vendu comme un concombre à 76,99 €</title>
 		<link>https://touteslesbox.fr/star-academy-leeloo-cornichon-deguisement/</link>
 					<comments>https://touteslesbox.fr/star-academy-leeloo-cornichon-deguisement/#respond</comments>
@@ -30,7 +118,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175010</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Leeloo porte le costume de cornichon offert par Félix dans le salon rose du château de la Star Academy" decoding="async" fetchpriority="high"   /></picture></p>Pour le Secret Santa de la Star Academy, Félix a offert à Leeloo une peluche cornichon et un déguisement géant [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Leeloo porte le costume de cornichon offert par Félix dans le salon rose du château de la Star Academy" decoding="async"    /></picture></p>Pour le Secret Santa de la Star Academy, Félix a offert à Leeloo une peluche cornichon et un déguisement géant [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -47,7 +135,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/marc-lavoine-carte-postale-vinyle-yasmine/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Marc Lavoine à lunettes noires et carte postale vinyle de son duo avec Yasmine posée sur une platine" decoding="async"   /></picture></p>Marc Lavoine et sa fille Yasmine ont enregistré « Dis moi que l’amour ». Leurs deux voix tiennent sur une [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Marc Lavoine à lunettes noires et carte postale vinyle de son duo avec Yasmine posée sur une platine" decoding="async"    /></picture></p>Marc Lavoine et sa fille Yasmine ont enregistré « Dis moi que l’amour ». Leurs deux voix tiennent sur une [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -64,7 +152,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174984</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Philippe Conticini souriant à côté de sa galette Prestige dorée et rayée en spirale" decoding="async"   /></picture></p>Philippe Conticini conseille de passer sa galette des Rois Prestige à 79 € au four pendant 80 secondes à 140 [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Philippe Conticini souriant à côté de sa galette Prestige dorée et rayée en spirale" decoding="async"    /></picture></p>Philippe Conticini conseille de passer sa galette des Rois Prestige à 79 € au four pendant 80 secondes à 140 [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -623,90 +711,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/aspifcv5_karcher_4344.jpg" medium="image" type="image/jpeg" width="1800" height="1200" />
-	</item>
-		<item>
-		<title>Hatch Restore 3 : mon avis sur le réveil lumineux connecté et simulateur d’aube</title>
-		<link>https://touteslesbox.fr/hatch-restore-avis/</link>
-					<comments>https://touteslesbox.fr/hatch-restore-avis/#respond</comments>
-		
-		<dc:creator><![CDATA[Sarah Bouchaïb]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 11:23:24 +0000</pubDate>
-				<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174691</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-1536x1152.webp 1536w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.webp 1800w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.jpeg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Mon avis sur le Hatch Restore 3 : un réveil lumineux connecté qui tient ses promesses, du coucher au lever, [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/hatch-restore-3-1.jpeg" medium="image" type="image/jpeg" width="1800" height="1350" />
-	</item>
-		<item>
-		<title>Étendoir à linge Brabantia : mon avis sur le séchoir tour HangOn</title>
-		<link>https://touteslesbox.fr/etendoir-brabantia-avis/</link>
-					<comments>https://touteslesbox.fr/etendoir-brabantia-avis/#respond</comments>
-		
-		<dc:creator><![CDATA[Priscillia Goreau]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 11:21:27 +0000</pubDate>
-				<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174675</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/20261223_1328301.webp 746w, https://media.touteslesbox.fr/2026/12/20261223_1328301-225x300.webp 225w" sizes="(max-width: 746px) 100vw, 746px"><img data-src="https://media.touteslesbox.fr/2026/12/20261223_1328301.jpg" width="746" height="994"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Mon avis sur l’étendoir à linge Brabantia HangOn en version tour : il tient peu de place au sol, se [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/20261223_1328301.jpg" medium="image" type="image/jpeg" width="746" height="994" />
-	</item>
-		<item>
-		<title>Renault vend la voiture d’Emmanuel Macron en miniature à 30 €, avec son drapeau tricolore</title>
-		<link>https://touteslesbox.fr/renault-rafale-presidentiel-emmanuel-macron-miniature/</link>
-					<comments>https://touteslesbox.fr/renault-rafale-presidentiel-emmanuel-macron-miniature/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 08:23:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174751</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Portrait officiel d’Emmanuel Macron et miniature bleue du Renault Rafale présidentiel avec son fanion" decoding="async"    /></picture></p>Le petit drapeau est bien là, planté à l’avant du capot. Sur sa boutique française The Originals, Renault vend 30 [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/rafale-elysee-miniature-portrait-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Le Comptoir aux Épices</title>
-		<link>https://touteslesbox.fr/le-comptoir-aux-epices/</link>
-					<comments>https://touteslesbox.fr/le-comptoir-aux-epices/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 08:05:35 +0000</pubDate>
-				<category><![CDATA[Epicerie Fine]]></category>
-		<category><![CDATA[Food]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/le-comptoir-aux-epices/</guid>
-
-					<description><![CDATA[<p><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices.png" class="attachment-large size-large wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices.png 800w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-300x300.png 300w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-768x768.png 768w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-70x70.png 70w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-140x140.png 140w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-90x90.png 90w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-180x180.png 180w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-130x130.png 130w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-260x260.png 260w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-185x185.png 185w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-120x120.png 120w, https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices-240x240.png 240w" sizes="auto, (max-width: 800px) 100vw, 800px" /></p>Vous avez envie de renouveler votre cuisine du quotidien sans accumuler des flacons oubliés au fond du placard ? Le [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/logo-le-comptoir-aux-epices.png" medium="image" type="image/png" width="800" height="800" />
-	</item>
-		<item>
-		<title>Johan du Meilleur Pâtissier ouvre sa cuisine pour 49 € et chacun repart avec sa galette</title>
-		<link>https://touteslesbox.fr/johan-meilleur-patissier-galette-rois-atelier-toulouse/</link>
-					<comments>https://touteslesbox.fr/johan-meilleur-patissier-galette-rois-atelier-toulouse/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 06:21:10 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/johan-meilleur-patissier-galette-rois-atelier-toulouse/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Johan en tablier sous la tente du Meilleur Pâtissier sur M6 en 2015" decoding="async"    /></picture></p>Johan Boyé, candidat de la saison 4 du Meilleur Pâtissier sur M6 en 2015, donne rendez-vous dans sa propre cuisine, [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/johan-meilleur-patissier-cuisine-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
