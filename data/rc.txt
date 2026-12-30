@@ -8,6 +8,48 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
+		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
+		<guid isPermaLink="false">rc-event-12459</guid>
+		<pubDate>Wed, 30 Dec 2026 22:20:09 +0000</pubDate>
+		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-mini-tin-ectoplasma-et-ptitard-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez Sinya TCG à 81,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me04-chaos-ascendant/</link>
+		<guid isPermaLink="false">rc-event-12457</guid>
+		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez Sinya TCG à 81,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/etb-pokemon-chaos-ascendant-me04-fr</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais SV11W White Flare chez Sinya TCG à 129,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/sv11w-white-flare/</link>
+		<guid isPermaLink="false">rc-event-12456</guid>
+		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais SV11W White Flare chez Sinya TCG à 129,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-pokemon-display-white-flare-sv11w</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Sinya TCG à 75,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m6-storm-emeralda/</link>
+		<guid isPermaLink="false">rc-event-12454</guid>
+		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Sinya TCG à 75,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-presentoir-pokemon-storm-emerald-m6</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais SV11B Black Bolt chez Sinya TCG à 129,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/sv11b-black-bolt/</link>
+		<guid isPermaLink="false">rc-event-12450</guid>
+		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais SV11B Black Bolt chez Sinya TCG à 129,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-pokemon-display-black-bolt-sv11b</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M6a 30th Celebration chez Sinya TCG à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m6a-30th-celebration/</link>
+		<guid isPermaLink="false">rc-event-12449</guid>
+		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M6a 30th Celebration chez Sinya TCG à 149,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-display-pokemon-30th-celebration-m6a</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Display Pokémon japonais SV9 Battle Partners chez Cardgameworld à 89,95 €</title>
 		<link>https://restock-collector.com/pokemon/display/sv9-battle-partners/</link>
 		<guid isPermaLink="false">rc-event-12413</guid>
@@ -314,48 +356,6 @@
 		<guid isPermaLink="false">rc-event-12094</guid>
 		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
 		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Sneyzen Corp à 84,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/etb-me06?variant=60130623979845</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Sneyzen Corp à 59,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mew/</link>
-		<guid isPermaLink="false">rc-event-12093</guid>
-		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
-		<description>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Sneyzen Corp à 59,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/coffret-figurine-mew-30-ans-pokemon?variant=60263813873989</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez Sneyzen Corp à 69,99 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
-		<guid isPermaLink="false">rc-event-12092</guid>
-		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez Sneyzen Corp à 69,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/bundle-30-ans-pokemon-6-boosters</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Flammes Fantasmagoriques chez Sneyzen Corp à 59,99 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-12091</guid>
-		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Flammes Fantasmagoriques chez Sneyzen Corp à 59,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/bundle-6-boosters-me02-flammes-fantasmagoriques</description>
-	</item>
-		<item>
-		<title>Restock : Lot de 6 boosters (bundle) Flamme Blanche chez Sneyzen Corp à 69,99 €</title>
-		<link>https://restock-collector.com/pokemon/bundle/ev10-5-flamme-blanche/</link>
-		<guid isPermaLink="false">rc-event-12090</guid>
-		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
-		<description>Restock : Lot de 6 boosters (bundle) Flamme Blanche chez Sneyzen Corp à 69,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/bundle-pokemon-ev10-5-flamme-blanche-6-boosters</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection Poster Évolutions Prismatiques chez Sneyzen Corp à 34,99 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/ev08-5-collection-poster/</link>
-		<guid isPermaLink="false">rc-event-12088</guid>
-		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
-		<description>Restock : Coffret Collection Poster Évolutions Prismatiques chez Sneyzen Corp à 34,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/coffret-poster-pokemon-ev8-5-evolutions-prismatiques</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Sneyzen Corp à 109,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-12087</guid>
-		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Sneyzen Corp à 109,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/etb-me01-mega-evolution-lucario?variant=56028793962821</description>
 	</item>
 	</channel>
 </rss>
