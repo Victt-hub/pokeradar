@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais SV9 Battle Partners chez Cardgameworld à 89,95 €</title>
+		<link>https://restock-collector.com/pokemon/display/sv9-battle-partners/</link>
+		<guid isPermaLink="false">rc-event-12413</guid>
+		<pubDate>Wed, 30 Dec 2026 15:07:15 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais SV9 Battle Partners chez Cardgameworld à 89,95 €. Lien direct vers la boutique : https://cardgameworld.be/fr/accueil/1143-pokemon-battle-partners-booster-box-jap-4521329427010.html</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Display Pokémon japonais SV3a Raging Surf chez Cardgameworld à 89,95 €</title>
 		<link>https://restock-collector.com/pokemon/display/sv3a-raging-surf/</link>
 		<guid isPermaLink="false">rc-event-12408</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-12087</guid>
 		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
 		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Sneyzen Corp à 109,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/etb-me01-mega-evolution-lucario?variant=56028793962821</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Sneyzen Corp à 104,99 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-12086</guid>
-		<pubDate>Tue, 29 Dec 2026 20:00:13 +0000</pubDate>
-		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution (Gardevoir ou Lucario) chez Sneyzen Corp à 104,99 €. Lien direct vers la boutique : https://sneyzencorp.com/products/etb-me01-mega-evolution-gardevoir?variant=56028791636293</description>
 	</item>
 	</channel>
 </rss>
