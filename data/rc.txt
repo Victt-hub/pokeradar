@@ -8,6 +8,20 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Deck des Championnats du Monde 2025 Yuya Okita chez Fairplay à 25,99 €</title>
+		<link>https://restock-collector.com/pokemon/deck/championnats-du-monde-2025-yuya-okita/</link>
+		<guid isPermaLink="false">rc-event-12154</guid>
+		<pubDate>Wed, 30 Dec 2026 10:14:14 +0000</pubDate>
+		<description>Restock : Deck des Championnats du Monde 2025 Yuya Okita chez Fairplay à 25,99 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/14449-pokemon-deck-championnat-du-monde-2025-yuya-okita-ire-196214135390.html</description>
+	</item>
+		<item>
+		<title>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me02-flammes-fantasmagoriques/</link>
+		<guid isPermaLink="false">rc-event-12141</guid>
+		<pubDate>Wed, 30 Dec 2026 09:19:05 +0000</pubDate>
+		<description>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €. Lien direct vers la boutique : https://ludiheaven.com/789-booster-pokemon-mega-evolution-flammes-fantasmagoriques-fr.html</description>
+	</item>
+		<item>
 		<title>Restock : Deck Combat de Ligue Méga-Lucario-ex chez Les Trois Commandements à 38,00 €</title>
 		<link>https://restock-collector.com/pokemon/deck/combat-de-ligue-mega-lucario-ex/</link>
 		<guid isPermaLink="false">rc-event-12106</guid>
@@ -342,20 +356,6 @@
 		<guid isPermaLink="false">rc-event-12009</guid>
 		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
 		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Aventures Ensemble chez Mega World TCG à 7,50 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev09-aventures-ensemble-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Rivalités Destinées chez Mega World TCG à 9,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/ev10-rivalites-destinees/</link>
-		<guid isPermaLink="false">rc-event-12008</guid>
-		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
-		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Rivalités Destinées chez Mega World TCG à 9,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev10-rivalites-destinees-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Booster sous blister Méga-Évolution chez Mega World TCG à 7,90 €</title>
-		<link>https://restock-collector.com/pokemon/blister/me01-mega-evolution/</link>
-		<guid isPermaLink="false">rc-event-12007</guid>
-		<pubDate>Mon, 28 Dec 2026 22:30:05 +0000</pubDate>
-		<description>Nouvelle fiche : Booster sous blister Méga-Évolution chez Mega World TCG à 7,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/me01-mega-evolution-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
 	</item>
 	</channel>
 </rss>
