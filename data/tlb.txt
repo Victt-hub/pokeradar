@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Tue, 29 Dec 2026 18:21:50 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 21:54:31 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,39 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Idées cadeaux soin pour lui et pour elle : 5 coffrets KŌYA PARIS selon son profil</title>
+		<link>https://touteslesbox.fr/idees-cadeaux-soin-coffrets-koya-paris/</link>
+					<comments>https://touteslesbox.fr/idees-cadeaux-soin-coffrets-koya-paris/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 21:44:34 +0000</pubDate>
+				<guid isPermaLink="false">https://touteslesbox.fr/idees-cadeaux-soin-coffrets-koya-paris/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-1024x573.webp 1024w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-300x168.webp 300w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-768x430.webp 768w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-330x185.webp 330w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-214x120.webp 214w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-429x240.webp 429w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-90x50.webp 90w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux.webp 1400w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="573" src="https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Flacon de sérum activateur de barbe KŌYA PARIS tenu en main dans une salle de bain" decoding="async" fetchpriority="high"   /></picture></p>Un coffret de soins fait un cadeau agréable quand il correspond aux habitudes de la personne qui le reçoit. Encore [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/koya-paris-coffrets-soin-barbe-cheveux.jpg" medium="image" type="image/jpeg" width="1400" height="784" />
+	</item>
+		<item>
+		<title>La Monnaie de Paris vend les 12 signes du zodiaque à 114 €, contre 132 € pour un seul en or</title>
+		<link>https://touteslesbox.fr/monnaie-paris-signes-zodiaque-coffret-piece-or/</link>
+					<comments>https://touteslesbox.fr/monnaie-paris-signes-zodiaque-coffret-piece-or/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 20:24:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175074</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Gros plan sur la pièce en or du Capricorne avec sa queue de poisson, sur un fond étoilé" decoding="async"   /></picture></p>À la Monnaie de Paris, une seule pièce du Capricorne en or coûte 132 €. Pour 18 € de moins, [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/monnaie-paris-capricorne-etoiles-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Audrey de L’amour est dans le pré avait peur des poules, elle vend du savon aux œufs à 6,50 €</title>
 		<link>https://touteslesbox.fr/audrey-amour-pre-savon-oeufs-beaucaire/</link>
 					<comments>https://touteslesbox.fr/audrey-amour-pre-savon-oeufs-beaucaire/#respond</comments>
@@ -30,7 +63,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/audrey-amour-pre-savon-oeufs-beaucaire/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Audrey Cimino, candidate de L’amour est dans le pré 2027, tient une poule rousse à Beaucaire" decoding="async" fetchpriority="high"   /></picture></p>Audrey Cimino avait une peur panique des poules. À 47 ans, cette nouvelle candidate de L’amour est dans le pré [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/audrey-beaucaire-poule-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Audrey Cimino, candidate de L’amour est dans le pré 2027, tient une poule rousse à Beaucaire" decoding="async"   /></picture></p>Audrey Cimino avait une peur panique des poules. À 47 ans, cette nouvelle candidate de L’amour est dans le pré [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -47,7 +80,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175060</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="La fève en forme d’ours doré devant la boîte de galette et le sculpteur Richard Orlinski" decoding="async"   /></picture></p>Chez Intermarché, si votre part de galette renferme un ours doré, retournez-le avant de le ranger avec vos fèves. Les [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/richard-orlinski-feve-ours-dore-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="La fève en forme d’ours doré devant la boîte de galette et le sculpteur Richard Orlinski" decoding="async"    /></picture></p>Chez Intermarché, si votre part de galette renferme un ours doré, retournez-le avant de le ranger avec vos fèves. Les [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -64,7 +97,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/clemence-castel-koh-lanta-muret-rencontre-gratuite/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Philippe Gougler devant des wagons et Clémence Castel, les invités de Brive et de Muret" decoding="async"   /></picture></p>Le samedi 16 janvier 2027, Clémence Castel, double gagnante de Koh-Lanta, viendra à Muret, près de Toulouse, avec ses cartes [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/clemence-castel-philippe-gougler-rails-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Philippe Gougler devant des wagons et Clémence Castel, les invités de Brive et de Muret" decoding="async"    /></picture></p>Le samedi 16 janvier 2027, Clémence Castel, double gagnante de Koh-Lanta, viendra à Muret, près de Toulouse, avec ses cartes [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -676,40 +709,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/zoe-star-academy-sourire-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Les Enfoirés affichaient complet, on a repéré cinq places à 109,25 € pour les concerts filmés</title>
-		<link>https://touteslesbox.fr/les-enfoires-2027-cinq-places-revente-concerts-filmes-strasbourg/</link>
-					<comments>https://touteslesbox.fr/les-enfoires-2027-cinq-places-revente-concerts-filmes-strasbourg/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 18:21:06 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/les-enfoires-2027-cinq-places-revente-concerts-filmes-strasbourg/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="La troupe des Enfoirés réunie sous le portrait de Coluche au final du spectacle de 2026" decoding="async"    /></picture></p>Les Enfoirés avaient annoncé dès le 14 octobre que leurs sept concerts à Strasbourg affichaient complet. Pourtant, ce 25 décembre [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/les-enfoires-coluche-zenith-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Claire Heitzler a fait appel à une parfumeuse pour sa galette des rois à 49 € les six parts</title>
-		<link>https://touteslesbox.fr/claire-heitzler-galette-rois-ambre-parfumeuse/</link>
-					<comments>https://touteslesbox.fr/claire-heitzler-galette-rois-ambre-parfumeuse/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 16:29:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174786</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Claire Heitzler souriante à côté de sa galette Ambre dorée ornée d’un arbre blanc" decoding="async"    /></picture></p>Pour sa galette des rois, Claire Heitzler a demandé à Julie Rochon, parfumeuse spécialisée dans la cuisine, de traduire ses [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/claire-heitzler-ambre-portrait-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
