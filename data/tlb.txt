@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Wed, 30 Dec 2026 14:22:54 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 18:24:34 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,40 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Chez Éric Larchevêque (M6), un séjour de 20 heures coûte 2 € de plus qu’une heure en visio</title>
+		<link>https://touteslesbox.fr/eric-larcheveque-m6-sejour-sologne-visio-prix/</link>
+					<comments>https://touteslesbox.fr/eric-larcheveque-m6-sejour-sologne-visio-prix/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 18:24:34 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/eric-larcheveque-m6-sejour-sologne-visio-prix/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Éric Larchevêque dans son fauteuil sur M6 et la table dressée dans son domaine de Sologne" decoding="async" fetchpriority="high"   /></picture></p>Une heure de visioconférence privée avec Éric Larchevêque revient à 1 788 € TTC. Pour 1 790 € TTC, le [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Chez Stéphane Rotenberg, le menu à 29,99 € bat la carte dans 155 cas sur 180 avec une pizza</title>
+		<link>https://touteslesbox.fr/stephane-rotenberg-casa-roccoco-menu-pizzas-carte/</link>
+					<comments>https://touteslesbox.fr/stephane-rotenberg-casa-roccoco-menu-pizzas-carte/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 16:22:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175181</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Stéphane Rotenberg en chemise bleue et une pizza aux champignons de Casa Roccocó" decoding="async"   /></picture></p>Une bruschetta à la tomate, une Regina et un tiramisu. Chez Casa Roccocó, ces trois plats coûtent 34,90 € à [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Aux Flots Bleus du film Camping, une semaine de juillet coûte 140 € de moins à vélo qu’en voiture</title>
 		<link>https://touteslesbox.fr/camping-franck-dubosc-flots-bleus-tente-velo-voiture/</link>
 					<comments>https://touteslesbox.fr/camping-franck-dubosc-flots-bleus-tente-velo-voiture/#respond</comments>
@@ -30,7 +64,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/camping-franck-dubosc-flots-bleus-tente-velo-voiture/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Franck Dubosc appuyé sur la voiture bleue de Patrick Chirac, un poisson gonflable sur le toit" decoding="async" fetchpriority="high"   /></picture></p>Du 10 au 17 juillet 2027, deux adultes qui rejoignent les Flots Bleus à pied ou à vélo paient 239,70 [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Franck Dubosc appuyé sur la voiture bleue de Patrick Chirac, un poisson gonflable sur le toit" decoding="async"   /></picture></p>Du 10 au 17 juillet 2027, deux adultes qui rejoignent les Flots Bleus à pied ou à vélo paient 239,70 [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -48,7 +82,7 @@
 		<category><![CDATA[Dossiers]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/masque-cheveux/</guid>
 
-					<description><![CDATA[<p><img width="1024" height="683" src="https://media.touteslesbox.fr/2024/01/hairlust_2077-1024x683.jpg" class="attachment-large size-large wp-post-image" alt="" decoding="async" srcset="https://media.touteslesbox.fr/2024/01/hairlust_2077-1024x683.jpg 1024w, https://media.touteslesbox.fr/2024/01/hairlust_2077-300x200.jpg 300w, https://media.touteslesbox.fr/2024/01/hairlust_2077-768x512.jpg 768w, https://media.touteslesbox.fr/2024/01/hairlust_2077-1536x1024.jpg 1536w, https://media.touteslesbox.fr/2024/01/hairlust_2077-2048x1365.jpg 2048w, https://media.touteslesbox.fr/2024/01/hairlust_2077-70x48.jpg 70w, https://media.touteslesbox.fr/2024/01/hairlust_2077-600x400.jpg 600w, https://media.touteslesbox.fr/2024/01/hairlust_2077-278x185.jpg 278w, https://media.touteslesbox.fr/2024/01/hairlust_2077-555x370.jpg 555w, https://media.touteslesbox.fr/2024/01/hairlust_2077-180x120.jpg 180w, https://media.touteslesbox.fr/2024/01/hairlust_2077-360x240.jpg 360w, https://media.touteslesbox.fr/2024/01/hairlust_2077-90x60.jpg 90w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>Un bon masque pour cheveux ne se choisit ni à son parfum ni à la taille de son pot. Entre [&#8230;]]]></description>
+					<description><![CDATA[<p><img width="1024" height="683" src="https://media.touteslesbox.fr/2024/01/hairlust_2077-1024x683.jpg" class="attachment-large size-large wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://media.touteslesbox.fr/2024/01/hairlust_2077-1024x683.jpg 1024w, https://media.touteslesbox.fr/2024/01/hairlust_2077-300x200.jpg 300w, https://media.touteslesbox.fr/2024/01/hairlust_2077-768x512.jpg 768w, https://media.touteslesbox.fr/2024/01/hairlust_2077-1536x1024.jpg 1536w, https://media.touteslesbox.fr/2024/01/hairlust_2077-2048x1365.jpg 2048w, https://media.touteslesbox.fr/2024/01/hairlust_2077-70x48.jpg 70w, https://media.touteslesbox.fr/2024/01/hairlust_2077-600x400.jpg 600w, https://media.touteslesbox.fr/2024/01/hairlust_2077-278x185.jpg 278w, https://media.touteslesbox.fr/2024/01/hairlust_2077-555x370.jpg 555w, https://media.touteslesbox.fr/2024/01/hairlust_2077-180x120.jpg 180w, https://media.touteslesbox.fr/2024/01/hairlust_2077-360x240.jpg 360w, https://media.touteslesbox.fr/2024/01/hairlust_2077-90x60.jpg 90w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></p>Un bon masque pour cheveux ne se choisit ni à son parfum ni à la taille de son pot. Entre [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -65,7 +99,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/laduree-galette-pommes-speculoos-feves-sac-vert-paris/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Galette Signature de Ladurée au décor en soleil, vue du dessus avec sa couronne dorée" decoding="async"   /></picture></p>Le sac vert de Ladurée tiendra dans une part de galette. Pour l’Épiphanie 2027, la céramiste Angela Ly en a [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Galette Signature de Ladurée au décor en soleil, vue du dessus avec sa couronne dorée" decoding="async"    /></picture></p>Le sac vert de Ladurée tiendra dans une part de galette. Pour l’Épiphanie 2027, la céramiste Angela Ly en a [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -675,40 +709,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Des éleveurs veulent un Noël 2027 sans le Loup d’Intermarché, sa peluche à 19,90 € est épuisée</title>
-		<link>https://touteslesbox.fr/intermarche-loup-eleveurs-noel-2027-peluche/</link>
-					<comments>https://touteslesbox.fr/intermarche-loup-eleveurs-noel-2027-peluche/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 11:19:30 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/intermarche-loup-eleveurs-noel-2027-peluche/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Le Loup aux yeux jaunes tient le Louveteau qui montre les crocs dans la forêt enneigée du Mal-Aimé 2" decoding="async"    /></picture></p>Le 17 décembre 2026, des éleveurs d’Auvergne-Rhône-Alpes ont adressé une lettre ouverte à Intermarché pour demander un Noël 2027 sans [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/intermarche-mal-aime-loup-louveteau-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Spray mélatonine : mon avis sur le spray Nutrimea à la mélisse</title>
-		<link>https://touteslesbox.fr/spray-melatonine-avis/</link>
-					<comments>https://touteslesbox.fr/spray-melatonine-avis/#respond</comments>
-		
-		<dc:creator><![CDATA[Cindy Steenkeste]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 11:06:05 +0000</pubDate>
-				<category><![CDATA[Test de Box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174829</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/img_1412-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/img_1412-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/img_1412-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/img_1412-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/img_1412-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/img_1412.webp 1500w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/img_1412.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Mon avis sur le spray mélatonine et mélisse de Nutrimea : deux actifs faciles à comprendre, un geste rapide et [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/img_1412.jpg" medium="image" type="image/jpeg" width="1500" height="1125" />
 	</item>
 	</channel>
 </rss>
