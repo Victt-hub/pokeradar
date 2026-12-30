@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Wed, 30 Dec 2026 08:19:00 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 14:22:54 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,58 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Aux Flots Bleus du film Camping, une semaine de juillet coûte 140 € de moins à vélo qu’en voiture</title>
+		<link>https://touteslesbox.fr/camping-franck-dubosc-flots-bleus-tente-velo-voiture/</link>
+					<comments>https://touteslesbox.fr/camping-franck-dubosc-flots-bleus-tente-velo-voiture/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 14:22:54 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/camping-franck-dubosc-flots-bleus-tente-velo-voiture/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Franck Dubosc appuyé sur la voiture bleue de Patrick Chirac, un poisson gonflable sur le toit" decoding="async" fetchpriority="high"   /></picture></p>Du 10 au 17 juillet 2027, deux adultes qui rejoignent les Flots Bleus à pied ou à vélo paient 239,70 [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Quel masque cheveux choisir ? Comparatif et nos 11 choix</title>
+		<link>https://touteslesbox.fr/masque-cheveux/</link>
+					<comments>https://touteslesbox.fr/masque-cheveux/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 11:13:34 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<category><![CDATA[Dossiers]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/masque-cheveux/</guid>
+
+					<description><![CDATA[<p><img width="1024" height="683" src="https://media.touteslesbox.fr/2024/01/hairlust_2077-1024x683.jpg" class="attachment-large size-large wp-post-image" alt="" decoding="async" srcset="https://media.touteslesbox.fr/2024/01/hairlust_2077-1024x683.jpg 1024w, https://media.touteslesbox.fr/2024/01/hairlust_2077-300x200.jpg 300w, https://media.touteslesbox.fr/2024/01/hairlust_2077-768x512.jpg 768w, https://media.touteslesbox.fr/2024/01/hairlust_2077-1536x1024.jpg 1536w, https://media.touteslesbox.fr/2024/01/hairlust_2077-2048x1365.jpg 2048w, https://media.touteslesbox.fr/2024/01/hairlust_2077-70x48.jpg 70w, https://media.touteslesbox.fr/2024/01/hairlust_2077-600x400.jpg 600w, https://media.touteslesbox.fr/2024/01/hairlust_2077-278x185.jpg 278w, https://media.touteslesbox.fr/2024/01/hairlust_2077-555x370.jpg 555w, https://media.touteslesbox.fr/2024/01/hairlust_2077-180x120.jpg 180w, https://media.touteslesbox.fr/2024/01/hairlust_2077-360x240.jpg 360w, https://media.touteslesbox.fr/2024/01/hairlust_2077-90x60.jpg 90w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>Un bon masque pour cheveux ne se choisit ni à son parfum ni à la taille de son pot. Entre [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2024/01/hairlust_2077-scaled.jpg" medium="image" type="image/jpeg" width="2560" height="1707" />
+	</item>
+		<item>
+		<title>Ladurée transforme son sac vert en fève pour dix galettes des rois à 45 € à Paris</title>
+		<link>https://touteslesbox.fr/laduree-galette-pommes-speculoos-feves-sac-vert-paris/</link>
+					<comments>https://touteslesbox.fr/laduree-galette-pommes-speculoos-feves-sac-vert-paris/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 11:13:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/laduree-galette-pommes-speculoos-feves-sac-vert-paris/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Galette Signature de Ladurée au décor en soleil, vue du dessus avec sa couronne dorée" decoding="async"   /></picture></p>Le sac vert de Ladurée tiendra dans une part de galette. Pour l’Épiphanie 2027, la céramiste Angela Ly en a [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/laduree-galette-signature-couronne-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Bienvenue chez les Ch’tis, un appartement à 179 € dans l’ancien logement du carillonneur de Bergues</title>
 		<link>https://touteslesbox.fr/bienvenue-chez-les-chtis-appartement-beffroi-bergues/</link>
 					<comments>https://touteslesbox.fr/bienvenue-chez-les-chtis-appartement-beffroi-bergues/#respond</comments>
@@ -30,7 +82,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175143</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Dany Boon en tenue de facteur et Kad Merad rient à vélo dans Bienvenue chez les Ch’tis" decoding="async" fetchpriority="high"   /></picture></p>À Bergues, on peut dormir à l’adresse de l’ancien carillonneur. Son logement, dans le bâtiment accolé au beffroi, a été [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/dany-boon-kad-merad-velo-bergues-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Dany Boon en tenue de facteur et Kad Merad rient à vélo dans Bienvenue chez les Ch’tis" decoding="async"    /></picture></p>À Bergues, on peut dormir à l’adresse de l’ancien carillonneur. Son logement, dans le bâtiment accolé au beffroi, a été [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -48,7 +100,7 @@
 		<category><![CDATA[Livres]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/la-librairie-mystere/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo.webp 800w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img width="800" height="800" src="https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo.png" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Vous aimez vous laisser surprendre par un roman sans voir sa couverture ni lire son résumé à l&#8217;avance ? La [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo.webp 800w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img data-src="https://media.touteslesbox.fr/2026/12/la-librairie-mystere-logo.png" width="800" height="800"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Vous aimez vous laisser surprendre par un roman sans voir sa couverture ni lire son résumé à l&#8217;avance ? La [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -65,7 +117,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175128</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Sephora Box Nouvel An 2027 : les 7 mini produits offerts avec le code NEWYEARBOX dès 119 euros sur l’application Sephora" decoding="async"   /></picture></p>La Sephora Box Nouvel An 2027 est disponible dès 119 € TTC d’achats sur l’application mobile Sephora France avec le [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/h1-sephora-box-nouvel-an-newyearbox-photo.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Sephora Box Nouvel An 2027 : les 7 mini produits offerts avec le code NEWYEARBOX dès 119 euros sur l’application Sephora" decoding="async"    /></picture></p>La Sephora Box Nouvel An 2027 est disponible dès 119 € TTC d’achats sur l’application mobile Sephora France avec le [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -657,57 +709,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/img_1412.jpg" medium="image" type="image/jpeg" width="1500" height="1125" />
-	</item>
-		<item>
-		<title>Terroirs du Malt des Éditions Spiritueuses : un tour de France du whisky en quatre miniatures</title>
-		<link>https://touteslesbox.fr/terroirs-du-malt-des-editions-spiritueuses-un-tour-de-france-du-whisky-en-quatre-miniatures/</link>
-					<comments>https://touteslesbox.fr/terroirs-du-malt-des-editions-spiritueuses-un-tour-de-france-du-whisky-en-quatre-miniatures/#respond</comments>
-		
-		<dc:creator><![CDATA[Cindy Steenkeste]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 10:51:57 +0000</pubDate>
-				<category><![CDATA[Test de Box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174850</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/img_1253-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/img_1253-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/img_1253-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/img_1253-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/img_1253-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/img_1253.webp 1500w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/img_1253.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>De loin, on dirait un beau livre ancien, avec sa couverture bleu nuit et ses lettres dorées. Sauf que quand [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/img_1253.jpg" medium="image" type="image/jpeg" width="1500" height="1125" />
-	</item>
-		<item>
-		<title>La Gourmet Box, édition Le Lot : le Quercy s’invite à table</title>
-		<link>https://touteslesbox.fr/la-gourmet-box-edition-le-lot-le-quercy-sinvite-a-table/</link>
-					<comments>https://touteslesbox.fr/la-gourmet-box-edition-le-lot-le-quercy-sinvite-a-table/#respond</comments>
-		
-		<dc:creator><![CDATA[Cindy Steenkeste]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 10:44:45 +0000</pubDate>
-				<category><![CDATA[Test de Box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174830</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/img_1371-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/img_1371-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/img_1371-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/img_1371-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/img_1371-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/img_1371.webp 1500w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/img_1371.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Certains rapportent des magnets de leurs vacances, La Gourmet Box, elle, rapporte de quoi manger. Cette fois, le coffret nous [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/img_1371.jpg" medium="image" type="image/jpeg" width="1500" height="1125" />
-	</item>
-		<item>
-		<title>Test de la box Lilibellule pour des bijoux qui font plaisir</title>
-		<link>https://touteslesbox.fr/test-de-la-box-lilibellule-pour-des-bijoux-qui-font-plaisir/</link>
-					<comments>https://touteslesbox.fr/test-de-la-box-lilibellule-pour-des-bijoux-qui-font-plaisir/#respond</comments>
-		
-		<dc:creator><![CDATA[Cindy Steenkeste]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 10:37:35 +0000</pubDate>
-				<category><![CDATA[Test de Box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=test&#038;p=174820</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/img_1420-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/img_1420-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/img_1420-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/img_1420-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/img_1420-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/img_1420.webp 1500w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/img_1420.jpg" width="1024" height="768"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="" decoding="async"    /></picture></p>Il y a des colis qu’on ouvre en deux secondes, et d’autres qu’on a envie de déballer tout doucement. Celui [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/img_1420.jpg" medium="image" type="image/jpeg" width="1500" height="1125" />
 	</item>
 	</channel>
 </rss>
