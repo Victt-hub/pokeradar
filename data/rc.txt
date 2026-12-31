@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Booster Évolutions à Paldea chez Troll2jeux à 6,50 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-12508</guid>
+		<pubDate>Thu, 31 Dec 2026 16:45:14 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Évolutions à Paldea chez Troll2jeux à 6,50 €. Lien direct vers la boutique : https://troll2jeux.com/pokemon/10055235-pokemon-evolutions-a-paldea-ev02-booster-820650556579.html</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez GoRetroGaming à 80,00 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12506</guid>
+		<pubDate>Thu, 31 Dec 2026 16:00:17 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez GoRetroGaming à 80,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/etb-me06-regne-delta-pokemon/</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez Akilon à 39,99 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12505</guid>
+		<pubDate>Thu, 31 Dec 2026 15:32:31 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Méga-Évolution : Règne Delta chez Akilon à 39,99 €. Lien direct vers la boutique : https://akilon.eu/produit/bundle-pokemon-regne-delta-me06-6-boosters/</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez GoRetroGaming à 50,00 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-12500</guid>
+		<pubDate>Thu, 31 Dec 2026 15:27:20 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) 30e Anniversaire (30 ans) chez GoRetroGaming à 50,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/bundle-30-ans-pokemon/</description>
+	</item>
+		<item>
 		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GoRetroGaming à 230,00 €</title>
 		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
 		<guid isPermaLink="false">rc-event-12498</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-12296</guid>
 		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
 		<description>Nouvelle fiche : Display Pokémon japonais M3 Munikis Zero (Nihil Zero) chez Fnac à 129,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46198401157&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M1L Mega Brave chez Fnac à 169,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/m1l-mega-brave/</link>
-		<guid isPermaLink="false">rc-event-12295</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M1L Mega Brave chez Fnac à 169,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451442&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M1S Mega Symphonia chez Fnac à 159,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/m1s-mega-symphonia/</link>
-		<guid isPermaLink="false">rc-event-12294</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M1S Mega Symphonia chez Fnac à 159,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451443&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV9 Battle Partners chez Fnac à 149,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv9-battle-partners/</link>
-		<guid isPermaLink="false">rc-event-12293</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV9 Battle Partners chez Fnac à 149,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46104415275&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Ludiheaven à 67,50 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-coffret-figurine-mew/</link>
-		<guid isPermaLink="false">rc-event-12292</guid>
-		<pubDate>Wed, 30 Dec 2026 14:28:19 +0000</pubDate>
-		<description>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Ludiheaven à 67,50 €. Lien direct vers la boutique : https://ludiheaven.com/3401-coffret-pokemon-collection-avec-figurine-30e-anniversaire-mew-fr-.html</description>
 	</item>
 	</channel>
 </rss>
