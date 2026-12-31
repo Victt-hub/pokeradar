@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GoRetroGaming à 230,00 €</title>
+		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12498</guid>
+		<pubDate>Thu, 31 Dec 2026 14:56:07 +0000</pubDate>
+		<description>Restock : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez GoRetroGaming à 230,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/display-me06-regne-delta-pokemon/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez MajestiK Games à 149,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-12495</guid>
+		<pubDate>Thu, 31 Dec 2026 12:02:36 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez MajestiK Games à 149,90 €. Lien direct vers la boutique : https://www.majestikgames.com/fr/jeux-de-cartes-a-collectionner/10024715-pokemon-30-ans-coffret-dresseur-d-elite.html</description>
+	</item>
+		<item>
+		<title>Restock : Lot de 6 boosters (bundle) Flamme Blanche chez Les Dés Masqués à 77,50 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev10-5-flamme-blanche/</link>
+		<guid isPermaLink="false">rc-event-12491</guid>
+		<pubDate>Thu, 31 Dec 2026 11:31:20 +0000</pubDate>
+		<description>Restock : Lot de 6 boosters (bundle) Flamme Blanche chez Les Dés Masqués à 77,50 €. Lien direct vers la boutique : https://www.lesdesmaskes.fr/boutique-en-ligne-v2/tous-les-produits/cartes-a-collectionner/pokemon/pokemon-ev-10-5-bundle-6-boosters-flamme-blanche/</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Booster Écarlate et Violet : Évolutions Prismatiques chez Mega World TCG à 14,90 €</title>
 		<link>https://restock-collector.com/pokemon/booster/ev08-5-evolutions-prismatiques/</link>
 		<guid isPermaLink="false">rc-event-12483</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-12292</guid>
 		<pubDate>Wed, 30 Dec 2026 14:28:19 +0000</pubDate>
 		<description>Restock : Coffret Collection avec figurine Mew 30e Anniversaire (30 ans) chez Ludiheaven à 67,50 €. Lien direct vers la boutique : https://ludiheaven.com/3401-coffret-pokemon-collection-avec-figurine-30e-anniversaire-mew-fr-.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M2a MEGA Dream ex chez Cardgameworld à 124,95 €</title>
-		<link>https://restock-collector.com/pokemon/display/m2a-mega-dream-ex/</link>
-		<guid isPermaLink="false">rc-event-12288</guid>
-		<pubDate>Wed, 30 Dec 2026 14:13:17 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M2a MEGA Dream ex chez Cardgameworld à 124,95 €. Lien direct vers la boutique : https://cardgameworld.be/fr/produits/1813-pokemon-tcg-mega-dream-ex-booster-box-japanese-4521329431932.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez SHCards à 79,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/m6-storm-emeralda/</link>
-		<guid isPermaLink="false">rc-event-12279</guid>
-		<pubDate>Wed, 30 Dec 2026 13:50:03 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez SHCards à 79,90 €. Lien direct vers la boutique : https://shcards.com/produit/display-pokemon-storm-emeralda-m6-jp</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez UPC TCG à 134,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/m6-storm-emeralda/</link>
-		<guid isPermaLink="false">rc-event-12277</guid>
-		<pubDate>Wed, 30 Dec 2026 13:44:14 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez UPC TCG à 134,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/display-pokemon-m6-storm-emeralda-30-boosters-japonais/</description>
 	</item>
 	</channel>
 </rss>

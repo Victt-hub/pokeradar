@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Thu, 31 Dec 2026 08:13:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 14:25:24 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Star Academy, Adeline Toniutti propose trois jours de chant en Bretagne à partir de 3 090 €</title>
+		<link>https://touteslesbox.fr/adeline-toniutti-star-academy-stage-chant-bretagne-juillet/</link>
+					<comments>https://touteslesbox.fr/adeline-toniutti-star-academy-stage-chant-bretagne-juillet/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 14:25:24 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/adeline-toniutti-star-academy-stage-chant-bretagne-juillet/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Adeline Toniutti écoute une chanteuse au micro à côté du piano lors d’un cours de chant" decoding="async" fetchpriority="high"   /></picture></p>Pour chanter avec Adeline Toniutti au tarif le plus bas de juillet, il faut réserver son mercredi, son jeudi et [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/adeline-toniutti-eleve-micro-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Ces rollers électriques à marche arrière passent sur M6 le 7 janvier, la paire coûte 399 €</title>
 		<link>https://touteslesbox.fr/m6-rollers-electriques-atmosgear-batterie-marche-arriere/</link>
 					<comments>https://touteslesbox.fr/m6-rollers-electriques-atmosgear-batterie-marche-arriere/#respond</comments>
@@ -30,7 +47,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175209</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Mido Soliman à côté des rollers électriques noirs à platines jaunes d’AtmosGear" decoding="async" fetchpriority="high"   /></picture></p>Mido Soliman a envoyé sa première candidature en 2022. Quatre ans plus tard, il vient d’annoncer son passage dans Qui [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/mido-soliman-rollers-electriques-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Mido Soliman à côté des rollers électriques noirs à platines jaunes d’AtmosGear" decoding="async"   /></picture></p>Mido Soliman a envoyé sa première candidature en 2022. Quatre ans plus tard, il vient d’annoncer son passage dans Qui [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -66,7 +83,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/louis-de-funes-musee-telephone-billet-ter-saint-raphael/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Louis de Funès dans le rôle du commissaire Juve, combiné noir à la main" decoding="async"   /></picture></p>Dans la salle des dessins du musée Louis de Funès, des téléphones noirs sont accrochés au mur. Les visiteurs décrochent [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/louis-de-funes-juve-telephone-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Louis de Funès dans le rôle du commissaire Juve, combiné noir à la main" decoding="async"    /></picture></p>Dans la salle des dessins du musée Louis de Funès, des téléphones noirs sont accrochés au mur. Les visiteurs décrochent [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -693,23 +710,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/soulmade-box-logo.jpg" medium="image" type="image/jpeg" width="800" height="800" />
-	</item>
-		<item>
-		<title>My Little Box : le site mylittlebox.fr est de nouveau en ligne après la cyberattaque du 23 décembre, comment changer son mot de passe</title>
-		<link>https://touteslesbox.fr/my-little-box-cyberattaque-site-hors-ligne-decembre-2026/</link>
-					<comments>https://touteslesbox.fr/my-little-box-cyberattaque-site-hors-ligne-decembre-2026/#respond</comments>
-		
-		<dc:creator><![CDATA[Laurine Martin]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 07:32:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174895</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Coffret My Little Box illustrant la fermeture temporaire du site après une cyberattaque en décembre 2026" decoding="async"    /></picture></p>Bonne nouvelle pour les abonnées : après près d’une semaine d’indisponibilité en erreur HTTP 503 à la suite d’une cyberattaque [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/h1-mylittlebox-site-maintenance-cyberattaque-photo.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
