@@ -8,6 +8,13 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Écarlate et Violet : Étincelles Déferlantes chez CardNexus à 65,00 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-12471</guid>
+		<pubDate>Thu, 31 Dec 2026 04:20:07 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Écarlate et Violet : Étincelles Déferlantes chez CardNexus à 65,00 €. Lien direct vers la boutique : https://af.cardnexus.link/8023833/cn/223739/Bundle%20%C3%89tincelles%20D%C3%A9ferlantes%20%28magasins%20sp%C3%A9cialis%C3%A9s%29</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
 		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
 		<guid isPermaLink="false">rc-event-12468</guid>
@@ -349,13 +356,6 @@
 		<guid isPermaLink="false">rc-event-12154</guid>
 		<pubDate>Wed, 30 Dec 2026 10:14:14 +0000</pubDate>
 		<description>Restock : Deck des Championnats du Monde 2025 Yuya Okita chez Fairplay à 25,99 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/14449-pokemon-deck-championnat-du-monde-2025-yuya-okita-ire-196214135390.html</description>
-	</item>
-		<item>
-		<title>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €</title>
-		<link>https://restock-collector.com/pokemon/booster/me02-flammes-fantasmagoriques/</link>
-		<guid isPermaLink="false">rc-event-12141</guid>
-		<pubDate>Wed, 30 Dec 2026 09:19:05 +0000</pubDate>
-		<description>Restock : Booster Méga-Évolution : Flammes Fantasmagoriques chez Ludiheaven à 8,90 €. Lien direct vers la boutique : https://ludiheaven.com/789-booster-pokemon-mega-evolution-flammes-fantasmagoriques-fr.html</description>
 	</item>
 	</channel>
 </rss>
