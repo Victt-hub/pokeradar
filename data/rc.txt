@@ -8,6 +8,27 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 79,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/necessaire-du-dresseur-2025/</link>
+		<guid isPermaLink="false">rc-event-12513</guid>
+		<pubDate>Thu, 31 Dec 2026 20:50:05 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 79,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-necessaire-du-dresseur-2024-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 44,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/necessaire-du-dresseur-2025/</link>
+		<guid isPermaLink="false">rc-event-12512</guid>
+		<pubDate>Thu, 31 Dec 2026 20:50:05 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 44,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-necessaire-du-dresseur-2023-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Pokemon - Dogrino-EX chez Mega World TCG à 39,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/dogrino-ex/</link>
+		<guid isPermaLink="false">rc-event-12511</guid>
+		<pubDate>Thu, 31 Dec 2026 20:50:05 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Pokemon - Dogrino-EX chez Mega World TCG à 39,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-ex-4-boosters-dogrino-ex-q1-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Booster Évolutions à Paldea chez Troll2jeux à 6,50 €</title>
 		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
 		<guid isPermaLink="false">rc-event-12508</guid>
@@ -335,27 +356,6 @@
 		<guid isPermaLink="false">rc-event-12299</guid>
 		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
 		<description>Nouvelle fiche : Display Pokémon japonais SV6a Night Wanderer chez Fnac à 149,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46104415274&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV7 Stellar Miracle chez Fnac à 149,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv7-stellar-miracle/</link>
-		<guid isPermaLink="false">rc-event-12298</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV7 Stellar Miracle chez Fnac à 149,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451633&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M5 Abyss Eye chez Fnac à 149,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/m5-abyss-eye/</link>
-		<guid isPermaLink="false">rc-event-12297</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M5 Abyss Eye chez Fnac à 149,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451632&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M3 Munikis Zero (Nihil Zero) chez Fnac à 129,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/m3-munikis-zero/</link>
-		<guid isPermaLink="false">rc-event-12296</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M3 Munikis Zero (Nihil Zero) chez Fnac à 129,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46198401157&amp;a=1067455&amp;m=12665</description>
 	</item>
 	</channel>
 </rss>

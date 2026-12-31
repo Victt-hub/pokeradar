@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Thu, 31 Dec 2026 18:31:44 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 21:24:44 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,58 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>La villa de Diam’s près de Marrakech coûte 457 € de moins la semaine du 28 août que celle du 21</title>
+		<link>https://touteslesbox.fr/diams-villa-maison-m-marrakech-airbnb-prix/</link>
+					<comments>https://touteslesbox.fr/diams-villa-maison-m-marrakech-airbnb-prix/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 21:24:44 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/diams-villa-maison-m-marrakech-airbnb-prix/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Diam’s dans Sept à Huit et la piscine de La Maison M près de Marrakech" decoding="async" fetchpriority="high"   /></picture></p>Pour sept nuits dans la villa de Diam’s près de Marrakech, la plus grosse remise sur Airbnb tombe sur la [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Quelle poubelle de cuisine choisir ? Comparatif et nos 11 choix</title>
+		<link>https://touteslesbox.fr/poubelle-cuisine/</link>
+					<comments>https://touteslesbox.fr/poubelle-cuisine/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 21:22:33 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<category><![CDATA[Dossiers]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/poubelle-cuisine/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/20261216_1216571-1024x768.webp 1024w, https://media.touteslesbox.fr/2026/12/20261216_1216571-300x225.webp 300w, https://media.touteslesbox.fr/2026/12/20261216_1216571-768x576.webp 768w, https://media.touteslesbox.fr/2026/12/20261216_1216571-400x300.webp 400w, https://media.touteslesbox.fr/2026/12/20261216_1216571-800x600.webp 800w, https://media.touteslesbox.fr/2026/12/20261216_1216571.webp 1325w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="768" src="https://media.touteslesbox.fr/2026/12/20261216_1216571.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Choisir une bonne poubelle de cuisine, ce n’est plus seulement choisir un bac en litres : c’est arbitrer entre le [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/20261216_1216571.jpg" medium="image" type="image/jpeg" width="1325" height="994" />
+	</item>
+		<item>
+		<title>Ce LEGO à 99,99 € passe de 26 à plus de 38 cm de large quand ses huit planètes tournent</title>
+		<link>https://touteslesbox.fr/lego-technic-42254-planetes-taille-manivelle/</link>
+					<comments>https://touteslesbox.fr/lego-technic-42254-planetes-taille-manivelle/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 20:28:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175242</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Les huit planètes sur les bras mobiles du système solaire LEGO Technic posé sur un bureau" decoding="async"   /></picture></p>Les huit planètes bien en rang, le nouveau système solaire de LEGO mesure 26 cm de large. La petite manivelle [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>La crêpe de Gigi dans « Les Bronzés font du ski » se vend 6 € à Paris, pétales de rose compris</title>
 		<link>https://touteslesbox.fr/les-bronzes-font-du-ski-crepe-gigi-paris-prix/</link>
 					<comments>https://touteslesbox.fr/les-bronzes-font-du-ski-crepe-gigi-paris-prix/#respond</comments>
@@ -30,7 +82,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/les-bronzes-font-du-ski-crepe-gigi-paris-prix/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Marie-Anne Chazel dans le rôle de Gigi et la crêpe au sarrasin garnie de crème et de pétales de rose à Paris" decoding="async" fetchpriority="high"   /></picture></p>À Paris, Gigi a mis en tête de sa carte des desserts la crêpe que le client des Bronzés font [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/marie-anne-chazel-crepe-gigi-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Marie-Anne Chazel dans le rôle de Gigi et la crêpe au sarrasin garnie de crème et de pétales de rose à Paris" decoding="async"    /></picture></p>À Paris, Gigi a mis en tête de sa carte des desserts la crêpe que le client des Bronzés font [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -47,29 +99,12 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175229</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Cyril Lignac et une fève ourson tachetée posée sur sa galette noisette citron" decoding="async"   /></picture></p>Les quatre oursons de Cyril Lignac coûtent 28 € dans leur boîte, sans le gâteau. Pour 24 €, la même [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Cyril Lignac et une fève ourson tachetée posée sur sa galette noisette citron" decoding="async"    /></picture></p>Les quatre oursons de Cyril Lignac coûtent 28 € dans leur boîte, sans le gâteau. Pour 24 €, la même [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/cyril-lignac-ourson-galette-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Star Academy, Adeline Toniutti propose trois jours de chant en Bretagne à partir de 3 090 €</title>
-		<link>https://touteslesbox.fr/adeline-toniutti-star-academy-stage-chant-bretagne-juillet/</link>
-					<comments>https://touteslesbox.fr/adeline-toniutti-star-academy-stage-chant-bretagne-juillet/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Thu, 31 Dec 2026 14:25:24 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/adeline-toniutti-star-academy-stage-chant-bretagne-juillet/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne-768x1024.webp 768w, https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne-225x300.webp 225w, https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne-139x185.webp 139w, https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne-90x120.webp 90w, https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne-180x240.webp 180w, https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne-68x90.webp 68w, https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne-135x180.webp 135w, https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne.webp 960w" sizes="(max-width: 768px) 100vw, 768px"><img width="768" height="1024" src="https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Cour du manoir en pierre avec une table et des chaises au soleil, en Bretagne" decoding="async"   /></picture></p>Pour chanter avec Adeline Toniutti au tarif le plus bas de juillet, il faut réserver son mercredi, son jeudi et [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/calyp-manoir-stage-chant-bretagne.jpg" medium="image" type="image/jpeg" width="960" height="1280" />
 	</item>
 		<item>
 		<title>Ces rollers électriques à marche arrière passent sur M6 le 7 janvier, la paire coûte 399 €</title>
@@ -673,40 +708,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Picard glisse un sachet dans la boîte de sa galette à 12,99 € pour la sortie du four</title>
-		<link>https://touteslesbox.fr/picard-galette-pistache-chocolat-sachet-cuisson/</link>
-					<comments>https://touteslesbox.fr/picard-galette-pistache-chocolat-sachet-cuisson/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 16:23:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174926</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Une part de galette Picard laisse voir la frangipane au chocolat sous le feuilletage couvert de pistache" decoding="async"    /></picture></p>En déballant la nouvelle galette des rois pistache et chocolat de Picard, gardez le petit sachet de côté. Il contient [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/picard-galette-part-pistache-doree-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Pour voir Nagui gratuitement, un site affiche complet en janvier, l’autre propose encore 7 créneaux</title>
-		<link>https://touteslesbox.fr/nagui-n-oubliez-pas-les-paroles-public-janvier/</link>
-					<comments>https://touteslesbox.fr/nagui-n-oubliez-pas-les-paroles-public-janvier/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 14:20:36 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/nagui-n-oubliez-pas-les-paroles-public-janvier/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Nagui sourit devant les spectateurs de N’oubliez pas les paroles sur le plateau bleu de France 2" decoding="async"    /></picture></p>Pour assister gratuitement à N’oubliez pas les paroles avec Nagui à Saint-Denis, tout dépend du calendrier que vous consultez. Ce [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/nagui-sourire-gradins-france-deux-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
