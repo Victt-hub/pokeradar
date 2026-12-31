@@ -8,6 +8,34 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Booster Écarlate et Violet : Évolutions Prismatiques chez Mega World TCG à 14,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-12483</guid>
+		<pubDate>Thu, 31 Dec 2026 09:40:03 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Écarlate et Violet : Évolutions Prismatiques chez Mega World TCG à 14,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Flammes Obsidiennes chez GoRetroGaming à 8,00 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-12482</guid>
+		<pubDate>Thu, 31 Dec 2026 09:31:26 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Flammes Obsidiennes chez GoRetroGaming à 8,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/booster-pokemon-flammes-obsidiennes-ev03/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Méga-Évolution : Équilibre Parfait chez GoRetroGaming à 7,00 €</title>
+		<link>https://restock-collector.com/pokemon/booster/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-12481</guid>
+		<pubDate>Thu, 31 Dec 2026 09:31:26 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Méga-Évolution : Équilibre Parfait chez GoRetroGaming à 7,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/booster-me03-equilibre-parfait/</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Équilibre Parfait chez GoRetroGaming à 40,00 €</title>
+		<link>https://restock-collector.com/pokemon/bundle/me03-equilibre-parfait/</link>
+		<guid isPermaLink="false">rc-event-12480</guid>
+		<pubDate>Thu, 31 Dec 2026 09:31:26 +0000</pubDate>
+		<description>Nouvelle fiche : Lot de 6 boosters (bundle) Méga-Évolution : Équilibre Parfait chez GoRetroGaming à 40,00 €. Lien direct vers la boutique : https://www.goretrogaming.com/product/bundle-equilibre-parfait-me03-pokemon/</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Lot de 6 boosters (bundle) Écarlate et Violet : Étincelles Déferlantes chez CardNexus à 65,00 €</title>
 		<link>https://restock-collector.com/pokemon/bundle/ev08-etincelles-deferlantes/</link>
 		<guid isPermaLink="false">rc-event-12471</guid>
@@ -328,34 +356,6 @@
 		<guid isPermaLink="false">rc-event-12277</guid>
 		<pubDate>Wed, 30 Dec 2026 13:44:14 +0000</pubDate>
 		<description>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez UPC TCG à 134,90 €. Lien direct vers la boutique : https://upc-tcg.fr/produit/display-pokemon-m6-storm-emeralda-30-boosters-japonais/</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV10 Glory of Team Rocket chez ASH TCG Collections à 154,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv10-glory-of-team-rocket/</link>
-		<guid isPermaLink="false">rc-event-12263</guid>
-		<pubDate>Wed, 30 Dec 2026 13:40:03 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV10 Glory of Team Rocket chez ASH TCG Collections à 154,90 €. Lien direct vers la boutique : https://ash-tcg.com/products/display-pokemon-sv10-the-glory-of-team-rocket-jap-30-boosters-scelles</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M5 Abyss Eye chez Skaltafelh à 89,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/m5-abyss-eye/</link>
-		<guid isPermaLink="false">rc-event-12260</guid>
-		<pubDate>Wed, 30 Dec 2026 13:34:29 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M5 Abyss Eye chez Skaltafelh à 89,90 €. Lien direct vers la boutique : https://www.skaltafelh-tcg.com/displays-pokemon/284-display-abyss-eye-m5-mega-evolution-pokemon-jp.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Pokémon Trading Card Game Classic (anglais) chez L&#039;INSTANT LUDIQUE à 450,00 €</title>
-		<link>https://restock-collector.com/pokemon/coffret/trading-card-game-classic/</link>
-		<guid isPermaLink="false">rc-event-12237</guid>
-		<pubDate>Wed, 30 Dec 2026 12:36:19 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Pokémon Trading Card Game Classic (anglais) chez L&#039;INSTANT LUDIQUE à 450,00 €. Lien direct vers la boutique : https://www.linstantludique.com/boutique/cartes-a-collectionner/pokemon/coffret-pokemon-trading-card-game-classic-anglais/</description>
-	</item>
-		<item>
-		<title>Restock : Deck des Championnats du Monde 2025 Yuya Okita chez Fairplay à 25,99 €</title>
-		<link>https://restock-collector.com/pokemon/deck/championnats-du-monde-2025-yuya-okita/</link>
-		<guid isPermaLink="false">rc-event-12154</guid>
-		<pubDate>Wed, 30 Dec 2026 10:14:14 +0000</pubDate>
-		<description>Restock : Deck des Championnats du Monde 2025 Yuya Okita chez Fairplay à 25,99 €. Lien direct vers la boutique : https://www.fairplay-jeux.com/fr/cartes-a-collectionner/14449-pokemon-deck-championnat-du-monde-2025-yuya-okita-ire-196214135390.html</description>
 	</item>
 	</channel>
 </rss>
