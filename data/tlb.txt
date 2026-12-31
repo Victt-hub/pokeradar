@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Wed, 30 Dec 2026 18:24:34 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 21:58:47 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,39 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Avis FIRN : que donne la crème régénérante multi-corrective après un mois ?</title>
+		<link>https://touteslesbox.fr/avis-firn-creme-regenerante-multi-corrective/</link>
+					<comments>https://touteslesbox.fr/avis-firn-creme-regenerante-multi-corrective/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 21:58:47 +0000</pubDate>
+				<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175196</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage.webp 852w, https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage-300x265.webp 300w, https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage-768x679.webp 768w, https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage-209x185.webp 209w, https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage-136x120.webp 136w, https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage-272x240.webp 272w, https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage-90x80.webp 90w, https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage-180x159.webp 180w" sizes="(max-width: 852px) 100vw, 852px"><img width="852" height="753" src="https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Portrait d’une femme souriante à la peau lumineuse, photo d’illustration" decoding="async" fetchpriority="high"   /></picture></p>Un pot de crème dure environ un mois, et c’est aussi la durée du test que FIRN a fait mener [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/avis-creme-firn-visage.jpg" medium="image" type="image/jpeg" width="852" height="753" />
+	</item>
+		<item>
+		<title>Ce Schtroumpf de 5,5 cm a son propre train miniature, un coffret à 230 € limité à 400 exemplaires</title>
+		<link>https://touteslesbox.fr/schtroumpf-cheminot-train-miniature-pixi-400-exemplaires/</link>
+					<comments>https://touteslesbox.fr/schtroumpf-cheminot-train-miniature-pixi-400-exemplaires/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 20:14:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175194</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Schtroumpf cheminot au drapeau rouge au centre du circuit de son train miniature Pixi" decoding="async"   /></picture></p>Une locomotive rouge, un wagon de charbon et trois voitures de voyageurs tiennent aux pieds du Schtroumpf cheminot. Pour se [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2026/12/pixi-schtroumpf-train-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Chez Éric Larchevêque (M6), un séjour de 20 heures coûte 2 € de plus qu’une heure en visio</title>
 		<link>https://touteslesbox.fr/eric-larcheveque-m6-sejour-sologne-visio-prix/</link>
 					<comments>https://touteslesbox.fr/eric-larcheveque-m6-sejour-sologne-visio-prix/#respond</comments>
@@ -30,7 +63,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/eric-larcheveque-m6-sejour-sologne-visio-prix/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Éric Larchevêque dans son fauteuil sur M6 et la table dressée dans son domaine de Sologne" decoding="async" fetchpriority="high"   /></picture></p>Une heure de visioconférence privée avec Éric Larchevêque revient à 1 788 € TTC. Pour 1 790 € TTC, le [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/eric-larcheveque-sologne-domaine-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Éric Larchevêque dans son fauteuil sur M6 et la table dressée dans son domaine de Sologne" decoding="async"   /></picture></p>Une heure de visioconférence privée avec Éric Larchevêque revient à 1 788 € TTC. Pour 1 790 € TTC, le [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -47,7 +80,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175181</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Stéphane Rotenberg en chemise bleue et une pizza aux champignons de Casa Roccocó" decoding="async"   /></picture></p>Une bruschetta à la tomate, une Regina et un tiramisu. Chez Casa Roccocó, ces trois plats coûtent 34,90 € à [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/stephane-rotenberg-pizza-casa-roccoco-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Stéphane Rotenberg en chemise bleue et une pizza aux champignons de Casa Roccocó" decoding="async"    /></picture></p>Une bruschetta à la tomate, une Regina et un tiramisu. Chez Casa Roccocó, ces trois plats coûtent 34,90 € à [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -64,7 +97,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/camping-franck-dubosc-flots-bleus-tente-velo-voiture/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Franck Dubosc appuyé sur la voiture bleue de Patrick Chirac, un poisson gonflable sur le toit" decoding="async"   /></picture></p>Du 10 au 17 juillet 2027, deux adultes qui rejoignent les Flots Bleus à pied ou à vélo paient 239,70 [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/franck-dubosc-camping-voiture-bleue-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Franck Dubosc appuyé sur la voiture bleue de Patrick Chirac, un poisson gonflable sur le toit" decoding="async"    /></picture></p>Du 10 au 17 juillet 2027, deux adultes qui rejoignent les Flots Bleus à pied ou à vélo paient 239,70 [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -675,40 +708,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/nikos-star-academy-livre-noel-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Frédéric François vend un jeton de caddie à 10 €, deux fois le prix de sa photo dédicacée</title>
-		<link>https://touteslesbox.fr/frederic-francois-jeton-caddie-photo-dedicacee/</link>
-					<comments>https://touteslesbox.fr/frederic-francois-jeton-caddie-photo-dedicacee/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 16:38:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174881</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Frédéric François en pull blanc à côté du porte-clés qui sert de jeton de caddie à son effigie" decoding="async"    /></picture></p>Costume noir, guitare à la main, Frédéric François a pris la pose jusque sur un jeton de caddie. Sa boutique [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/frederic-francois-jeton-portrait-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Maïlys du Meilleur Pâtissier vend ses bûches sur croquis dès 32 € dans l’auberge de ses parents</title>
-		<link>https://touteslesbox.fr/mailys-meilleur-patissier-buches-croquis-cercoux/</link>
-					<comments>https://touteslesbox.fr/mailys-meilleur-patissier-buches-croquis-cercoux/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Sat, 26 Dec 2026 14:30:43 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/mailys-meilleur-patissier-buches-croquis-cercoux/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Maïlys Dindin en veste de pâtissière et son croquis de la bûche Agrumes en coupe" decoding="async"    /></picture></p>Pour choisir sa bûche du 31, on peut déjà en voir l’intérieur. Maïlys Dindin, demi-finaliste du Meilleur Pâtissier, les Professionnels [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/mailys-croquis-agrumes-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
