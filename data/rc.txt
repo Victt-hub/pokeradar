@@ -8,6 +8,181 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Nouvelle fiche : Coffret Puissance Obscure EX chez Mega World TCG à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/puissance-obscure-ex/</link>
+		<guid isPermaLink="false">rc-event-12602</guid>
+		<pubDate>Fri, 01 Jan 2027 20:50:14 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Puissance Obscure EX chez Mega World TCG à 59,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-collection-speciale-puissance-obscure-ex-ectoplasma-ex-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Deck Combat de Ligue Mewtwo-ex de la Team Rocket chez Mega World TCG à 49,90 €</title>
+		<link>https://restock-collector.com/pokemon/deck/combat-de-ligue-mewtwo-ex-team-rocket/</link>
+		<guid isPermaLink="false">rc-event-12601</guid>
+		<pubDate>Fri, 01 Jan 2027 20:40:13 +0000</pubDate>
+		<description>Nouvelle fiche : Deck Combat de Ligue Mewtwo-ex de la Team Rocket chez Mega World TCG à 49,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/coffret-combat-de-ligue-novembre-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M4 Ninja Spinner chez Hit&#039;N Drop à 99,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m4-ninja-spinner/</link>
+		<guid isPermaLink="false">rc-event-12600</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M4 Ninja Spinner chez Hit&#039;N Drop à 99,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-ninja-spinner-m4</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M5 Abyss Eye chez Hit&#039;N Drop à 129,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m5-abyss-eye/</link>
+		<guid isPermaLink="false">rc-event-12599</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M5 Abyss Eye chez Hit&#039;N Drop à 129,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-abyss-eye-m5</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Hit&#039;N Drop à 119,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m6-storm-emeralda/</link>
+		<guid isPermaLink="false">rc-event-12595</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Hit&#039;N Drop à 119,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-storm-emeralda-m6-rayquaza?variant=54816119783747</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Hit&#039;N Drop à 129,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m6-storm-emeralda/</link>
+		<guid isPermaLink="false">rc-event-12594</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Hit&#039;N Drop à 129,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-storm-emeralda-m6-rayquaza?variant=54816119750979</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M2a MEGA Dream ex chez Hit&#039;N Drop à 119,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m2a-mega-dream-ex/</link>
+		<guid isPermaLink="false">rc-event-12592</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M2a MEGA Dream ex chez Hit&#039;N Drop à 119,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-mega-dream-ex-m2a</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M2 Inferno X chez Hit&#039;N Drop à 159,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m2-inferno-x/</link>
+		<guid isPermaLink="false">rc-event-12591</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M2 Inferno X chez Hit&#039;N Drop à 159,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-inferno-x-m2</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M1S Mega Symphonia chez Hit&#039;N Drop à 74,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m1s-mega-symphonia/</link>
+		<guid isPermaLink="false">rc-event-12590</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M1S Mega Symphonia chez Hit&#039;N Drop à 74,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-mega-symphonia-m1s</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Display Pokémon japonais M6a 30th Celebration chez Hit&#039;N Drop à 219,90 €</title>
+		<link>https://restock-collector.com/pokemon/display/m6a-30th-celebration/</link>
+		<guid isPermaLink="false">rc-event-12589</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Display Pokémon japonais M6a 30th Celebration chez Hit&#039;N Drop à 219,90 €. Lien direct vers la boutique : https://hitndrop.com/products/display-pokemon-30th-celebration-m6a</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Tripack 3 boosters 30e Anniversaire (30 ans) chez Hit&#039;N Drop à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me5-5-30-e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-12586</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Tripack 3 boosters 30e Anniversaire (30 ans) chez Hit&#039;N Drop à 34,90 €. Lien direct vers la boutique : https://hitndrop.com/products/tripack-pokemon-30e-anniversaire?variant=55088722870595</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Tripack 3 boosters 30e Anniversaire (30 ans) chez Hit&#039;N Drop à 34,90 €</title>
+		<link>https://restock-collector.com/pokemon/tripack/me5-5-30-e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-12585</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Nouvelle fiche : Tripack 3 boosters 30e Anniversaire (30 ans) chez Hit&#039;N Drop à 34,90 €. Lien direct vers la boutique : https://hitndrop.com/products/tripack-pokemon-30e-anniversaire?variant=55088722837827</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Hit&#039;N Drop à 89,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12583</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Hit&#039;N Drop à 89,90 €. Lien direct vers la boutique : https://hitndrop.com/products/coffret-dresseur-delite-etb-regne-delta-me06</description>
+	</item>
+		<item>
+		<title>Restock : Pokébox Amphinobi-ex 30e Anniversaire (30 ans) chez Hit&#039;N Drop à 49,90 €</title>
+		<link>https://restock-collector.com/pokemon/pokebox/30e-anniversaire-pokebox-amphinobi-ex/</link>
+		<guid isPermaLink="false">rc-event-12582</guid>
+		<pubDate>Fri, 01 Jan 2027 20:27:04 +0000</pubDate>
+		<description>Restock : Pokébox Amphinobi-ex 30e Anniversaire (30 ans) chez Hit&#039;N Drop à 49,90 €. Lien direct vers la boutique : https://hitndrop.com/products/pokebox-amphinobi-ex-30-ans-pokemon</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster sous blister Écarlate et Violet : Étincelles Déferlantes chez Mega World TCG à 12,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/ev08-etincelles-deferlantes/</link>
+		<guid isPermaLink="false">rc-event-12580</guid>
+		<pubDate>Fri, 01 Jan 2027 20:00:08 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Écarlate et Violet : Étincelles Déferlantes chez Mega World TCG à 12,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev08-etincelles-deferlantes-booster-sous-blister-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Aventures Ensemble chez Mega World TCG à 6,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev09-aventures-ensemble/</link>
+		<guid isPermaLink="false">rc-event-12579</guid>
+		<pubDate>Fri, 01 Jan 2027 20:00:08 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Aventures Ensemble chez Mega World TCG à 6,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev09-aventures-ensemble-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Mascarade Crépusculaire chez Mega World TCG à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev06-mascarade-crepusculaire/</link>
+		<guid isPermaLink="false">rc-event-12578</guid>
+		<pubDate>Fri, 01 Jan 2027 20:00:08 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Mascarade Crépusculaire chez Mega World TCG à 7,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev06-mascarade-crepusculaire-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Faille Paradoxe chez Mega World TCG à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev04-faille-paradoxe/</link>
+		<guid isPermaLink="false">rc-event-12577</guid>
+		<pubDate>Fri, 01 Jan 2027 20:00:08 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Faille Paradoxe chez Mega World TCG à 7,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev04-faille-paradoxe-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Écarlate et Violet : 151 chez Mega World TCG à 29,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-5-151/</link>
+		<guid isPermaLink="false">rc-event-12576</guid>
+		<pubDate>Fri, 01 Jan 2027 20:00:08 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Écarlate et Violet : 151 chez Mega World TCG à 29,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Flammes Obsidiennes chez Mega World TCG à 6,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev03-flammes-obsidiennes/</link>
+		<guid isPermaLink="false">rc-event-12573</guid>
+		<pubDate>Fri, 01 Jan 2027 19:50:07 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Flammes Obsidiennes chez Mega World TCG à 6,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev03-flammes-obsidiennes-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Évolutions à Paldea chez Mega World TCG à 6,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev02-evolutions-a-paldea/</link>
+		<guid isPermaLink="false">rc-event-12572</guid>
+		<pubDate>Fri, 01 Jan 2027 19:50:07 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Évolutions à Paldea chez Mega World TCG à 6,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev02-evolutions-a-paldea-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster Écarlate et Violet chez Mega World TCG à 8,90 €</title>
+		<link>https://restock-collector.com/pokemon/booster/ev01-ecarlate-et-violet/</link>
+		<guid isPermaLink="false">rc-event-12571</guid>
+		<pubDate>Fri, 01 Jan 2027 19:50:07 +0000</pubDate>
+		<description>Nouvelle fiche : Booster Écarlate et Violet chez Mega World TCG à 8,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev01-ecarlate-et-violet-booster-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Booster sous blister Méga-Évolution : Nuit Noire chez Ludiheaven à 7,90 €</title>
+		<link>https://restock-collector.com/pokemon/blister/me05-nuit-noire/</link>
+		<guid isPermaLink="false">rc-event-12564</guid>
+		<pubDate>Fri, 01 Jan 2027 17:50:19 +0000</pubDate>
+		<description>Nouvelle fiche : Booster sous blister Méga-Évolution : Nuit Noire chez Ludiheaven à 7,90 €. Lien direct vers la boutique : https://ludiheaven.com/686-blister-pokemon-mega-evolution-nuit-noire-fr.html</description>
+	</item>
+		<item>
+		<title>Restock : Collection Premium Méga-Amphinobi-ex chez Ludiheaven à 54,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/premium-mega-amphinobi-ex/</link>
+		<guid isPermaLink="false">rc-event-12563</guid>
+		<pubDate>Fri, 01 Jan 2027 17:50:19 +0000</pubDate>
+		<description>Restock : Collection Premium Méga-Amphinobi-ex chez Ludiheaven à 54,90 €. Lien direct vers la boutique : https://ludiheaven.com/624-coffret-pokemon-collection-premium-mega-amphinobi-ex-fr.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Évolutions Prismatiques chez Mega World TCG à 159,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/ev08-5-evolutions-prismatiques/</link>
+		<guid isPermaLink="false">rc-event-12554</guid>
+		<pubDate>Fri, 01 Jan 2027 16:30:10 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Évolutions Prismatiques chez Mega World TCG à 159,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev8-5-evolutions-prismatiques-coffret-dresseur-d-elite-vf-pokemon?utm_source=restock-collector</description>
+	</item>
+		<item>
 		<title>Précommande : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 59,90 €</title>
 		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
 		<guid isPermaLink="false">rc-event-12545</guid>
@@ -181,181 +356,6 @@
 		<guid isPermaLink="false">rc-event-12465</guid>
 		<pubDate>Wed, 30 Dec 2026 22:40:06 +0000</pubDate>
 		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-mini-tin-elektek-et-magneti-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-12464</guid>
-		<pubDate>Wed, 30 Dec 2026 22:40:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-mini-tin-mackogneur-et-osselait-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-12463</guid>
-		<pubDate>Wed, 30 Dec 2026 22:40:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-mini-tin-kadabra-et-kicklee-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-12462</guid>
-		<pubDate>Wed, 30 Dec 2026 22:40:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-mini-tin-insecateur-et-smogogo-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-12461</guid>
-		<pubDate>Wed, 30 Dec 2026 22:40:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-mini-tin-dracolosse-et-rafflesia-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-12460</guid>
-		<pubDate>Wed, 30 Dec 2026 22:40:06 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/mini-tin-ev35-pokemon-151-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €</title>
-		<link>https://restock-collector.com/pokemon/tin/ev03-5-151/</link>
-		<guid isPermaLink="false">rc-event-12459</guid>
-		<pubDate>Wed, 30 Dec 2026 22:20:09 +0000</pubDate>
-		<description>Nouvelle fiche : Mini Tin Écarlate et Violet : 151 chez Mega World TCG à 69,90 €. Lien direct vers la boutique : https://megaworldtcg.com/produits/ev3-5-pokemon-151-mini-tin-ectoplasma-et-ptitard-vf-pokemon?utm_source=restock-collector</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez Sinya TCG à 81,90 €</title>
-		<link>https://restock-collector.com/pokemon/etb/me04-chaos-ascendant/</link>
-		<guid isPermaLink="false">rc-event-12457</guid>
-		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
-		<description>Nouvelle fiche : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Chaos Ascendant chez Sinya TCG à 81,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/etb-pokemon-chaos-ascendant-me04-fr</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV11W White Flare chez Sinya TCG à 129,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv11w-white-flare/</link>
-		<guid isPermaLink="false">rc-event-12456</guid>
-		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV11W White Flare chez Sinya TCG à 129,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-pokemon-display-white-flare-sv11w</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Sinya TCG à 75,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/m6-storm-emeralda/</link>
-		<guid isPermaLink="false">rc-event-12454</guid>
-		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M6 Storm Emeralda chez Sinya TCG à 75,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-presentoir-pokemon-storm-emerald-m6</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV11B Black Bolt chez Sinya TCG à 129,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv11b-black-bolt/</link>
-		<guid isPermaLink="false">rc-event-12450</guid>
-		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV11B Black Bolt chez Sinya TCG à 129,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-pokemon-display-black-bolt-sv11b</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M6a 30th Celebration chez Sinya TCG à 149,90 €</title>
-		<link>https://restock-collector.com/pokemon/display/m6a-30th-celebration/</link>
-		<guid isPermaLink="false">rc-event-12449</guid>
-		<pubDate>Wed, 30 Dec 2026 21:30:04 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M6a 30th Celebration chez Sinya TCG à 149,90 €. Lien direct vers la boutique : https://www.sinyatcg.fr/products/jp-display-pokemon-30th-celebration-m6a</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV9 Battle Partners chez Cardgameworld à 89,95 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv9-battle-partners/</link>
-		<guid isPermaLink="false">rc-event-12413</guid>
-		<pubDate>Wed, 30 Dec 2026 15:07:15 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV9 Battle Partners chez Cardgameworld à 89,95 €. Lien direct vers la boutique : https://cardgameworld.be/fr/accueil/1143-pokemon-battle-partners-booster-box-jap-4521329427010.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV3a Raging Surf chez Cardgameworld à 89,95 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv3a-raging-surf/</link>
-		<guid isPermaLink="false">rc-event-12408</guid>
-		<pubDate>Wed, 30 Dec 2026 15:00:22 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV3a Raging Surf chez Cardgameworld à 89,95 €. Lien direct vers la boutique : https://cardgameworld.be/fr/accueil/594-pokemon-scarlet-violet-booster-box-raging-surf-japanese-335342925006.html</description>
-	</item>
-		<item>
-		<title>Restock : Display Pokémon japonais SV8a Terastal Festival ex chez PokéZenith à 109,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv8a-terastal-festival-ex/</link>
-		<guid isPermaLink="false">rc-event-12386</guid>
-		<pubDate>Wed, 30 Dec 2026 14:50:37 +0000</pubDate>
-		<description>Restock : Display Pokémon japonais SV8a Terastal Festival ex chez PokéZenith à 109,99 €. Lien direct vers la boutique : https://www.pokezenith.com/sv8a-terastal-festival-ex/155-pokemon-display-de-10-boosters-sv8a-terastal-festival-ex-jp-4521329362342.html</description>
-	</item>
-		<item>
-		<title>Restock : Display Pokémon japonais SV11W White Flare chez PokéZenith à 129,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv11w-white-flare/</link>
-		<guid isPermaLink="false">rc-event-12385</guid>
-		<pubDate>Wed, 30 Dec 2026 14:50:37 +0000</pubDate>
-		<description>Restock : Display Pokémon japonais SV11W White Flare chez PokéZenith à 129,99 €. Lien direct vers la boutique : https://www.pokezenith.com/sv11w-white-flare/157-pokemon-display-de-20-boosters-sv11w-white-flare-jp-4521329427782.html</description>
-	</item>
-		<item>
-		<title>Restock : Display Pokémon japonais SV10 Glory of Team Rocket chez PokéZenith à 124,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv10-glory-of-team-rocket/</link>
-		<guid isPermaLink="false">rc-event-12384</guid>
-		<pubDate>Wed, 30 Dec 2026 14:50:37 +0000</pubDate>
-		<description>Restock : Display Pokémon japonais SV10 Glory of Team Rocket chez PokéZenith à 124,99 €. Lien direct vers la boutique : https://www.pokezenith.com/sv10-glory-of-the-team-rocket/158-pokemon-display-de-30-boosters-sv10-glory-of-the-team-rocket-jp-4521329374642.html</description>
-	</item>
-		<item>
-		<title>Restock : Display Pokémon japonais SV11B Black Bolt chez PokéZenith à 129,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv11b-black-bolt/</link>
-		<guid isPermaLink="false">rc-event-12383</guid>
-		<pubDate>Wed, 30 Dec 2026 14:50:37 +0000</pubDate>
-		<description>Restock : Display Pokémon japonais SV11B Black Bolt chez PokéZenith à 129,99 €. Lien direct vers la boutique : https://www.pokezenith.com/sv11b-black-bolt/160-pokemon-display-de-20-boosters-sv11b-black-bolt-jp-4521329427768.html</description>
-	</item>
-		<item>
-		<title>Restock : Display Pokémon japonais M1S Mega Symphonia chez PokéZenith à 79,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/m1s-mega-symphonia/</link>
-		<guid isPermaLink="false">rc-event-12382</guid>
-		<pubDate>Wed, 30 Dec 2026 14:50:37 +0000</pubDate>
-		<description>Restock : Display Pokémon japonais M1S Mega Symphonia chez PokéZenith à 79,99 €. Lien direct vers la boutique : https://www.pokezenith.com/m1s-mega-symphonia/161-pokemon-display-de-30-boosters-m1s-mega-symphonia-jp-4521329431185.html</description>
-	</item>
-		<item>
-		<title>Restock : Display Pokémon japonais M1L Mega Brave chez PokéZenith à 99,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/m1l-mega-brave/</link>
-		<guid isPermaLink="false">rc-event-12381</guid>
-		<pubDate>Wed, 30 Dec 2026 14:50:37 +0000</pubDate>
-		<description>Restock : Display Pokémon japonais M1L Mega Brave chez PokéZenith à 99,99 €. Lien direct vers la boutique : https://www.pokezenith.com/m1l-mega-brave/162-pokemon-display-de-30-boosters-m1l-mega-brave-jp-4521329431161.html</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV3a Raging Surf chez Fnac à 199,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv3a-raging-surf/</link>
-		<guid isPermaLink="false">rc-event-12310</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV3a Raging Surf chez Fnac à 199,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451639&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV5K Wild Force chez Fnac à 199,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv5k-wild-force/</link>
-		<guid isPermaLink="false">rc-event-12309</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV5K Wild Force chez Fnac à 199,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451637&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV5a Crimson Haze chez Fnac à 199,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv5a-crimson-haze/</link>
-		<guid isPermaLink="false">rc-event-12308</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV5a Crimson Haze chez Fnac à 199,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451636&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV2P Snow Hazard chez Fnac à 179,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv2p-snow-hazard/</link>
-		<guid isPermaLink="false">rc-event-12307</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV2P Snow Hazard chez Fnac à 179,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46104416828&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV6 Mask of Change chez Fnac à 179,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv6-mask-of-change/</link>
-		<guid isPermaLink="false">rc-event-12306</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV6 Mask of Change chez Fnac à 179,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46104416824&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV1S Scarlet ex chez Fnac à 179,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv1s-scarlet-ex/</link>
-		<guid isPermaLink="false">rc-event-12305</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV1S Scarlet ex chez Fnac à 179,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451635&amp;a=1067455&amp;m=12665</description>
 	</item>
 	</channel>
 </rss>
