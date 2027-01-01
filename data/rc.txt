@@ -8,6 +8,48 @@
 	<language>fr-FR</language>
 	<ttl>5</ttl>
 		<item>
+		<title>Précommande : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 59,90 €</title>
+		<link>https://restock-collector.com/pokemon/etb/30e-anniversaire/</link>
+		<guid isPermaLink="false">rc-event-12545</guid>
+		<pubDate>Fri, 01 Jan 2027 14:08:08 +0000</pubDate>
+		<description>Précommande : Coffret Dresseur d&#039;Élite (ETB) 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 59,90 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-etb-30-ans/</description>
+	</item>
+		<item>
+		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-noctali/</link>
+		<guid isPermaLink="false">rc-event-12536</guid>
+		<pubDate>Fri, 01 Jan 2027 13:26:41 +0000</pubDate>
+		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Soirée Noctali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-noctali-30-ans/</description>
+	</item>
+		<item>
+		<title>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/30e-anniversaire-ultra-premium-mentali/</link>
+		<guid isPermaLink="false">rc-event-12535</guid>
+		<pubDate>Fri, 01 Jan 2027 13:26:41 +0000</pubDate>
+		<description>Précommande : Coffret Collection Ultra-Premium (UPC) Journée Mentali-ex 30e Anniversaire (30 ans) chez YOKAÏ FUSION à 199,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-upc-mentali-30-ans/</description>
+	</item>
+		<item>
+		<title>Précommande : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez YOKAÏ FUSION à 215,99 €</title>
+		<link>https://restock-collector.com/pokemon/display/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12533</guid>
+		<pubDate>Fri, 01 Jan 2027 12:43:08 +0000</pubDate>
+		<description>Précommande : Présentoir 36 boosters (display) Méga-Évolution : Règne Delta chez YOKAÏ FUSION à 215,99 €. Lien direct vers la boutique : https://www.yokaifusion.fr/index.php/produit/pokemon-display-36-boosters-regne-delta-me06-fr-precommande/</description>
+	</item>
+		<item>
+		<title>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Dong-Co à 79,99 €</title>
+		<link>https://restock-collector.com/pokemon/etb/me06-regne-delta/</link>
+		<guid isPermaLink="false">rc-event-12530</guid>
+		<pubDate>Fri, 01 Jan 2027 11:31:20 +0000</pubDate>
+		<description>Restock : Coffret Dresseur d&#039;Élite (ETB) Méga-Évolution : Règne Delta chez Dong-Co à 79,99 €. Lien direct vers la boutique : https://dong-co.com/accueil/23109-pokemon-coffret-break-evolution-box-arcanine-english-edition-.html</description>
+	</item>
+		<item>
+		<title>Nouvelle fiche : Coffret Collection Premium Méga-Florizarre-ex chez Ludiheaven à 69,90 €</title>
+		<link>https://restock-collector.com/pokemon/coffret/collection-premium-mega-florizarre-ex/</link>
+		<guid isPermaLink="false">rc-event-12526</guid>
+		<pubDate>Fri, 01 Jan 2027 08:41:24 +0000</pubDate>
+		<description>Nouvelle fiche : Coffret Collection Premium Méga-Florizarre-ex chez Ludiheaven à 69,90 €. Lien direct vers la boutique : https://ludiheaven.com/3764-coffret-pokemon-collection-premium-mega-florizarre-ex-fr.html</description>
+	</item>
+		<item>
 		<title>Nouvelle fiche : Coffret Nécessaire du Dresseur 2025 chez Mega World TCG à 79,90 €</title>
 		<link>https://restock-collector.com/pokemon/coffret/necessaire-du-dresseur-2025/</link>
 		<guid isPermaLink="false">rc-event-12513</guid>
@@ -314,48 +356,6 @@
 		<guid isPermaLink="false">rc-event-12305</guid>
 		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
 		<description>Nouvelle fiche : Display Pokémon japonais SV1S Scarlet ex chez Fnac à 179,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451635&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV2D Clay Burst chez Fnac à 179,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv2d-clay-burst/</link>
-		<guid isPermaLink="false">rc-event-12304</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV2D Clay Burst chez Fnac à 179,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451634&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV5M Cyber Judge chez Fnac à 169,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv5m-cyber-judge/</link>
-		<guid isPermaLink="false">rc-event-12303</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV5M Cyber Judge chez Fnac à 169,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451642&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV4M Future Flash chez Fnac à 169,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv4m-future-flash/</link>
-		<guid isPermaLink="false">rc-event-12302</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV4M Future Flash chez Fnac à 169,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451641&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais M4 Ninja Spinner chez Fnac à 169,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/m4-ninja-spinner/</link>
-		<guid isPermaLink="false">rc-event-12301</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais M4 Ninja Spinner chez Fnac à 169,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46104416823&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV1V Violet ex chez Fnac à 159,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv1v-violet-ex/</link>
-		<guid isPermaLink="false">rc-event-12300</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV1V Violet ex chez Fnac à 159,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46092451640&amp;a=1067455&amp;m=12665</description>
-	</item>
-		<item>
-		<title>Nouvelle fiche : Display Pokémon japonais SV6a Night Wanderer chez Fnac à 149,99 €</title>
-		<link>https://restock-collector.com/pokemon/display/sv6a-night-wanderer/</link>
-		<guid isPermaLink="false">rc-event-12299</guid>
-		<pubDate>Wed, 30 Dec 2026 14:30:42 +0000</pubDate>
-		<description>Nouvelle fiche : Display Pokémon japonais SV6a Night Wanderer chez Fnac à 149,99 €. Lien direct vers la boutique : https://www.awin1.com/pclick.php?p=46104415274&amp;a=1067455&amp;m=12665</description>
 	</item>
 	</channel>
 </rss>
