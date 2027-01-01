@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Thu, 31 Dec 2026 21:24:44 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 06:26:14 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Alain de L’amour est dans le pré dansait déjà au 13 h de TF1, son club propose un essai gratuit</title>
+		<link>https://touteslesbox.fr/alain-amour-est-dans-le-pre-rock-tf1-pleurtuit/</link>
+					<comments>https://touteslesbox.fr/alain-amour-est-dans-le-pre-rock-tf1-pleurtuit/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 06:26:14 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/alain-amour-est-dans-le-pre-rock-tf1-pleurtuit/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Alain Brévault en polo blanc au milieu des danseurs de son club de rock à Pleurtuit" decoding="async" fetchpriority="high"   /></picture></p>À 1 min 52 du reportage, Alain Brévault a deux baguettes à la main. Le 13 h de TF1 consacre [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2027/01/alain-brevault-club-rock-tf1-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>La villa de Diam’s près de Marrakech coûte 457 € de moins la semaine du 28 août que celle du 21</title>
 		<link>https://touteslesbox.fr/diams-villa-maison-m-marrakech-airbnb-prix/</link>
 					<comments>https://touteslesbox.fr/diams-villa-maison-m-marrakech-airbnb-prix/#respond</comments>
@@ -30,7 +47,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/diams-villa-maison-m-marrakech-airbnb-prix/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Diam’s dans Sept à Huit et la piscine de La Maison M près de Marrakech" decoding="async" fetchpriority="high"   /></picture></p>Pour sept nuits dans la villa de Diam’s près de Marrakech, la plus grosse remise sur Airbnb tombe sur la [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/diams-maison-m-marrakech-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Diam’s dans Sept à Huit et la piscine de La Maison M près de Marrakech" decoding="async"   /></picture></p>Pour sept nuits dans la villa de Diam’s près de Marrakech, la plus grosse remise sur Airbnb tombe sur la [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -65,7 +82,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175242</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Les huit planètes sur les bras mobiles du système solaire LEGO Technic posé sur un bureau" decoding="async"   /></picture></p>Les huit planètes bien en rang, le nouveau système solaire de LEGO mesure 26 cm de large. La petite manivelle [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/lego-technic-huit-planetes-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Les huit planètes sur les bras mobiles du système solaire LEGO Technic posé sur un bureau" decoding="async"    /></picture></p>Les huit planètes bien en rang, le nouveau système solaire de LEGO mesure 26 cm de large. La petite manivelle [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -691,23 +708,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/grand-rex-tour-lumineuse-paris-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Chez Antoine Dupont et son frère, le cou de canard farci champion du monde coûte 15 €</title>
-		<link>https://touteslesbox.fr/antoine-dupont-chez-jean-cou-de-canard-farci/</link>
-					<comments>https://touteslesbox.fr/antoine-dupont-chez-jean-cou-de-canard-farci/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 18:25:22 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/antoine-dupont-chez-jean-cou-de-canard-farci/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Portrait du rugbyman Antoine Dupont de face sur fond gris" decoding="async"    /></picture></p>Chez les Dupont, la mention « Champion du monde 2026 » figure sur la première ligne de la carte, juste [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/antoine-dupont-carte-chez-jean-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
