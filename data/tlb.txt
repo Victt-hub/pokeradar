@@ -13,7 +13,7 @@
 	<atom:link href="https://touteslesbox.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://touteslesbox.fr/</link>
 	<description>Le 1er site des box lifestyle, food, wine, beauty, kids &#38; co</description>
-	<lastBuildDate>Fri, 01 Jan 2027 18:31:43 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 02 Jan 2027 08:15:00 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -21,6 +21,95 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Chez LEGO, 12 boîtes de fleurs à 4,99 € coûtent moins cher que 11, livraison comprise</title>
+		<link>https://touteslesbox.fr/lego-fleurs-botanicals-douze-boites-livraison-prix/</link>
+					<comments>https://touteslesbox.fr/lego-fleurs-botanicals-douze-boites-livraison-prix/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 08:15:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175336</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Boutons d’or jaunes en briques LEGO glissés dans la poche d’une chemise rose" decoding="async" fetchpriority="high"   /></picture></p>Le total est passé de 60,84 € à 59,88 € quand nous avons ajouté une boîte de boutons d’or à [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2027/01/lego-boutons-or-poche-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Bohojoy</title>
+		<link>https://touteslesbox.fr/bohojoy/</link>
+					<comments>https://touteslesbox.fr/bohojoy/#respond</comments>
+		
+		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 08:04:56 +0000</pubDate>
+				<category><![CDATA[Bougie]]></category>
+		<category><![CDATA[Box Bijoux]]></category>
+		<category><![CDATA[Déco]]></category>
+		<category><![CDATA[Femmes]]></category>
+		<category><![CDATA[Lifestyle]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/bohojoy/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre.webp 800w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-300x300.webp 300w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-768x768.webp 768w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-70x70.webp 70w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-140x140.webp 140w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-90x90.webp 90w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-180x180.webp 180w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-130x130.webp 130w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-260x260.webp 260w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-185x185.webp 185w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-120x120.webp 120w, https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img width="800" height="800" src="https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="" decoding="async"   /></picture></p>Vous aimez les intérieurs chaleureux mais vous préférez éviter les bougies industrielles à la paraffine ? Bohojoy propose deux abonnements [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2027/01/bohojoy-logo-carre.jpg" medium="image" type="image/jpeg" width="800" height="800" />
+	</item>
+		<item>
+		<title>Box beauté janvier 2027 : My Little Box, Blissim, Glowria, Prescription Lab, Biotyfull et Lookfantastic comparées</title>
+		<link>https://touteslesbox.fr/comparatif-box-beaute-janvier-2027-contenus-prix-offres/</link>
+					<comments>https://touteslesbox.fr/comparatif-box-beaute-janvier-2027-contenus-prix-offres/#respond</comments>
+		
+		<dc:creator><![CDATA[Laurine Martin]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 07:32:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175323</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Comparatif des box beauté de janvier 2027 : Glowria, Prescription Lab et Blissim x Endro" decoding="async"   /></picture></p>En ce 2 janvier 2027, quatre des six principales box beauté du marché français ont déjà dévoilé leur contenu officiel [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2027/01/h1-comparatif-box-beaute-janvier-2027-photo.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Star Academy, Emma Daumas vend des baskets à 180 € qui se lisent d’un pied à l’autre</title>
+		<link>https://touteslesbox.fr/emma-daumas-star-academy-baskets-tu-seras-prix/</link>
+					<comments>https://touteslesbox.fr/emma-daumas-star-academy-baskets-tu-seras-prix/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 06:30:07 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/emma-daumas-star-academy-baskets-tu-seras-prix/</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Emma Daumas sourit à côté de la basket noire dont le flanc porte la seconde moitié de la phrase" decoding="async"    /></picture></p>Placez les baskets d’Emma Daumas talon contre talon, pointes vers l’extérieur. Une phrase apparaît. Sur la chaussure gauche, « Tu [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2027/01/emma-daumas-basket-brodee-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
+		<title>Dans le Cotentin, cette fève en forme de parapluie fait gagner une nuit pour deux</title>
+		<link>https://touteslesbox.fr/galette-rois-cotentin-feve-parapluie-nuit-deux/</link>
+					<comments>https://touteslesbox.fr/galette-rois-cotentin-feve-parapluie-nuit-deux/#respond</comments>
+		
+		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 20:23:00 +0000</pubDate>
+				<category><![CDATA[Actu des box]]></category>
+		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175317</guid>
+
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Galette des rois dorée de Robin Girard sur une table en bois" decoding="async"    /></picture></p>Le 4 février, ceux qui auront trouvé le petit parapluie dans leur galette découvriront où ils vont dormir. La nuit, [&#8230;]]]></description>
+		
+			<slash:comments>0</slash:comments>
+		
+		
+				<media:content url="https://media.touteslesbox.fr/2027/01/galette-feuilletee-robin-girard-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
+	</item>
+		<item>
 		<title>Avant de passer sur M6, ce couple annonce plus de 600 points de vente pour ses sauces à 11,90 €</title>
 		<link>https://touteslesbox.fr/chiki-bam-sauces-m6-qui-veut-etre-mon-associe-prix/</link>
 					<comments>https://touteslesbox.fr/chiki-bam-sauces-m6-qui-veut-etre-mon-associe-prix/#respond</comments>
@@ -30,7 +119,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/chiki-bam-sauces-m6-qui-veut-etre-mon-associe-prix/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Matthieu et Gaëlle, les fondateurs de Chiki Bam, et leur sauce Calabria à la figue" decoding="async" fetchpriority="high"   /></picture></p>En septembre, lors du tournage de Qui veut être mon associé ? sur M6, les sauces piquantes Chiki Bam comptaient [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2027/01/gaelle-matthieu-calabria-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Matthieu et Gaëlle, les fondateurs de Chiki Bam, et leur sauce Calabria à la figue" decoding="async"    /></picture></p>En septembre, lors du tournage de Qui veut être mon associé ? sur M6, les sauces piquantes Chiki Bam comptaient [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -47,7 +136,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175304</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Mara Wilson dans le rôle de Matilda et gâteau au chocolat entier de Kawa Cream" decoding="async"   /></picture></p>Dans Matilda, la directrice oblige un écolier à finir seul un énorme gâteau au chocolat devant toute l’école. À Rive-de-Gier, [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2027/01/matilda-mara-wilson-gateau-chocolat-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Mara Wilson dans le rôle de Matilda et gâteau au chocolat entier de Kawa Cream" decoding="async"    /></picture></p>Dans Matilda, la directrice oblige un écolier à finir seul un énorme gâteau au chocolat devant toute l’école. À Rive-de-Gier, [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -64,7 +153,7 @@
 				<category><![CDATA[Actu des box]]></category>
 		<guid isPermaLink="false">https://touteslesbox.fr/star-academy-public-prime-9-janvier-horaires-tirage/</guid>
 
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" srcset="https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img width="1024" height="576" src="https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une.jpg" class="attachment-large size-large wp-post-image tlb-modern-image-fallback" alt="Nikos Aliagas au micro parmi les spectateurs de la Star Academy" decoding="async"   /></picture></p>Samedi 9 janvier, les spectateurs de la Star Academy ont rendez-vous à 18 h 30 au studio 217. Le direct [&#8230;]]]></description>
+					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-300x169.webp 300w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-768x432.webp 768w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-329x185.webp 329w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-213x120.webp 213w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-427x240.webp 427w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-90x51.webp 90w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une-180x101.webp 180w, https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2027/01/nikos-aliagas-public-studio-prime-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Nikos Aliagas au micro parmi les spectateurs de la Star Academy" decoding="async"    /></picture></p>Samedi 9 janvier, les spectateurs de la Star Academy ont rendez-vous à 18 h 30 au studio 217. Le direct [&#8230;]]]></description>
 		
 			<slash:comments>0</slash:comments>
 		
@@ -621,93 +710,6 @@
 		
 		
 				<media:content url="https://media.touteslesbox.fr/2026/12/marine-fauteuil-bouton-rouge-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Culinaries</title>
-		<link>https://touteslesbox.fr/culinaries/</link>
-					<comments>https://touteslesbox.fr/culinaries/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 08:06:11 +0000</pubDate>
-				<category><![CDATA[Alcool]]></category>
-		<category><![CDATA[Bio]]></category>
-		<category><![CDATA[Vin]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/culinaries/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/culinaries-logo.webp 800w, https://media.touteslesbox.fr/2026/12/culinaries-logo-300x300.webp 300w, https://media.touteslesbox.fr/2026/12/culinaries-logo-768x768.webp 768w, https://media.touteslesbox.fr/2026/12/culinaries-logo-70x70.webp 70w, https://media.touteslesbox.fr/2026/12/culinaries-logo-140x140.webp 140w, https://media.touteslesbox.fr/2026/12/culinaries-logo-90x90.webp 90w, https://media.touteslesbox.fr/2026/12/culinaries-logo-180x180.webp 180w, https://media.touteslesbox.fr/2026/12/culinaries-logo-130x130.webp 130w, https://media.touteslesbox.fr/2026/12/culinaries-logo-260x260.webp 260w, https://media.touteslesbox.fr/2026/12/culinaries-logo-185x185.webp 185w, https://media.touteslesbox.fr/2026/12/culinaries-logo-120x120.webp 120w, https://media.touteslesbox.fr/2026/12/culinaries-logo-240x240.webp 240w" sizes="(max-width: 800px) 100vw, 800px"><img data-src="https://media.touteslesbox.fr/2026/12/culinaries-logo.jpg" width="800" height="800"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Logo Culinaries" decoding="async"    /></picture></p>Si vous cherchez une box de vin naturel qui sorte des sentiers battus, Culinaries mérite toute votre attention. Avec sa [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/culinaries-logo.jpg" medium="image" type="image/jpeg" width="800" height="800" />
-	</item>
-		<item>
-		<title>Chez Pierre et Frédérique, on compose son panier de L’amour est dans le pré, du miel au savon</title>
-		<link>https://touteslesbox.fr/pierre-frederique-amour-pre-panier-candidats-mont-de-marsan/</link>
-					<comments>https://touteslesbox.fr/pierre-frederique-amour-pre-panier-candidats-mont-de-marsan/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 06:20:35 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/pierre-frederique-amour-pre-panier-candidats-mont-de-marsan/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Pierre et Frédérique sourient de part et d’autre d’un cabas tressé et d’un chapeau sur un tracteur rouge" decoding="async"    /></picture></p>Après quelques jours d’ouverture avant Noël, Pierre et Frédérique de L’amour est dans le pré accueillent les visiteurs au 1 [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/pierre-fred-panier-tracteur-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Star Academy, le cornichon géant de Leeloo a un sosie vendu comme un concombre à 76,99 €</title>
-		<link>https://touteslesbox.fr/star-academy-leeloo-cornichon-deguisement/</link>
-					<comments>https://touteslesbox.fr/star-academy-leeloo-cornichon-deguisement/#respond</comments>
-		
-		<dc:creator><![CDATA[Michaël Maarek]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 20:15:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=175010</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Leeloo porte le costume de cornichon offert par Félix dans le salon rose du château de la Star Academy" decoding="async"    /></picture></p>Pour le Secret Santa de la Star Academy, Félix a offert à Leeloo une peluche cornichon et un déguisement géant [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/leeloo-star-academy-secret-santa-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Marc Lavoine grave son duo avec sa fille sur 100 cartes postales en vinyle à 23,99 €</title>
-		<link>https://touteslesbox.fr/marc-lavoine-carte-postale-vinyle-yasmine/</link>
-					<comments>https://touteslesbox.fr/marc-lavoine-carte-postale-vinyle-yasmine/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 18:23:12 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/marc-lavoine-carte-postale-vinyle-yasmine/</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Marc Lavoine à lunettes noires et carte postale vinyle de son duo avec Yasmine posée sur une platine" decoding="async"    /></picture></p>Marc Lavoine et sa fille Yasmine ont enregistré « Dis moi que l’amour ». Leurs deux voix tiennent sur une [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/marc-lavoine-vinyle-platine-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
-	</item>
-		<item>
-		<title>Philippe Conticini conseille 80 secondes au four pour sa galette à 79 €, limitée à 500 exemplaires</title>
-		<link>https://touteslesbox.fr/philippe-conticini-galette-prestige-epiphanie-79-euros/</link>
-					<comments>https://touteslesbox.fr/philippe-conticini-galette-prestige-epiphanie-79-euros/#respond</comments>
-		
-		<dc:creator><![CDATA[La Rédaction]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 16:20:00 +0000</pubDate>
-				<category><![CDATA[Actu des box]]></category>
-		<guid isPermaLink="false">https://touteslesbox.fr/?post_type=actualites&#038;p=174984</guid>
-
-					<description><![CDATA[<p><picture class="tlb-modern-image"><source type="image/webp" data-srcset="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1024x576.webp 1024w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-300x169.webp 300w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-768x432.webp 768w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-1536x864.webp 1536w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-329x185.webp 329w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-213x120.webp 213w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-427x240.webp 427w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-90x51.webp 90w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une-180x101.webp 180w, https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.webp 1600w" sizes="(max-width: 1024px) 100vw, 1024px"><img data-src="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" width="1024" height="576"  class="attachment-large size-large wp-post-image tlb-modern-image-fallback lazyload" alt="Philippe Conticini souriant à côté de sa galette Prestige dorée et rayée en spirale" decoding="async"    /></picture></p>Philippe Conticini conseille de passer sa galette des Rois Prestige à 79 € au four pendant 80 secondes à 140 [&#8230;]]]></description>
-		
-			<slash:comments>0</slash:comments>
-		
-		
-				<media:content url="https://media.touteslesbox.fr/2026/12/conticini-galette-doree-vanille-une.jpg" medium="image" type="image/jpeg" width="1600" height="900" />
 	</item>
 	</channel>
 </rss>
